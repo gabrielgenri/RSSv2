@@ -1,8 +1,16 @@
 {
   "version_etiqueta": "RSSv2",
-  "ultima_actualizacion": "2026-12-19T12:40:52.161890-03:00",
-  "version_actual": "19/12/2026 · 12:40 (341 nuevas)",
+  "ultima_actualizacion": "2026-12-19T16:30:06.010035-03:00",
+  "version_actual": "19/12/2026 · 16:30 (291 nuevas)",
   "versiones_disponibles": [
+    {
+      "id": "2026-12-19-1630",
+      "etiqueta": "19/12/2026 · 16:30 (291 nuevas)",
+      "timestamp": "2026-12-19T16:30:06.010035-03:00",
+      "total_items": 291,
+      "fuentes_ok": 35,
+      "fuentes_error": 20
+    },
     {
       "id": "2026-12-19-1240",
       "etiqueta": "19/12/2026 · 12:40 (341 nuevas)",
@@ -234,14 +242,6 @@
       "total_items": 331,
       "fuentes_ok": 38,
       "fuentes_error": 17
-    },
-    {
-      "id": "2026-11-28-1540",
-      "etiqueta": "28/11/2026 · 15:40 (340 nuevas)",
-      "timestamp": "2026-11-28T15:40:29.811826-03:00",
-      "total_items": 340,
-      "fuentes_ok": 38,
-      "fuentes_error": 17
     }
   ],
   "items": [
@@ -304,6 +304,1539 @@
       ]
     },
     {
+      "id": "c105b2c54f06",
+      "titulo": "Patria al Hombro: la Justicia sobreseyó a Daniel Arroyo y Emilio Pérsico y archivó la causa por las facturas",
+      "resumen": "El Juzgado Federal 1 adoptó el dictamen del fiscal Ramiro González, que concluyó que no hubo delito: la cooperativa rindió los fondos del Potenciar Trabajo y devolvió lo que no ejecutó. Leer más",
+      "enlace": "https://www.perfil.com/politica/patria-al-hombro-la-justicia-sobreseyo-a-arroyo-y-persico-y-archivo-la-causa-aOmlA8K5hUZY",
+      "fecha_publicacion": "2026-12-19T16:26:42-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-politica",
+      "fuente_nombre": "Perfil - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Justicia",
+        "Juzgado"
+      ]
+    },
+    {
+      "id": "86ff02298c85",
+      "titulo": "La historia de amor de Luis Landriscina y Betty: 70 años juntos y toda una vida compartida",
+      "resumen": "Se conocieron en Chaco cuando ambos eran adolescentes; primero fueron amigos, pero luego no pudieron evitar sus sentimientos y formalizaron la relación",
+      "enlace": "https://www.lanacion.com.ar/espectaculos/personajes/la-historia-de-amor-de-luis-landriscina-y-betty-70-anos-juntos-y-toda-una-vida-compartida-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:23:16-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ae1f8184a62d",
+      "titulo": "El narco más buscado. Detuvieron en el barrio de Almagro a Matías Gazzani, líder de la banda Los Menores",
+      "resumen": "Estuvo dos años prófugo, había desplazado a Los Monos y se quedó con la barra de Rosario Central; está acusado de comandar una estructura que traía cocaína en avionetas desde Bolivia y de lavado de dinero",
+      "enlace": "https://www.lanacion.com.ar/seguridad/el-narco-mas-buscado-detuvieron-en-el-barrio-de-almagro-a-matias-gazzani-lider-de-la-banda-los-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:22:25-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ab1774fc7907",
+      "titulo": "Retorno a la naturaleza: nueva etapa para Newenche en una unidad de aclimatación del Parque Nacional Lanín",
+      "resumen": "El emblemático ciervo patagónico que había cruzado de Chile por el corredor biológico binacional se prepara para volver a su hábitat natural",
+      "enlace": "https://www.lanacion.com.ar/sociedad/retorno-a-la-naturaleza-nueva-etapa-para-newenche-en-una-unidad-de-aclimatacion-del-parque-nacional-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:22:18-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "1f406deda4ac",
+      "titulo": "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de esta semana",
+      "resumen": "La desaceleración de la inflación, el respaldo de Estados Unidos y el FMI y las victorias oficialistas en el Congreso impulsaron los activos locales",
+      "enlace": "https://www.lanacion.com.ar/economia/riesgo-pais-en-805-puntos-los-cinco-factores-que-explican-la-fuerte-caida-de-esta-semana-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:19:53-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Congreso",
+        "Economía",
+        "Inflación"
+      ]
+    },
+    {
+      "id": "b86e1aebef32",
+      "titulo": "La motosierra, en discusión: una encuesta revela qué piensan los argentinos del ajuste fiscal",
+      "resumen": "Casi uno de cada dos tiene una percepción negativa sobre su impacto económico, según un relevamiento de Pulso Research.",
+      "enlace": "https://www.cronista.com/economia-politica/la-motosierra-en-discusion-una-encuesta-revela-que-piensan-los-argentinos-del-ajuste-fiscal/",
+      "fecha_publicacion": "2026-12-19T16:18:37-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-cronista-general",
+      "fuente_nombre": "El Cronista",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "855da83cc402",
+      "titulo": "Murió Luis Landriscina: la familia confirmó cuándo y dónde será el velatorio",
+      "resumen": "El cuentista chequeño falleció este sábado 19 de diciembre, mismo día en el que cumplía 91 años",
+      "enlace": "https://www.lanacion.com.ar/espectaculos/murio-luis-landriscina-la-familia-confirmo-cuando-y-donde-sera-el-velatorio-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:17:52-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "90bd68f57fca",
+      "titulo": "Murió Luis Landriscina, el gran narrador oral de la Argentina",
+      "resumen": "A los 91 años y en el día de su cumpleaños, su familia anunció su fallecimiento; además informaron que mañana será despedido en el Automóvil Club Argentino, de 10 a 17",
+      "enlace": "https://www.lanacion.com.ar/espectaculos/personajes/murio-luis-landriscina-el-gran-narrador-oral-de-la-argentina-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:11:56-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ba516826d30d",
+      "titulo": "La emotiva despedida de las nietas de Luis Landriscina tras su muerte a los 91 años: “Sos eterno”",
+      "resumen": "Las jóvenes replicaron el comunicado con el que su familia confirmó la noticia y expresaron su admiración por el reconocido artista chaqueño",
+      "enlace": "https://www.lanacion.com.ar/espectaculos/murio-luis-landriscina-los-sentidos-mensajes-de-sus-nietas-y-la-foto-que-eligieron-para-despedirlo-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:07:47-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "d23def0d5385",
+      "titulo": "Midieron a Milei rumbo a 2027: el inesperado distrito donde cosecha menos votos que en territorio bonaerense",
+      "resumen": "Una nueva encuesta muestra un mapa de fuertes contrastes y una brecha de género que también aparece en Brasil",
+      "enlace": "https://www.cronista.com/economia-politica/midieron-a-milei-rumbo-a-2027-el-inesperado-distrito-donde-cosecha-menos-votos-que-en-territorio-bonaerense/",
+      "fecha_publicacion": "2026-12-19T16:07:01-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-cronista-general",
+      "fuente_nombre": "El Cronista",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "f554ba433642",
+      "titulo": "Qué se sabe de la muerte de Luis Landriscina",
+      "resumen": "El humorista chaqueño falleció este sábado 19 de diciembre, día de su cumpleaños número 91; la familia confirmó la noticia vía redes sociales",
+      "enlace": "https://www.lanacion.com.ar/espectaculos/de-que-murio-luis-landriscina-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:06:53-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "db5939c71b7b",
+      "titulo": "La trama oscura que se llevó la vida de Maximiliano Kruger: adelanto de la tapa de NOTICIAS",
+      "resumen": "El perverso sistema que usa a los jóvenes mileístas para hacer caja. Las últimas horas del titular del PAMI de Santa Cruz. Leer más",
+      "enlace": "https://www.perfil.com/politica/la-trama-oscura-que-se-llevo-la-vida-de-maximiliano-kruger-adelanto-de-la-tapa-de-noticias-amdLR6j347II",
+      "fecha_publicacion": "2026-12-19T16:06:27-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "881d0331680e",
+      "titulo": "Deportivo Madryn vs. Colón, en vivo: la final por el ascenso a Primera",
+      "resumen": "Esta tarde protagonizan el desquite en Chubut; en caso de empate, habrá definición por penales",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-vs-colon-en-vivo-la-final-por-el-ascenso-a-primera-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:03:27-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ab2bf116ca96",
+      "titulo": "En lugar de fortalecerlo, el odio debilita al Gobierno",
+      "resumen": "Sin resumen disponible en el canal RSS.",
+      "enlace": "https://www.lanacion.com.ar/opinion/en-lugar-de-fortalecerlo-el-odio-debilita-al-gobierno-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "dba3055211bf",
+      "titulo": "Inversiones y altos rendimientos: cuál es el error más común al buscar mayor rentabilidad, según un especialista",
+      "resumen": "El especialista analizó la diferencia entre resguardar capital y hacerlo crecer; advirtió sobre los riesgos de caer en promesas de rentabilidad irreal",
+      "enlace": "https://www.lanacion.com.ar/economia/inversiones-y-altos-rendimientos-cual-es-el-error-mas-comun-al-buscar-mayor-rentabilidad-segun-un-nid19122026/",
+      "fecha_publicacion": "2026-12-19T16:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "d8e147a8b397",
+      "titulo": "Un gato dejó varado a un robotaxi Tesla en plena calle y Elon Musk salió a responder",
+      "resumen": "Durante dos minutos, un usuario intentó retomar su viaje por Miami y hasta le pidió ayuda al asistente virtual del vehículo.",
+      "enlace": "https://www.ambito.com/autos/un-gato-dejo-varado-un-robotaxi-tesla-plena-calle-y-elon-musk-salio-responder-n6357083",
+      "fecha_publicacion": "2026-12-19T16:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "30fca8ba01e7",
+      "titulo": "Abusos y homicidio. Estaba detenido por la muerte de su hijastro de 5 años, se descubrió su verdadera identidad y se suicidó",
+      "resumen": "El hombre estaba prófugo por una causa abierta en Buenos Aires por delitos contra la integridad sexual; en Villa Dolores, junto a su pareja, había sido acusado de homicidio calificado",
+      "enlace": "https://www.lanacion.com.ar/seguridad/abusos-y-homicidio-estaba-detenido-por-la-muerte-de-su-hijastro-de-5-anos-se-descubrio-su-verdadera-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:55:34-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "07b0a1153597",
+      "titulo": "Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landriscina: “Nos hizo sentir el orgullo de pertenecer a esta tierra”",
+      "resumen": "“Nos representaste como nadie”, valoró Zdero sobre el fallecido artista; agradeció haberlo conocido y sus “consejos”",
+      "enlace": "https://www.lanacion.com.ar/politica/dirigentes-politicos-publicaron-sentidos-mensajes-por-la-muerte-de-luis-landriscina-nos-hizo-sentir-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:55:09-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "68985d1e2eef",
+      "titulo": "Murió Luis Landriscina, el humorista y narrador de cuentos, a sus 91 años en el día de su cumpleaños",
+      "resumen": "La familia del actor confirmó la triste noticia mediante sus redes sociales, donde dejaron un emotivo mensaje. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/murio-luis-landriscina-el-humorista-y-narrador-de-cuentos-a-sus-91-anos-en-el-dia-de-su-cumpleanos-a3AZL1p3is9z",
+      "fecha_publicacion": "2026-12-19T15:50:52-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "df7a6f818553",
+      "titulo": "Mirtha Legrand: la última “mesaza”, la presencia de Susana, las ausencias y las sorpresas que la emocionaron",
+      "resumen": "A casi dos meses de que sea su centenario, la diva grabó el cierre de su ciclo; las curiosidades y lo que no se verá al aire de una noche histórica para la televisión nacional",
+      "enlace": "https://www.lanacion.com.ar/espectaculos/television/mirtha-legrand-la-ultima-mesaza-la-presencia-de-susana-las-ausencias-y-las-sorpresas-que-la-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:49:29-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "428fef71c698",
+      "titulo": "Apuesta oficial: más de 530.000 argentinos adhirieron a la iniciativa para usar los “dólares del colchón”",
+      "resumen": "Son los que optaron por el Régimen Simplificado de Ganancias, según datos a los que accedió LA NACION; la cifra creció gracias a las prórrogas y los cambios normativos que impulsó el Gobierno",
+      "enlace": "https://www.lanacion.com.ar/economia/apuesta-oficial-mas-de-530000-argentinos-adhirieron-a-la-iniciativa-para-usar-los-dolares-del-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:47:47-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "7c9abf792899",
+      "titulo": "Navidad en Buenos Aires: conciertos, mercados y un desfile de carrozas en la previa de Nochebuena",
+      "resumen": "La Ciudad ofrece actividades gratuitas para disfrutar en familia durante el fin de semana. Habrá espectáculos musicales en la Floralis Genérica, el tradicional Desfile Mágico Alparamis en Palermo y mercados navideños en distintos barrios. Leer más",
+      "enlace": "https://www.perfil.com/sociedad/navidad-en-buenos-aires-conciertos-mercados-y-un-desfile-de-carrozas-en-la-previa-de-nochebuena-avmLk3C32FnS",
+      "fecha_publicacion": "2026-12-19T15:47:34-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "8df49a6cc9bf",
+      "titulo": "Emergencia en Chaco: casi 1800 personas debieron ser evacuadas por las crecidas de los ríos Paraná y Paraguay",
+      "resumen": "Son 528 los hogares de la provincia que fueron abandonados ante las inundaciones; el número puede crecer en las próximas horas",
+      "enlace": "https://www.lanacion.com.ar/sociedad/emergencia-en-chaco-casi-1800-personas-debieron-ser-evacuadas-por-las-crecidas-de-los-rios-parana-y-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:46:30-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "7f811ec74d72",
+      "titulo": "Un niño de 10 años reconoció dos señales de un derrame cerebral y llamó al 911 para pedir ayuda para su madre",
+      "resumen": "Su rápida reacción permitió que la mujer recibiera atención médica a tiempo. Además, el pequeño aportó un dato clave para que los profesionales pudieran evaluar el tratamiento.",
+      "enlace": "https://www.clarin.com/estados-unidos/nino-10-anos-reconocio-senales-derrame-cerebral-llamo-911-pedir-ayuda-madre_0_0f4YYl6skP.html",
+      "fecha_publicacion": "2026-12-19T15:46:20-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "10497c8a2b0a",
+      "titulo": "¿Qué significa que un familiar regale sus cosas valiosas en vida?",
+      "resumen": "Desprendimiento, revisión de la propia historia o señales de alerta: qué miran los expertos y cómo debería reaccionar la familia",
+      "enlace": "https://www.lanacion.com.ar/lifestyle/que-significa-que-un-familiar-regale-sus-cosas-valiosas-en-vida-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:46:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ff23a321e343",
+      "titulo": "Depósitos, prendas y rescates: el circuito del oro usado por un narco preso para lavar dinero de sus operaciones",
+      "resumen": "Una investigación federal y provincial sobre la Banda de Los Menores describe cómo un familiar de la pareja de Luis Lobos empeñaba las joyas del líder narco detenido; los fiscales pidieron bloquear cajas de seguridad y piezas en garantía en el Banco Municipal de Rosario",
+      "enlace": "https://www.lanacion.com.ar/seguridad/depositos-prendas-y-rescates-el-circuito-del-oro-usado-por-un-narco-preso-para-lavar-dinero-de-sus-nid16122026/",
+      "fecha_publicacion": "2026-12-19T15:45:43-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Ciencia, Tecnología y Educación",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Ciencia",
+        "Investigación",
+        "Sociedad",
+        "Seguridad"
+      ]
+    },
+    {
+      "id": "d61d021fde96",
+      "titulo": "La Justicia amplía el rastreo financiero sobre Beligoy y busca esclarecer una transferencia de $420 millones de la AFA",
+      "resumen": "El fiscal federal Ramiro González pidió información a bancos, billeteras virtuales y organismos de control para reconstruir los movimientos del jefe de los árbitros y su esposa desde 2019. La causa también incluye el levantamiento del secreto bancario, fiscal y bursátil. Leer más",
+      "enlace": "https://www.perfil.com/politica/la-justicia-amplia-el-rastreo-financiero-sobre-beligoy-y-busca-esclarecer-una-transferencia-de-420-millones-de-la-afa-aM7qQ3v2kvK7",
+      "fecha_publicacion": "2026-12-19T15:45:28-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Justicia"
+      ]
+    },
+    {
+      "id": "9f5dcca2e732",
+      "titulo": "“Tempestuosa vida breve”: se presentó la nueva edición de “La pasión según Eva”, de Abel Posse",
+      "resumen": "Participaron los académicos e investigadores Roberto Esposto y María Rosa Lojo; Biblos inicia un plan de publicación de la obra del gran escritor argentino fallecido en 2023",
+      "enlace": "https://www.lanacion.com.ar/cultura/tempestuosa-vida-breve-se-presento-la-nueva-edicion-de-la-pasion-segun-eva-de-abel-posse-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:43:38-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "929b47870a4d",
+      "titulo": "Protestas masivas en distintas ciudades de Francia en un nuevo desafío a Macron",
+      "resumen": "El gobierno desplegó este sábado a 70.000 policías por miedo a actos violentos en los centros urbanos durante las manifestaciones",
+      "enlace": "https://www.lanacion.com.ar/el-mundo/protestas-masivas-en-distintas-ciudades-de-francia-en-un-nuevo-desafio-a-macron-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:43:36-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "ca00fa16064d",
+      "titulo": "Prisión preventiva y juicio oral para los detenidos por el ataque al vehículo de Rosatti",
+      "resumen": "Mateo Valentín Barboza y Víctor Benjamín Ordoñez, ambos de 18 años, serán juzgados bajo el procedimiento de flagrancia. Los investigadores mantienen sospechas por las similitudes con un ataque ocurrido en 2024 y el hallazgo de una radio tipo “tracking policial”. Leer más",
+      "enlace": "https://www.perfil.com/sociedad/prision-preventiva-y-juicio-oral-para-los-detenidos-por-el-ataque-al-vehiculo-de-rosatti-aB0Ht9r5fgnH",
+      "fecha_publicacion": "2026-12-19T15:43:20-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3d01d770ad74",
+      "titulo": "A qué hora es el partido de River vs. Belgrano hoy",
+      "resumen": "El Millonario y el Pirata se enfrentan este sábado en el estadio Mario Alberto Kempes de Córdoba, con arbitraje de Sebastián Zunino",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/a-que-hora-es-el-partido-de-river-vs-belgrano-hoy-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:43:07-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "8ca654ffcfdc",
+      "titulo": "Llegó de Rusia con poco dinero y abrió una mueblería en Estados Unidos: cómo convirtió su negocio en un imperio familiar",
+      "resumen": "Rose Blumkin emigró sin hablar inglés y abrió su primera tienda con apenas US$500. Décadas después, cerró un acuerdo millonario con Warren Buffett mediante un apretón de manos.",
+      "enlace": "https://www.clarin.com/estados-unidos/llego-rusia-dinero-abrio-muebleria-estados-unidos-convirtio-negocio-imperio-familiar_0_p7Lky2fIyc.html",
+      "fecha_publicacion": "2026-12-19T15:41:49-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "8acd5cabebd9",
+      "titulo": "10 años de la Policía de la Ciudad: cómo es el desfile en Palermo y qué calles están cortadas",
+      "resumen": "Cerca del Rosedal se pueden encontrar homenajes a caídos en servicio y restricciones viales vigentes hasta las 20:00 por el aniversario de Bomberos y seguridad. Leer más",
+      "enlace": "https://www.perfil.com/ciudad-de-buenos-aires/la-ciudad-de-buenos-aires-festeja-los-10-anos-de-su-policia-con-un-desfile-en-palermo-a50-jsm-a89Dd5i2T7ad",
+      "fecha_publicacion": "2026-12-19T15:36:40-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Seguridad",
+        "Policía"
+      ]
+    },
+    {
+      "id": "8eca82d5a4ab",
+      "titulo": "D’Shawn Faison Russell, exdocente que convirtió sus velas artesanales en un negocio millonario: \"Renuncié sin paracaídas; salté al vacío\"",
+      "resumen": "Había pasado más de dos décadas en las aulas y solo quería reemplazar su sueldo de maestra. A los 45 años dejó el trabajo estable sin un plan empresarial formal y apostó por unas velas hechas en su cocina.",
+      "enlace": "https://www.clarin.com/estados-unidos/dshawn-faison-russell-exdocente-convirtio-velas-artesanales-negocio-millonario-renuncie-paracaidas-salte-vacio_0_dQxUFlFMp9.html",
+      "fecha_publicacion": "2026-12-19T15:36:02-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Trabajo"
+      ]
+    },
+    {
+      "id": "0f269b69e278",
+      "titulo": "\"Hay límites\": Jorge Sampaoli le hará juicio a L’Équipe tras acusarlo de fumar marihuana",
+      "resumen": "El entrenador argentino publicó un comunicado en sus redes sociales para desmentir al diario francés, que lo vinculó con el consumo de marihuana junto a Pablo Longoria durante su etapa en el Olympique de Marsella. Todos los detalles. Leer más",
+      "enlace": "https://www.perfil.com/deportes/jorge-sampaoli-le-hara-juicio-a-lequipe-tras-acusarlo-de-fumar-marihuana-aPfLB3E396wH",
+      "fecha_publicacion": "2026-12-19T15:34:13-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "6c5149b9d3ee",
+      "titulo": "Los abuelos que construyen vínculos más fuertes con sus nietos no son los que los malcrían, según la psicología",
+      "resumen": "Distintas investigaciones destacan la importancia del acompañamiento emocional durante la infancia y la adolescencia; qué comportamientos favorecen la confianza entre generaciones",
+      "enlace": "https://www.lanacion.com.ar/lifestyle/los-abuelos-que-construyen-vinculos-mas-fuertes-con-sus-nietos-no-son-los-que-los-malcrian-segun-la-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:33:04-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "2a233418bb05",
+      "titulo": "Los municipios del Gran Buenos Aires preparan dispositivos para atacar la inseguridad en el año electoral",
+      "resumen": "Esta semana se lanzaron dos policías municipales. Son modelos de fuerzas de cercanía con agentes que llevan armas no letales Están cada vez mas extendidos en todo el conurbano",
+      "enlace": "https://www.clarin.com/politica/municipios-gran-buenos-aires-preparan-dispositivos-atacar-inseguridad-ano-electoral_0_G7ohkhZtZa.html",
+      "fecha_publicacion": "2026-12-19T15:28:52-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3cc7c912ae54",
+      "titulo": "Alarma en Europa: Rumania acusa a Rusia de ataques a tres buques mercantes en el mar Negro",
+      "resumen": "Dos oleadas de drones impactaron contra los barcos frente al puerto rumano de Sulina, cerca de la frontera con Ucrania. \"No hay absolutamente ninguna duda: se trata de una agresión rusa\", dijo el presidente rumano.",
+      "enlace": "https://www.clarin.com/mundo/alarma-europa-rumania-acusa-rusia-ataques-buques-mercantes-mar-negro_0_fRqmmdGM4K.html",
+      "fecha_publicacion": "2026-12-19T15:28:31-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "600f060b7bbc",
+      "titulo": "Lula da Silva encara cambios en su gabinete para asumir su cuarto mandato presidencial de Brasil",
+      "resumen": "El mandatario reelecto asumirá el próximo 5 de enero y realizó una serie de cambios. Entre ellos, asumirá un nuevo canciller con el desafío de encarar las tensiones con EEUU.",
+      "enlace": "https://www.ambito.com/mundo/lula-da-silva-encara-cambios-su-gabinete-asumir-su-cuarto-mandato-presidencial-brasil-n6357706",
+      "fecha_publicacion": "2026-12-19T15:28:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gabinete"
+      ]
+    },
+    {
+      "id": "6bd83ca58b04",
+      "titulo": "Catastro lanzó una plataforma web para consultar información de inmuebles y gestionar trámites",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Catastro lanzó una plataforma web para consultar información de inmuebles y gestionar trámites El nuevo sistema permite solicitar informes, consultar valuaciones fiscales y seguir el estado de las gestiones. También incorpora herramientas específic",
+      "enlace": "https://mediosrioja.com.ar/catastro-lanzo-una-plataforma-web-para-consultar-informacion-de-inmuebles-y-gestionar-tramites/",
+      "fecha_publicacion": "2026-12-19T15:24:29-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "46b88d462ef7",
+      "titulo": "Deportivo Madryn y Colón de Santa Fe definen el segundo ascenso a la primera división",
+      "resumen": "Juegan a las 17.30 en Puerto Madryn; en la ida igualaron 1-1; los hinchas locales se defienden de quienes sostienen que su club es favorecido por los arbitrajes por la cercanía con Chiqui Tapia",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-y-colon-de-santa-fe-definen-el-segundo-ascenso-a-la-primera-division-nid19122026/",
+      "fecha_publicacion": "2026-12-19T15:23:54-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "51096ddbaa59",
+      "titulo": "Secuestraron casi 5 kilos de hojas de coca ocultos en las butacas de un colectivo sobre la Ruta 38",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Secuestraron casi 5 kilos de hojas de coca ocultos en las butacas de un colectivo sobre la Ruta 38 El procedimiento se realizó este sábado en el Puesto de Control N.º 1. La unidad de larga distancia viajaba desde Orán hacia Mendoza. En total, encon",
+      "enlace": "https://mediosrioja.com.ar/secuestraron-casi-5-kilos-de-hojas-de-coca-ocultos-en-las-butacas-de-un-colectivo-sobre-la-ruta-38/",
+      "fecha_publicacion": "2026-12-19T15:18:32-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "f3a4d007d91d",
+      "titulo": "Todos los ganadores de Párense de Manos IV: Maurito fulminó a Momo, Andoni derribó a Shelao, y Brian Sarmiento enfureció tras perder",
+      "resumen": "La cuarta edición del evento de streaming organizado por Luquitas Rodríguez y el equipo de Paren la mano cerró en Vicente López con diez combates, dos nocauts técnicos en el primer round, varios triunfos divididos y un triunfo unánime. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/todos-los-ganadores-de-parense-de-manos-iv-maurito-fulmino-a-momo-andoni-derribo-a-shelao-y-brian-sarmiento-enfurecio-tras-perder-aJ0RN1L38y2x",
+      "fecha_publicacion": "2026-12-19T15:13:05-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "fc153f08086d",
+      "titulo": "Una niña de 10 años permanece en terapia intensiva tras un grave choque entre una moto y un auto",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Una niña de 10 años permanece en terapia intensiva tras un grave choque entre una moto y un auto El siniestro vial ocurrió este viernes por la noche en el camino a Trampa del Tigre, a la altura del kilómetro 3. La menor sufrió un traumatismo de crá",
+      "enlace": "https://mediosrioja.com.ar/una-nina-de-10-anos-permanece-en-terapia-intensiva-tras-un-grave-choque-entre-una-moto-y-un-auto/",
+      "fecha_publicacion": "2026-12-19T15:12:51-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "0a312f65d055",
+      "titulo": "Uber amplía sus servicios en Argentina y ahora permitirá reservar hoteles de todo el mundo",
+      "resumen": "La novedad llega luego de sellar una alianza con Expedia , la reconocida empresa de viajes. Argentina será uno de los primeros países de América Latina en contar con este servicio.",
+      "enlace": "https://www.clarin.com/informacion-general/uber-amplia-servicios-argentina-ahora-permitira-reservar-hoteles-mundo_0_e1bzttz4tg.html",
+      "fecha_publicacion": "2026-12-19T15:08:17-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "6cd13180f05e",
+      "titulo": "Tini Stoessel y Rodrigo De Paul: los detalles del casamiento que se celebra este sábado",
+      "resumen": "Ambos darán el sí en un predio en Exaltación de la Cruz, con más de 300 invitados. Entre los invitados hay jugadores de fútbol y personalidades del espectáculo.",
+      "enlace": "https://www.ambito.com/espectaculos/tini-stoessel-y-rodrigo-paul-los-detalles-del-casamiento-que-se-celebra-este-sabado-n6357700",
+      "fecha_publicacion": "2026-12-19T15:08:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Fútbol"
+      ]
+    },
+    {
+      "id": "d9e90012a894",
+      "titulo": "Pequeños recuerdos con Marcos Galperín",
+      "resumen": "A propósito del libro de Jairo Straccia, algunos recuerdos de juventud junto al fundador de Mercado Libre.",
+      "enlace": "https://www.clarin.com/historias/pequenos-recuerdos-marcos-galperin_0_kgvNT2ffNA.html",
+      "fecha_publicacion": "2026-12-19T15:07:36-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Libro"
+      ]
+    },
+    {
+      "id": "89d3df2652e0",
+      "titulo": "Salud capacitó a profesionales para fortalecer la atención en ginecología y obstetricia",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Salud capacitó a profesionales para fortalecer la atención en ginecología y obstetricia La propuesta estuvo destinada a especialistas, residentes y médicos de familia de la red asistencial provincial. En la instancia de cierre, 18 profesionales rin",
+      "enlace": "https://mediosrioja.com.ar/salud-capacito-a-profesionales-para-fortalecer-la-atencion-en-ginecologia-y-obstetricia/",
+      "fecha_publicacion": "2026-12-19T15:06:35-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Salud"
+      ]
+    },
+    {
+      "id": "ca9916bbf559",
+      "titulo": "El Gobierno convoca a licitación para construir Atucha III con fondos privados: podría ganar una empresa de EE.UU.",
+      "resumen": "Tras la iniciativa privada de Meitner Energy, se lanza el proceso para abrir la convocatoria a otros privados interesados. Será el cuarto reactor nuclear de potencia eléctrica, con una capacidad de hasta 400 megavatios (MW).",
+      "enlace": "https://www.clarin.com/energia-y-mineria/gobierno-convoca-licitacion-construir-atucha-iii-fondos-privados-podria-ganar-empresa-eeuu_0_8xTXUhE3Tz.html",
+      "fecha_publicacion": "2026-12-19T15:05:37-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "f6752de524ab",
+      "titulo": "Murió Luis Landriscina, el humorista que convirtió los cuentos populares en un sello de identidad",
+      "resumen": "Su familia confirmó la noticia a través de las redes sociales. Nacido en Chaco, construyó una extensa trayectoria como cuentista y recitador, con reconocimiento en radio, televisión y teatro.",
+      "enlace": "https://www.ambito.com/espectaculos/murio-luis-landriscina-el-humorista-que-convirtio-los-cuentos-populares-un-sello-identidad-n6357714",
+      "fecha_publicacion": "2026-12-19T15:01:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Teatro"
+      ]
+    },
+    {
+      "id": "bbba0e72b02b",
+      "titulo": "El show de Rosalía en Miami llega a Prime Video: cuándo se estrena y cómo verlo desde Argentina",
+      "resumen": "La cantante llevará el cierre de su gira mundial al streaming, con una puesta en escena que mezcla música, danza y elementos de la ópera. También habrá una opción para verlo gratis.",
+      "enlace": "https://www.ambito.com/espectaculos/el-show-rosalia-miami-llega-prime-video-cuando-se-estrena-y-como-verlo-argentina-n6357076",
+      "fecha_publicacion": "2026-12-19T15:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Música"
+      ]
+    },
+    {
+      "id": "dc8eb6af6071",
+      "titulo": "Afirman que el Ártico pierde hielo marino a un ritmo alarmante",
+      "resumen": "ALERTA BLANCA Leer más",
+      "enlace": "https://www.perfil.com/sociedad/afirman-que-el-artico-pierde-hielo-marino-a-un-ritmo-alarmante-aCv9D2f5GsoX",
+      "fecha_publicacion": "2026-12-19T15:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a0eb368a101f",
+      "titulo": "De Abel Pintos y Marley a Iliana Calabró y Flavia Palmiero: las fotos de todos los invitados al último programa de Mirtha Legrand",
+      "resumen": "La Chiqui grabó el especial que marcará su retiro de la televisión, con una convocatoria de figuras del espectáculo, la televisión y la política. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/de-abel-pintos-y-marley-a-iliana-calabro-y-flavia-palmiero-las-fotos-de-todos-los-invitados-al-ultimo-programa-de-mirtha-legrand-aljr43R139p7",
+      "fecha_publicacion": "2026-12-19T14:59:38-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Política"
+      ]
+    },
+    {
+      "id": "b586c79c90ad",
+      "titulo": "Rodrigo Lussich y Adrián Pallares dieron por finalizada su histórica dupla: cómo seguirá Intrusos",
+      "resumen": "Después de dos temporadas juntos al frente del ciclo de espectáculos, los conductores tomarán caminos separados. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/rodrigo-lussich-y-adrian-pallares-dieron-por-finalizada-su-historica-dupla-como-seguira-intrusos-a7n2q9c0iB2d",
+      "fecha_publicacion": "2026-12-19T14:54:02-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "7dbe73a0f540",
+      "titulo": "Murió Luis Landriscina a los 91 años: el emotivo comunicado de su familia y el último adiós al reconocido humorista",
+      "resumen": "El artista falleció este 19 de diciembre, el mismo día de su cumpleaños. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/murio-luis-landriscina-a-los-91-anos-el-emotivo-comunicado-de-su-familia-y-el-ultimo-adios-al-reconocido-humorista-akNrM4R96Ftl",
+      "fecha_publicacion": "2026-12-19T14:48:51-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "18cdff62fe8f",
+      "titulo": "Luis Landriscina murió a los 91 años: adiós a una voz de la tradición popular argentina",
+      "resumen": "El reconocido humorista, actor y cuentista chaqueño falleció este sábado 19 de diciembre, en la misma fecha en la que había nacido. La noticia fue confirmada por sus allegados a través de las redes sociales. Leer más",
+      "enlace": "https://www.perfil.com/arte-cultura/luis-landriscina-murio-a-los-91-anos-adios-a-una-voz-de-la-tradicion-popular-argentina-aemtF5S1H78W",
+      "fecha_publicacion": "2026-12-19T14:48:07-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "0aa64ab7d19c",
+      "titulo": "Nueva central nuclear en Atucha: el Gobierno abre la licitación para un reactor privado de hasta US$ 1.200 millones",
+      "resumen": "La iniciativa contempla un derecho de superficie por 70 años en el predio bonaerense de Lima y proyecta la creación de unos 2.000 empleos directos. La firma estadounidense Meitner Energy corre con ventaja tras presentar la propuesta original. Leer más",
+      "enlace": "https://www.perfil.com/ciencia-y-tecnologia/nueva-central-nuclear-en-atucha-el-gobierno-abre-la-licitacion-para-un-reactor-privado-de-hasta-us-1.200-millones-aYp4l8M9pnxT",
+      "fecha_publicacion": "2026-12-19T14:35:19-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "302981e04cca",
+      "titulo": "Murió Luis Landriscina el día de su cumpleaños número 91: “Cerrando el cuento de su vida”",
+      "resumen": "El histórico humorista y cuentista chaqueño falleció este sábado 19 de diciembre, el mismo día en que celebraba un nuevo año de vida. La noticia fue comunicada a través de sus redes sociales oficiales con un emotivo mensaje. Leer más",
+      "enlace": "https://www.perfil.com/nea/murio-luis-landriscina-el-dia-de-su-cumpleanos-numero-91-cerrando-el-cuento-de-su-vida-aLakx0c2qHHe",
+      "fecha_publicacion": "2026-12-19T14:30:37-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "578371f314e9",
+      "titulo": "Intento de robo a Rosatti: los dos detenidos seguirán presos e irán a juicio oral",
+      "resumen": "Los acusados, de 18 años, son de Córdoba. El caso tiene llamativas coincidencias con un intento similar de 2024",
+      "enlace": "https://www.cronista.com/economia-politica/intento-de-robo-al-auto-de-rosatti-los-dos-detenidos-seguiran-presos-e-iran-a-juicio-oral/",
+      "fecha_publicacion": "2026-12-19T14:17:19-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-cronista-general",
+      "fuente_nombre": "El Cronista",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "fdf7435bb4e0",
+      "titulo": "Media sanción para la pensión reparatoria a personas travestis y trans en la Provincia",
+      "resumen": "La norma está impulsada por Unión por la Patria para aquellas víctimas de violencia institucional y persecución. El proyecto ya cuenta con media sanción en Diputados",
+      "enlace": "https://www.ambito.com/politica/media-sancion-la-pension-reparatoria-personas-travestis-y-trans-la-provincia-n6357693",
+      "fecha_publicacion": "2026-12-19T14:13:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Diputados"
+      ]
+    },
+    {
+      "id": "0ab2dca05464",
+      "titulo": "A cuánto abre el dólar el lunes 21 de diciembre",
+      "resumen": "La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros",
+      "enlace": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-21-de-diciembre-nid19122026/",
+      "fecha_publicacion": "2026-12-19T14:11:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-economia",
+      "fuente_nombre": "La Nación - Economía",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Dólar"
+      ]
+    },
+    {
+      "id": "4a74417bd460",
+      "titulo": "Francia moviliza 70.000 agentes ante nuevas protestas y posibles incidentes antes de Navidad",
+      "resumen": "Se trata de medidas para prevenir incidentes similares a los de las marchas de octubre. Se dictaminó toque de queda, prohibición de accesos y concentraciones en plazas públicas.",
+      "enlace": "https://www.ambito.com/mundo/francia-moviliza-70000-agentes-nuevas-protestas-y-posibles-incidentes-previo-la-navidad-n6357681",
+      "fecha_publicacion": "2026-12-19T14:07:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "fe489007e53d",
+      "titulo": "Le quisieron robar el auto Rosatti hace dos días, quedaron presos y van a juicio",
+      "resumen": "Son dos jóvenes de 18 años, que el jueves intentaron robar el vehículo oficial del presidente de la Corte Suprema. La defensa no se opuso al pedido de elevación a juicio.",
+      "enlace": "https://www.pagina12.com.ar/2026/12/19/le-quisieron-robar-el-auto-rosatti-hace-dos-dias-quedaron-presos-y-van-a-juicio/",
+      "fecha_publicacion": "2026-12-19T14:03:35-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-pagina12-sociedad",
+      "fuente_nombre": "Página/12 - Sociedad",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3fceba153c90",
+      "titulo": "El G-20 salió al rescate de una crisis global una vez : ¿podrá de nuevo si hace falta?",
+      "resumen": "Si el G-20 de 2008 en Washington fue el pico de la cooperación mundial, el de Miami pudo ser lo contrario. El riesgo es la acumulación de los desequilibrios económicos y no de la fragmentación o desglobalización.",
+      "enlace": "https://www.clarin.com/economia/g-20-salio-rescate-crisis-global-vez-podra-nuevo-hace-falta_0_8Cs6JYnFR0.html",
+      "fecha_publicacion": "2026-12-19T14:00:20-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-economia",
+      "fuente_nombre": "Clarín - Economía",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "0455157cc75e",
+      "titulo": "Las tres grandes secuelas que dejó la crisis de 2001 en la economía y que aún persisten 25 años después",
+      "resumen": "El estallido de diciembre de 2001 dejó profundas huellas en la macroeconomía, el mercado laboral y la forma en que los argentinos resguardan sus ahorros. La desconfianza en el peso, las dificultades para acceder al crédito y la precarización del empleo son parte de esa herencia.",
+      "enlace": "https://www.ambito.com/economia/las-tres-grandes-secuelas-que-dejo-la-crisis-2001-la-y-que-aun-persisten-25-anos-despues-n6357608",
+      "fecha_publicacion": "2026-12-19T14:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Empleo"
+      ]
+    },
+    {
+      "id": "353a1fbab9be",
+      "titulo": "Jubilados de ANSES en diciembre: quiénes cobran más de $770.000 antes de Navidad entre haber, bono y aguinaldo",
+      "resumen": "El monto mensual define cuánto recibe cada titular, además, la liquidación final cambia si una jubilación supera a otra por tan solo $10.000.",
+      "enlace": "https://www.ambito.com/informacion-general/jubilados-anses-diciembre-quienes-cobran-mas-770000-antes-navidad-haber-bono-y-aguinaldo-n6357260",
+      "fecha_publicacion": "2026-12-19T14:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "fbb9e8c127a0",
+      "titulo": "Deportivo Madryn y Colón definen el último ascenso a Primera División: hora, TV y formaciones",
+      "resumen": "El sueño inédito de toda la Patagonia se enfrenta a la pesada historia de Colón. Tras el 1-1 en Santa Fe, el Coliseo del Golfo se prepara para una definición a todo o nada por el último boleto a Primera División. El ganador acompañará a Godoy Cruz en la máxima categoría del fútbol argentino en 2027. Leer más",
+      "enlace": "https://www.perfil.com/deportes/deportivo-madryn-vs-colon-por-el-ascenso-a-primera-division-aC57g5n1fadQ",
+      "fecha_publicacion": "2026-12-19T13:49:33-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Fútbol"
+      ]
+    },
+    {
+      "id": "813b2fcf878f",
+      "titulo": "Una filosofía práctica para 2001",
+      "resumen": "El nombre Baruj Spinoza sigue convocando lectores. En muchos casos, se lee su filosofía a través de comentaristas modernos. Lo que favorece, por supuesto, líneas diversas de interpretación. Algunos acontecimientos de estos días ayudan a preguntar en qué sentido el spinozismo es una filosofía “práctica”. El término, propuesto por Gilles De",
+      "enlace": "https://www.pagina12.com.ar/2026/12/19/una-filosofia-practica-para-2001/",
+      "fecha_publicacion": "2026-12-19T13:48:42-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-pagina12-pais",
+      "fuente_nombre": "Página/12 - El País",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "0d2d7a86424e",
+      "titulo": "Sospechas en el PAMI Santa Cruz: aparecen inconsistencias en las DDJJ del diputado Guzmán y su colaborador muerto",
+      "resumen": "La muerte del jefe administrativo del PAMI de Santa Cruz puso la mira en la investigación judicial que busca establecer si en el organismo hubo direccionamiento de compras. Leer más",
+      "enlace": "https://www.perfil.com/politica/sospechas-en-el-pami-santa-cruz-aparecen-inconsistencias-en-las-ddjj-del-diputado-guzman-y-su-colaborador-muerto-aTgEI9N3DFJV",
+      "fecha_publicacion": "2026-12-19T13:45:30-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Ciencia, Tecnología y Educación",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Ciencia",
+        "Investigación"
+      ]
+    },
+    {
+      "id": "c58e234b6de5",
+      "titulo": "La Corte Suprema dejó firme la condena a un funcionario de Javier Milei",
+      "resumen": "Alberto Baduan adjudicó obras públicas al arquitecto que le construía su casa. La pena incluye la inhabilitación perpetua para ejercer cargos en el Estado, donde todavía trabaja",
+      "enlace": "https://www.ambito.com/politica/la-corte-suprema-dejo-firme-la-condena-un-funcionario-javier-milei-n6357699",
+      "fecha_publicacion": "2026-12-19T13:35:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Obras Públicas"
+      ]
+    },
+    {
+      "id": "534537dc848a",
+      "titulo": "Pagar en 3 cuotas en Brasil y sin tarjeta de crédito es posible: solo necesitás una app",
+      "resumen": "Ahora es posible acceder a financiamiento en pesos para gastos en el exterior utilizando una app que permite comprar en Brasil en cuotas",
+      "enlace": "https://www.iprofesional.com/finanzas/472741-pagar-en-3-cuotas-en-brasil-y-sin-tarjeta-de-credito-es-posible-solo-necesitas-una-app",
+      "fecha_publicacion": "2026-12-19T13:25:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-iprofesional-home",
+      "fuente_nombre": "iProfesional - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a60298e0bbda",
+      "titulo": "El impactante look de Wanda Nara para festejar su cumpleaños: encaje, transparencias y silueta sirena",
+      "resumen": "La conductora cautivó con un diseño repleto de detalles románticos y sensuales que se llevó todas las miradas. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/el-impactante-look-de-wanda-nara-para-festejar-su-cumpleanos-encaje-transparencias-y-silueta-sirena-aV3sN0X2k0ea",
+      "fecha_publicacion": "2026-12-19T13:22:34-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "68eb116cd0d9",
+      "titulo": "\"Un Chernobyl de la IA\": la dura advertencia de un investigador de Google que renunció a su cargo",
+      "resumen": "Neel Nanda se desempeñaba en el área de interpretabilidad del megabuscador, que investiga cómo funciona el razonamiento de los modelos de inteligencia artificial. \"Toda la industria está haciendo algo muy arriesgado\", alertó.",
+      "enlace": "https://www.clarin.com/tecnologia/chernobyl-ia-dura-advertencia-investigador-google-renuncio-cargo_0_WHNk2K17S0.html",
+      "fecha_publicacion": "2026-12-19T13:18:19-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-tecnologia",
+      "fuente_nombre": "Clarín - Tecnología",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Ciencia, Tecnología y Educación",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Ciencia",
+        "Inteligencia Artificial"
+      ]
+    },
+    {
+      "id": "c4c809406687",
+      "titulo": "Revisarán los sobreseimientos de familiares y allegados de Pablo Toviggino dictados por un juez amigo de la AFA en una causa por lavado de dinero",
+      "resumen": "La Sala I de la Cámara Federal fijó audiencias para febrero y deberá resolver si confirma o revoca la decisión del juez González Charvay. La resolución había beneficiado a 13 familiares y allegados del tesorero de la AFA y a seis empresas. El expediente, que se inició en Santiago del Estero, está vinculado con la causa de la Mansión de Pi",
+      "enlace": "https://www.clarin.com/politica/camara-federal-revisara-sobreseimientos-familiares-allegados-pablo-toviggino-causa-lavado_0_jWpCRNLrlG.html",
+      "fecha_publicacion": "2026-12-19T13:16:32-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-politica",
+      "fuente_nombre": "Clarín - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Normativa y Datos Oficiales",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Normativa y Datos Oficiales",
+        "Resolución"
+      ]
+    },
+    {
+      "id": "76d6f2bee4c5",
+      "titulo": "El emotivo posteo de Marcela Tinayre en la previa del último programa de Mirtha Legrand: \"The Last Dance\"",
+      "resumen": "La conductora compartió unas hermosas imágenes que hacían referencia a que llega el final de una era liderada por La Chiqui. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/el-emotivo-posteo-de-marcela-tinayre-en-la-previa-del-ultimo-programa-de-mirtha-legrand-the-last-dance-a1Jl52s3bnsK",
+      "fecha_publicacion": "2026-12-19T13:15:41-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3375371d0282",
+      "titulo": "Por qué Julián Álvarez está viviendo un \"calvario\" en el Atlético de Madrid",
+      "resumen": "La frase que soltó Enrique Cerezo en España expuso una herida que nunca cerró. Entre silbidos en el Metropolitano, una lesión en el talón que lo margina hasta 2027 y los nuevos rumores desde la Premier League, la \"Araña\" despide el año atrapada en su momento más incómodo. Leer más",
+      "enlace": "https://www.perfil.com/deportes/por-que-julian-alvarez-esta-viviendo-un-calvario-en-el-atletico-de-madrid-aRbSR1D186fl",
+      "fecha_publicacion": "2026-12-19T13:09:46-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "d87146ddd3f8",
+      "titulo": "Roberto Fernández retuvo el control de la UTA, el poderoso gremio de los colectiveros",
+      "resumen": "A los 82 años, logró su quinta reelección gracias a la atomización de la oposición, que compitió con tres listas; el gremio no adhiere el lunes al mini paro de la CGT",
+      "enlace": "https://www.lanacion.com.ar/politica/roberto-fernandez-retuvo-el-control-de-la-uta-el-poderoso-gremio-de-los-colectiveros-nid19122026/",
+      "fecha_publicacion": "2026-12-19T13:08:18-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-politica",
+      "fuente_nombre": "La Nación - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "c1e9f72af6d4",
+      "titulo": "China diseñó un DNI para robots y en solo dos meses se empezará a aplicar",
+      "resumen": "El nuevo sistema de identificación en China permitirá vincular cada equipo industrial a su historial completo, simplificando auditorías y controles",
+      "enlace": "https://www.iprofesional.com/tecnologia/472739-china-dni-robots-industria-control-fallas",
+      "fecha_publicacion": "2026-12-19T13:05:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-iprofesional-tecnologia",
+      "fuente_nombre": "iProfesional - Tecnología",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Ciencia, Tecnología y Educación",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a43259773f31",
+      "titulo": "Villarruel volvió a cargar contra Lilia Lemoine: “Señora con problemas para ordenar el único maní que tiene adentro”",
+      "resumen": "La vicepresidenta festejó la acción judicial de un asesor del Senado contra la legisladora cercana a Milei por presunta difamación",
+      "enlace": "https://www.lanacion.com.ar/politica/villarruel-volvio-a-cargar-contra-lilia-lemoine-senora-con-problemas-para-ordenar-el-unico-mani-que-nid19122026/",
+      "fecha_publicacion": "2026-12-19T13:04:23-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-politica",
+      "fuente_nombre": "La Nación - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Senado"
+      ]
+    },
+    {
+      "id": "4dee4d12f96e",
+      "titulo": "La despedida de soltera de Julieta Nair Calvo en Río de Janeiro: playa con amigas, superhéroes y looks flúor",
+      "resumen": "La actriz celebró en el país vecino antes de dar el \"Sí, quiero\" con su pareja, Andrés Rolando. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/la-despedida-de-soltera-de-julieta-nair-calvo-en-rio-de-janeiro-playa-con-amigas-superheroes-y-looks-fluor-aYCtJ0k6kSRP",
+      "fecha_publicacion": "2026-12-19T13:02:48-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a0c9e4fc0d91",
+      "titulo": "Dos pistas por el paquete explosivo enviado al presidente de YPF",
+      "resumen": "La Justicia avanza sobre un mensaje manuscrito y sobre un sospechoso captado por cámaras de seguridad. En el medio, otro paquete similar fue enviado al director de Parques Nacionales.",
+      "enlace": "https://www.pagina12.com.ar/2026/12/19/dos-pistas-por-el-paquete-explosivo-enviado-al-presidente-de-ypf/",
+      "fecha_publicacion": "2026-12-19T13:01:33-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-pagina12-sociedad",
+      "fuente_nombre": "Página/12 - Sociedad",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Justicia",
+        "Seguridad"
+      ]
+    },
+    {
+      "id": "3c67b8b576f3",
+      "titulo": "Aguinaldo 2026: ¿conviene comprar dólares o hacer un plazo fijo y qué diferencia hay?",
+      "resumen": "El ingreso extra de diciembre abre la posibilidad de ahorrar, pero elegir dónde dejar la plata depende de los gastos previstos y del tiempo que se quiera guardar.",
+      "enlace": "https://www.ambito.com/economia/aguinaldo-2026-conviene-comprar-dolares-o-hacer-un-plazo-fijo-y-que-diferencia-hay-n6357079",
+      "fecha_publicacion": "2026-12-19T13:00:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3a4bdb6eebc3",
+      "titulo": "El Teatro Colón tiene su Libro de Oro: cómo es la obra de Renata Schussheim",
+      "resumen": "La artista visual y vestuarista Renata Schussheim creó una obra de dos volúmenes que recorre la historia del primer coliseo argentino. Con fotografías inéditas, documentos y un diseño especial, el libro propone descubrir tanto el esplendor de sus salas como el trabajo detrás de escena.",
+      "enlace": "https://www.clarin.com/cultura/teatro-colon-libro-oro-obra-renata-schussheim_0_O584YzEpRx.html",
+      "fecha_publicacion": "2026-12-19T12:48:18-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-cultura",
+      "fuente_nombre": "Clarín - Cultura",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Trabajo",
+        "Cultura y Deportes",
+        "Teatro"
+      ]
+    },
+    {
+      "id": "92c155f941f1",
+      "titulo": "Jorge Macri respaldó a la Policía porteña en su décimo aniversario: “Sin ley y sin orden no hay libertad”",
+      "resumen": "El jefe de Gobierno encabezó un desfile en Palermo para conmemorar los diez años de la fuerza. Defendió los operativos contra las usurpaciones y los piquetes, destacó la baja de los delitos y aseguró que no dará marcha atrás en su apoyo a los efectivos. Leer más",
+      "enlace": "https://www.perfil.com/politica/jorge-macri-respaldo-a-la-policia-portena-en-su-decimo-aniversario-sin-ley-y-sin-orden-no-hay-libertad-abr0k3c5fpDC",
+      "fecha_publicacion": "2026-12-19T12:45:18-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno",
+        "Sociedad",
+        "Policía"
+      ]
+    },
+    {
+      "id": "b86558ad7f10",
+      "titulo": "Elevan a juicio a los detenidos por intentar violentar el auto del presidente de la Corte Suprema, Horacio Rosatti",
+      "resumen": "Ocurrió el jueves al mediodía, frente al Palacio de Tribunales; los acusados tienen 18 años y quedaron bajo prisión preventiva",
+      "enlace": "https://www.lanacion.com.ar/politica/elevan-a-juicio-a-los-detenidos-por-intentar-violentar-el-auto-del-presidente-de-la-corte-suprema-nid19122026/",
+      "fecha_publicacion": "2026-12-19T12:44:04-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-politica",
+      "fuente_nombre": "La Nación - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a1f243213c85",
+      "titulo": "La señal de alerta para Milei de cara a 2027: el indicador que más creció a favor de la oposición",
+      "resumen": "La consultora QSocial midió la percepción social en noviembre y la contrastó con lo que ocurría en enero. Cómo cambió y por qué podría cambiar el escenario electoral.",
+      "enlace": "https://www.cronista.com/economia-politica/la-senal-de-alerta-para-milei-de-cara-a-2027-el-indicador-que-mas-crecio-a-favor-de-la-oposicion/",
+      "fecha_publicacion": "2026-12-19T12:43:20-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-cronista-general",
+      "fuente_nombre": "El Cronista",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
       "id": "c2c0dbaa655e",
       "titulo": "Intelectuales, periodistas y economistas respaldaron a Agustín Salvia tras las críticas de Milei",
       "resumen": "Referentes de distintos sectores participaron de un acto en el teatro El Picadero en defensa de la libertad de pensamiento y de expresión. Cuestionaron las descalificaciones del Presidente al titular del Observatorio de la Deuda Social Argentina. Leer más",
@@ -359,6 +1892,23 @@
       ]
     },
     {
+      "id": "3446f31e1086",
+      "titulo": "Dictan la prisión preventiva y envían a juicio oral a los dos detenidos por el intento de robo al auto del presidente de la Corte Suprema Horacio Rosatti",
+      "resumen": "Los dos jóvenes de 18 años fueron detenidos después de intentar abrir la camioneta que estaba estacionada frente a los tribunales. Habían llegado al lugar en un auto patentado en Santa Fe, la provincia de la que es oriundo el titular del máximo tribunal del país.",
+      "enlace": "https://www.clarin.com/politica/dictan-prision-preventiva-envian-juicio-oral-detenidos-intento-robo-auto-presidente-corte-suprema-horacio-rosatti_0_icIg9EpHla.html",
+      "fecha_publicacion": "2026-12-19T12:18:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-politica",
+      "fuente_nombre": "Clarín - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
       "id": "354a005d4d8b",
       "titulo": "Evacuaron a más de 2.000 familias en Formosa por las inundaciones: rige el alerta por tormentas",
       "resumen": "Clorinda es una de las ciudades norteñas más afectadas por la crecida del río Paraguay. Las familias manifestaron temor a sufrir robos y más pérdidas de bienes mientras permanecen evacuadas por la emergencia.",
@@ -373,6 +1923,27 @@
       "etiquetas": [
         "Nacional",
         "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "71306ac1d75b",
+      "titulo": "Energía nuclear: lanzan licitación para construir la cuarta central nuclear del país en le predio de Atucha",
+      "resumen": "Se trata de una central con tecnología de reactor modular pequeño (SMR) de 200 a 400 MW, que estará en el predio contiguo a Atucha. Una empresa privada tendrá derecho de preferencia para igualar ofertas.",
+      "enlace": "https://www.ambito.com/energia/nuclear-lanzan-licitacion-construir-la-cuarta-central-nuclear-del-pais-n6357684",
+      "fecha_publicacion": "2026-12-19T12:11:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Energía",
+        "Ciencia",
+        "Tecnología"
       ]
     },
     {
@@ -428,6 +1999,23 @@
         "Medio de Comunicación",
         "Sociedad",
         "Justicia"
+      ]
+    },
+    {
+      "id": "f09570fb91b7",
+      "titulo": "Se acumulan miles de autos chinos en los puertos y crece la preocupación por el stock parado",
+      "resumen": "El desembarco de marcas chinas multiplicó la oferta pero las ventas no acompañan. Un video que muestra los vehículos en el puerto refleja el fenómeno",
+      "enlace": "https://www.iprofesional.com/autos/472732-autos-chinos-llegan-miles-de-unidades-a-puertos-y-crece-preocupacion-por-stock",
+      "fecha_publicacion": "2026-12-19T12:06:00-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-iprofesional-home",
+      "fuente_nombre": "iProfesional - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
       ]
     },
     {
@@ -1206,6 +2794,26 @@
         "Medio de Comunicación",
         "Cultura y Deportes",
         "Fútbol"
+      ]
+    },
+    {
+      "id": "981117656108",
+      "titulo": "En soledad y sin respaldos, De la Rúa llevó el país a su más grande desastre",
+      "resumen": "El 19 y 20 de diciembre de 2001, una tragedia política y social inauguraba el siglo XXI. El gobierno de la Alianza puso fin al menemismo y su saga de escándalos y corrupción, pero terminaría en un gran fracaso potenciado por los sobornos en el Senado.",
+      "enlace": "https://www.clarin.com/politica/soledad-respaldos-rua-llevo-pais-grande-desastre_0_n885htc08V.html",
+      "fecha_publicacion": "2026-12-19T10:32:46-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-clarin-politica",
+      "fuente_nombre": "Clarín - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno",
+        "Senado"
       ]
     },
     {
@@ -2341,6 +3949,27 @@
       "etiquetas": [
         "Nacional",
         "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "16a11a992c27",
+      "titulo": "Polémica: el Gobierno avanza sobre 1800 hectáreas administradas por el INTA que fueron donadas hace 95 años para los niños",
+      "resumen": "Se trata de la Colonia Ferrari, en el partido bonaerense de Maipú; la AABE abrió un expediente para evaluar su eventual venta; una fundación que produce alimentos para 180 chicos y asiste a 300 familias recurrió a la Justicia",
+      "enlace": "https://www.lanacion.com.ar/economia/campo/polemica-el-gobierno-avanza-sobre-1800-hectareas-administradas-por-el-inta-que-fueron-donadas-hace-nid17122026/",
+      "fecha_publicacion": "2026-12-19T06:36:23-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-economia",
+      "fuente_nombre": "La Nación - Economía",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno",
+        "Economía",
+        "Inta"
       ]
     },
     {
@@ -7213,6 +8842,23 @@
       ]
     },
     {
+      "id": "74ea2434755a",
+      "titulo": "Llevaron un iceberg de 10.000 años desde Alaska hasta Iowa para resolver la falta de agua: el final menos pensado",
+      "resumen": "En 1977, un bloque de más de una tonelada viajó miles de kilómetros para probar si el hielo polar podía abastecer zonas áridas, pero la logística chocó con la física",
+      "enlace": "https://www.lanacion.com.ar/ciencia/llevaron-un-iceberg-de-10000-anos-desde-alaska-hasta-iowa-para-resolver-la-falta-de-agua-el-final-nid17122026/",
+      "fecha_publicacion": "2026-12-18T14:34:08-03:00",
+      "version_id": "2026-12-19-1630",
+      "fuente_id": "ar-lanacion-ciencia",
+      "fuente_nombre": "La Nación - Ciencia",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Ciencia, Tecnología y Educación",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
       "id": "8b970ddfb4b2",
       "titulo": "Quién es la ex empleada de Scatturice que llegó al gobierno de Trump",
       "resumen": "Caroline Wren recaudó fondos para la campaña electoral republicana y trabajó para la consultora que la SIDE contrató para abrir puertas en Washington. Leer más",
@@ -9502,1712 +11148,6 @@
       "version_id": "2026-12-18-1337",
       "fuente_id": "ar-cronista-general",
       "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d1c47641a77b",
-      "titulo": "Bitcoin pierde más de 3%, roza los u$s44.000 y sufre los efectos de la política monetaria",
-      "resumen": "Las políticas de los bancos centrales marcan el ritmo del sector, condicionando el rebote de las criptomonedas. Los fondos cotizados acumulan seis jornadas consecutivas de salidas netas, superando los u$s1.100 millones en retiros totales.",
-      "enlace": "https://www.ambito.com/finanzas/bitcoin-pierde-mas-3-roza-los-us44000-y-sufre-los-efectos-la-politica-monetaria-n6357335",
-      "fecha_publicacion": "2026-12-18T11:17:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-ambito-finanzas",
-      "fuente_nombre": "Ámbito Financiero - Finanzas",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Política"
-      ]
-    },
-    {
-      "id": "c1cb5f396c41",
-      "titulo": "ANSES deposita $61.510 extra en diciembre: estos beneficiarios lo cobran sin trámite previo",
-      "resumen": "El refuerzo alimentario se actualiza por inflación y se acredita sin trámite, siendo compatible con otras asistencias.",
-      "enlace": "https://www.ambito.com/informacion-general/anses-deposita-61510-extra-diciembre-estos-beneficiarios-lo-cobran-tramite-previo-n6356386",
-      "fecha_publicacion": "2026-12-18T11:16:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "7229fbdda17f",
-      "titulo": "La UTN sufrió un ciberataque de ransomware: restauró sus sistemas centrales con copias de seguridad en cintas magnéticas",
-      "resumen": "El ataque afectó las bases de datos del Rectorado y cifró copias de seguridad accesibles desde la red. Los sistemas volvieron a funcionar con restricciones y aún falta sincronizarlos con las facultades regionales. La universidad identificó el ransomware como DeadLock por los mensajes que aparecieron en los equipos cifrados.",
-      "enlace": "https://www.clarin.com/tecnologia/utn-sufrio-ciberataque-ransomware-restauro-sistemas-centrales-copias-seguridad-cintas-magneticas_0_XCAcfiYYVR.html",
-      "fecha_publicacion": "2026-12-18T11:15:37-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-tecnologia",
-      "fuente_nombre": "Clarín - Tecnología",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Universidad",
-        "Utn",
-        "Sociedad"
-      ]
-    },
-    {
-      "id": "8533bef6eeb7",
-      "titulo": "Hernán Casciari, de ver sufrir a su padre por el trabajo a vivir de contar historias",
-      "resumen": "Hernán Casciari cuenta por qué dejó las editoriales, cómo creó Orsai con sus lectores y qué aprendió de su padre sobre trabajar de lo que ama",
-      "enlace": "https://www.iprofesional.com/negocios/472615-hernan-casciari-y-por-que-prefiere-regalar-sus-cuentos-antes-que-venderlos",
-      "fecha_publicacion": "2026-12-18T11:10:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Trabajo"
-      ]
-    },
-    {
-      "id": "727426aff69e",
-      "titulo": "Apple Vision Pro pierde presencia en el 99% de tiendas de EEUU y apunta a gafas IA",
-      "resumen": "Apple retiró el stock presencial del Vision Pro en 266 de sus 269 locales de Estados Unidos por la baja demanda, y recortó personal del proyecto",
-      "enlace": "https://www.iprofesional.com/tecnologia/472641-apple-vision-pro-cae-en-ventas-y-desaparece-de-tiendas-en-eeuu",
-      "fecha_publicacion": "2026-12-18T11:07:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-tecnologia",
-      "fuente_nombre": "iProfesional - Tecnología",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "e535d3df9ee4",
-      "titulo": "El Gobierno recibirá otra ayuda multimillonaria de EE.UU. para más cazas F-16 y armas",
-      "resumen": "El nuevo aporte se agrega a una asistencia inicial de u$s40 millones. La Fuerza Aérea ya recibió la mitad de la flota comprada a Dinamarca",
-      "enlace": "https://www.iprofesional.com/negocios/472639-el-gobierno-recibira-otros-fondos-de-eeuu-para-mas-cazas-f-16",
-      "fecha_publicacion": "2026-12-18T11:03:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-economia",
-      "fuente_nombre": "iProfesional - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno"
-      ]
-    },
-    {
-      "id": "64091035070e",
-      "titulo": "Empleadas domésticas: para qué sirve el nuevo certificado de ingresos y por qué no es un recibo de sueldo",
-      "resumen": "ARCA habilitó una herramienta gratuita para que las trabajadoras puedan acreditar sus ingresos ante terceros. Qué cambia y qué lo diferencia del recibo de sueldo.",
-      "enlace": "https://www.cronista.com/economia-politica/empleadas-domesticas-para-que-sirve-el-nuevo-certificado-de-ingresos-y-por-que-no-es-un-recibo-de-sueldo/",
-      "fecha_publicacion": "2026-12-18T11:01:56-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "ea2ac428b868",
-      "titulo": "Trump designó en un cargo clave de la Casa Blanca a una asesora que trabajó para la SIDE de Milei",
-      "resumen": "Caroline Wren habría integrado la consultora de lobby que contrató la SIDE en 2025 y asumiría en enero.",
-      "enlace": "https://www.cronista.com/economia-politica/trump-designo-en-un-cargo-clave-de-la-casa-blanca-a-una-asesora-que-trabajo-para-la-side-de-milei/",
-      "fecha_publicacion": "2026-12-18T11:01:11-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "2b703dbbe4b6",
-      "titulo": "Rosa Montero, Manuel Rivas y Alana S. Portero encabezan la lista de autores que España traerá a la Feria del Libro",
-      "resumen": "Mientras el PP y Vox negocian los términos de la España de los próximos años, la delegación que llegará a Buenos Aires mantiene el lema \"El poder de las letras: memoria, exilio y democracia\". Rosa Montero, Manuel Rivas, Sara Barquinero y Pol Guasch integran una comitiva de más de 70 escritores y artistas que llegará a Buenos Aires.",
-      "enlace": "https://www.clarin.com/cultura/rosa-montero-manuel-rivas-alana-s-portero-encabezan-lista-autores-espana-traera-feria-libro_0_4Vqc55mnEc.html",
-      "fecha_publicacion": "2026-12-18T10:58:30-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-cultura",
-      "fuente_nombre": "Clarín - Cultura",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Cultura y Deportes",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Cultura y Deportes",
-        "Libro"
-      ]
-    },
-    {
-      "id": "411cd1bc8266",
-      "titulo": "Quiénes son los camaristas que votaron sacarle la tobillera a Cristina Kirchner",
-      "resumen": "La Sala IV de la Cámara Federal de Casación Penal ordeno que le retiraran el dispositivo a la ex mandataria y eliminó las restricciones que tenía para recibir visitas en su departamento. Leer más",
-      "enlace": "https://www.perfil.com/politica/quienes-son-los-camaristas-que-votaron-sacarle-la-tobillera-a-cristina-kirchner-a2ile3b9OxVH",
-      "fecha_publicacion": "2026-12-18T10:55:57-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "4948229b7310",
-      "titulo": "Villarruel sobre el Gobierno: \"Ardidos como si tuvieran una insolación\"",
-      "resumen": "En redes sociales, la vicepresidenta ametralló con tuits el discurso de Luis Petri en el Congreso y la gestión de Carlos Presti en el Ministerio de Defensa. Leer más",
-      "enlace": "https://www.perfil.com/politica/villarruel-sobre-el-gobierno-ardidos-como-si-tuvieran-una-insolacion-admcE2V9blsA",
-      "fecha_publicacion": "2026-12-18T10:53:50-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno",
-        "Ministerio"
-      ]
-    },
-    {
-      "id": "f26541531ed7",
-      "titulo": "Bullrich volvió a advertir sobre la economía y planteó la necesidad de un acuerdo con Macri de cara a las elecciones",
-      "resumen": "La senadora oficialista pidió mirar “cómo está cada familia” y aseguró que eso implica “la diferencia entre ganar y perder” los comicios del año próximo",
-      "enlace": "https://www.lanacion.com.ar/politica/bullrich-volvio-a-advertir-sobre-la-economia-y-planteo-la-necesidad-de-un-acuerdo-con-macri-de-cara-nid18122026/",
-      "fecha_publicacion": "2026-12-18T10:52:35-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-politica",
-      "fuente_nombre": "La Nación - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Elecciones",
-        "Economía"
-      ]
-    },
-    {
-      "id": "f254c3f8dd81",
-      "titulo": "El Chaltén: buscan a dos turistas argentinos desaparecidos desde hace cuatro días",
-      "resumen": "Habían empezado la travesía “Vuelta al Huemul” con un grupo, pero regresaron antes por su cuenta. Desde entonces no hubo novedades de su paradero.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/18/el-chalten-buscan-a-dos-turistas-argentinos-desaparecidos-desde-hace-cuatro-dias/",
-      "fecha_publicacion": "2026-12-18T10:52:26-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-pagina12-sociedad",
-      "fuente_nombre": "Página/12 - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "7e84d3372066",
-      "titulo": "Ley Hojarasca: de qué se trata y qué normas dejan de regir tras la sanción del Senado",
-      "resumen": "Fue el único de los tres proyectos centrales del oficialismo que obtuvo sanción definitiva. La Cámara alta sancionó el proyecto de Federico Sturzenegger que elimina 66 regulaciones, entre ellas la famosa Ley del Lobizón. Leer más",
-      "enlace": "https://www.perfil.com/politica/ley-hojarasca-de-que-se-trata-y-que-normas-dejan-de-regir-tras-la-sancion-del-senado-aHH5K5E6KirV",
-      "fecha_publicacion": "2026-12-18T10:52:07-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Normativa y Datos Oficiales",
-        "Ley"
-      ]
-    },
-    {
-      "id": "6ddc736379c9",
-      "titulo": "La Patagonia, en guardia ante el probable estallido de una temida plaga",
-      "resumen": "La tucura sapo puede ocasionar severos daños a la vegetación cuando aumenta considerablemente su densidad. Los estallidos poblacionales se producen aproximadamente cada tres años. Durante una jornada en Santa Cruz, especialistas del Senasa y Conicet brindaron claves para su control.",
-      "enlace": "https://www.clarin.com/rural/patagonia-guardia-probable-estallido-temida-plaga_0_aw2JepMXln.html",
-      "fecha_publicacion": "2026-12-18T10:50:14-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-rural",
-      "fuente_nombre": "Clarín - Rural",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Conicet"
-      ]
-    },
-    {
-      "id": "d80056ea9f24",
-      "titulo": "A 43 años del regreso de la democracia, hay 506 militares presos por la represión ilegal",
-      "resumen": "Un informe de la Procuración General de la Nación reveló que 433 cumplen prisión domiciliaria y otros 73 están alojados en cárceles. Desde la reapertura de los juicios se condenó a 1.263 personas. Los indultos de Menem a los jefes guerrilleros, en cambio, nunca fueron anulados.",
-      "enlace": "https://www.clarin.com/politica/43-anos-regreso-democracia-506-militares-presos-represion-ilegal_0_jUQjM7aFyg.html",
-      "fecha_publicacion": "2026-12-18T10:47:49-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-politica",
-      "fuente_nombre": "Clarín - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "c43fc77d02a4",
-      "titulo": "El Chaltén: buscan a una pareja de turistas que desaparecieron tras separarse de su grupo",
-      "resumen": "María José Sanabria, de 35 años, y Mauro Alejandro Maidana, de 34, oriundos de Buenos Aires, fueron vistos por última vez el lunes. Agentes del Parque Nacional Los Glaciares, la comisión de Auxilio de El Chaltén y Gendarmería Nacional coordinan un amplio operativo de búsqueda.",
-      "enlace": "https://www.clarin.com/sociedad/chalten-buscan-pareja-turistas-desaparecieron-separarse-grupo_0_x8ThU8gl83.html",
-      "fecha_publicacion": "2026-12-18T10:44:40-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-sociedad",
-      "fuente_nombre": "Clarín - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "97a488de36fb",
-      "titulo": "Sin PASO, el plan de Kicillof enfrenta resistencias dentro del peronismo bonaerense",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Sin PASO, el plan de Kicillof enfrenta resistencias dentro del peronismo bonaerense La suspensión de las PASO nacionales de 2027, impulsada por el gobierno de Javier Milei, abrió una nueva disputa dentro del peronismo y complicó la estrategia elect",
-      "enlace": "https://mediosrioja.com.ar/sin-paso-el-plan-de-kicillof-enfrenta-resistencias-dentro-del-peronismo-bonaerense/",
-      "fecha_publicacion": "2026-12-18T10:44:27-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno"
-      ]
-    },
-    {
-      "id": "02de107fc46a",
-      "titulo": "Se amplía la protesta contra la gestión de Milei y los movimientos sociales salen a las calles junto a la CGT",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Se amplía la protesta contra la gestión de Milei y los movimientos sociales salen a las calles junto a la CGT La UTEP confirmó su adhesión al paro del 21 de diciembre y prepara movilizaciones y ollas populares en todo el país. Referentes sociales a",
-      "enlace": "https://mediosrioja.com.ar/se-amplia-la-protesta-contra-la-gestion-de-milei-y-los-movimientos-sociales-salen-a-las-calles-junto-a-la-cgt/",
-      "fecha_publicacion": "2026-12-18T10:42:52-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gestión"
-      ]
-    },
-    {
-      "id": "9e34af383798",
-      "titulo": "En plena madrugada, la Legislatura aprobó el presupuesto de Kicillof",
-      "resumen": "Ingresó al Senado, prevé un gasto de 58,5 billones, un 25% más que este año. Comienzan ahora las discusiones internas y con la oposición para avanzar con el paquete que incluye también ley impositiva y endeudamiento.",
-      "enlace": "https://www.clarin.com/politica/plena-madrugada-legislatura-aprobo-presupuesto-kicillof_0_r9vO3wWM8p.html",
-      "fecha_publicacion": "2026-12-18T10:42:37-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-politica",
-      "fuente_nombre": "Clarín - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Legislatura",
-        "Economía"
-      ]
-    },
-    {
-      "id": "67e4cfc81013",
-      "titulo": "José Rosa: “A pesar de la recesión, La Rioja sostiene al sector turístico con políticas públicas”",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja José Rosa: “A pesar de la recesión, La Rioja sostiene al sector turístico con políticas públicas” El secretario de Turismo de la provincia visitó los estudios de MEDIOS RIOJA, y presentó los alcances del programa Movete por La Rioja en Verano, dest",
-      "enlace": "https://mediosrioja.com.ar/jose-rosa-a-pesar-de-la-recesion-la-rioja-sostiene-al-sector-turistico-con-politicas-publicas/",
-      "fecha_publicacion": "2026-12-18T10:41:34-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "8cc51bc75880",
-      "titulo": "Exportaciones mineras 2026: récord por sobre los u$s8.000 millones",
-      "resumen": "En once meses las ventas superaron todo 2025 un 33%, con el litio en alza y superávit de USD 7.088 millones en los principales proyectos.",
-      "enlace": "https://www.iprofesional.com/energia/472590-exportaciones-mineras-record-historico-de-8089-millones-de-dolares-en-2026",
-      "fecha_publicacion": "2026-12-18T10:41:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-economia",
-      "fuente_nombre": "iProfesional - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Litio"
-      ]
-    },
-    {
-      "id": "993f4d0d34cd",
-      "titulo": "LA RIOJA POR ENCIMA DE LA MEDIA NACIONAL EN MORTALIDAD INFANTIL",
-      "resumen": "Son datos de Salud de la Nación de 2025. La Rioja registró una tasa de 14,4 y aumentó 2,7 puntos respecto de 2024 (estaba en 11,7). A nivel nacional el",
-      "enlace": "https://riojavirtual.com.ar/la-rioja-tiene-la-tasa-de-mortalidad-infantil-mas-alta-del-pais/",
-      "fecha_publicacion": "2026-12-18T10:34:19-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "lr-rioja-virtual",
-      "fuente_nombre": "Rioja Virtual",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Salud"
-      ]
-    },
-    {
-      "id": "ac1126bae8d1",
-      "titulo": "Con el dato de inflación, las bandas del dólar se ajustarán un 1,5% y el techo superará los $2060 a fines de enero de 2027",
-      "resumen": "La entidad monetaria ajustó los límites del margen de flotación del tipo de cambio oficial para el próximo mes del año a partir del dato de IPC de noviembre",
-      "enlace": "https://www.lanacion.com.ar/economia/actualizacion-de-la-banda-cambiaria-a-cuanto-puede-llegar-el-dolar-en-enero-sin-intervencion-del-nid16122026/",
-      "fecha_publicacion": "2026-12-18T10:32:18-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Dólar",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "90c00b3ddd46",
-      "titulo": "Andrés López: “Se está haciendo una destrucción de capacidades productivas probablemente irreversible”",
-      "resumen": "Estudió Economía en la Universidad de Buenos Aires (UBA), y luego completó su doctorado; fue presidente de la Asociación Argentina de Economía Política (AAEP); es director del Instituto Interdisciplinario de Economía Política (IIEP, UBA-CONICET)",
-      "enlace": "https://www.lanacion.com.ar/economia/andres-lopez-se-esta-haciendo-una-destruccion-de-capacidades-productivas-probablemente-irreversible-nid13122026/",
-      "fecha_publicacion": "2026-12-18T10:31:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Política",
-        "Economía",
-        "Ciencia"
-      ]
-    },
-    {
-      "id": "c5ae998f9f26",
-      "titulo": "La fuerte crecida de los ríos por el Súper Niño mantiene en vilo al Litoral: hay más de 1.700 evacuados y alerta naranja por tormentas",
-      "resumen": "En Chaco, unos 10 municipios se encuentran en alerta por una posible evacuación. Además este viernes hay alerta naranja por tormentas en ocho provincias.",
-      "enlace": "https://www.clarin.com/sociedad/fuerte-crecida-rios-super-nino-mantiene-vilo-litoral-1700-evacuados-alerta-naranja-tormentas_0_Fpzx8BT5Sr.html",
-      "fecha_publicacion": "2026-12-18T10:30:13-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-sociedad",
-      "fuente_nombre": "Clarín - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "8c3e11aec0f8",
-      "titulo": "Crimen de Emir en Vichigasta: la hermana del niño asesinado irá a juicio junto a su pareja",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Crimen de Emir en Vichigasta: la hermana del niño asesinado irá a juicio junto a su pareja El Juzgado de Instrucción de Violencia de Género y Protección Integral de Menores de la Segunda Circunscripción Judicial, con sede en Chilecito, a cargo de l",
-      "enlace": "https://mediosrioja.com.ar/crimen-de-emir-en-vichigasta-la-hermana-del-nino-asesinado-ira-a-juicio-junto-a-su-pareja/",
-      "fecha_publicacion": "2026-12-18T10:28:53-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Juzgado"
-      ]
-    },
-    {
-      "id": "a01c2b6cf01b",
-      "titulo": "El Municipio Capital adhiere al asueto administrativo del 24 y 30 de diciembre",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja El Municipio Capital adhiere al asueto administrativo del 24 y 30 de diciembre La medida alcanza al personal de la Administración Pública Municipal en consonancia con lo dispuesto por el Gobierno provincial. Se garantiza la prestación de los servic",
-      "enlace": "https://mediosrioja.com.ar/el-municipio-capital-adhiere-al-asueto-administrativo-del-24-y-30-de-diciembre/",
-      "fecha_publicacion": "2026-12-18T10:24:47-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno",
-        "Municipio"
-      ]
-    },
-    {
-      "id": "ea709e9c2964",
-      "titulo": "El mameluco de Milei y las zapatillas de Marín: YPF se asocia con dos marcas para lanzar ropa y calzado oficial de la petrolera",
-      "resumen": "En el brindis de fin de año, el ejecutivo se mostró con las zapatillas que adoptó para siempre; celebró el récord de producción de hidrocarburos",
-      "enlace": "https://www.lanacion.com.ar/economia/el-mameluco-de-milei-y-las-zapatillas-de-marin-ypf-se-asocia-con-dos-marcas-para-lanzar-ropa-y-nid18122026/",
-      "fecha_publicacion": "2026-12-18T10:24:42-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "7e08083da6ee",
-      "titulo": "Gremio lechero ATILRA aumentó la cuota sindical y disparó malestar en empleados y lácteas",
-      "resumen": "ATILRA justificó el ajuste en la necesidad de sostener sus servicios y finanzas. Crecen los reclamos por el incremento compulsivo y sin aviso",
-      "enlace": "https://www.iprofesional.com/negocios/472633-gremio-lechero-atilra-subio-la-cuota-sindical-y-disparo-malestar",
-      "fecha_publicacion": "2026-12-18T10:24:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Finanzas"
-      ]
-    },
-    {
-      "id": "ff29e8b46320",
-      "titulo": "Uno de los empresarios del año busca dar vuelta el tablero de las lácteas con la compra de una icónica y una “tapada”",
-      "resumen": "Además, su empresa prevé duplicar la capacidad productiva, que hoy le genera ingresos anuales por u$s 300 millones",
-      "enlace": "https://www.cronista.com/negocios/uno-de-los-empresarios-del-ano-busca-dar-vuelta-el-tablero-de-las-lacteas-con-la-compra-de-una-iconica-y-una-tapada/",
-      "fecha_publicacion": "2026-12-18T10:19:04-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "64081e7de830",
-      "titulo": "J.P.Morgan espera tener listo el cifrado poscuántico en julio",
-      "resumen": "La presión sobre el sector crece tras las advertencias de la NSA y de las tecnológicas estadounidenses. Reemplazar un cifrado de décadas implica actualizar sistemas, servidores y dispositivos.",
-      "enlace": "https://www.ambito.com/finanzas/jpmorgan-espera-tener-listo-el-cifrado-poscuantico-julio-n6357328",
-      "fecha_publicacion": "2026-12-18T10:19:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-ambito-finanzas",
-      "fuente_nombre": "Ámbito Financiero - Finanzas",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "48f0b206bb5f",
-      "titulo": "Intelectuales, periodistas, artistas y universitarios participarán de un acto para respaldar a Salvia",
-      "resumen": "Será esta tarde en El Picadero. El titular del Observatorio de la Deuda Social de la UCA fue blanco de ataques por parte del Presidente, luego de la difusión de los datos de pobreza.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/18/intelectuales-periodistas-artistas-y-universitarios-participaran-de-un-acto-para-respaldar-a-salvia/",
-      "fecha_publicacion": "2026-12-18T10:18:09-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-pagina12-sociedad",
-      "fuente_nombre": "Página/12 - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "340de6503556",
-      "titulo": "En su histórico edificio: la Bolsa de Comercio de Rosario abre un centro de innovación para conectar empresas tecnológicas e inversores",
-      "resumen": "El espacio comenzará a funcionar durante el primer semestre de 2027; en su presentación se difundieron dos estudios sobre las inversiones en tecnología para el agro",
-      "enlace": "https://www.lanacion.com.ar/economia/campo/en-su-historico-edificio-la-bolsa-de-comercio-de-rosario-abre-un-centro-de-innovacion-para-conectar-nid18122026/",
-      "fecha_publicacion": "2026-12-18T10:12:17-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Agro",
-        "Comercio",
-        "Ciencia"
-      ]
-    },
-    {
-      "id": "fab37e200967",
-      "titulo": "La industria metalúrgica volvió a caer en noviembre y registró su peor nivel de uso de la capacidad instalada en una década",
-      "resumen": "La actividad retrocedió un 1,9% interanual y acumula una contracción del 4,7% en 2026. Las fábricas operan al 42,4% de su capacidad productiva, mientras que siete de los ocho rubros relevados registraron caídas. Leer más",
-      "enlace": "https://www.perfil.com/economia/la-industria-metalurgica-volvio-a-caer-en-noviembre-y-registro-su-peor-nivel-de-capacidad-instalada-en-una-decada-aTv102j1FFQM",
-      "fecha_publicacion": "2026-12-18T10:11:34-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "356892e9dad3",
-      "titulo": "Aguinaldo del IPS: cuándo cobran los jubilados estatales y docentes de la provincia de Buenos Aires en diciembre 2026",
-      "resumen": "El Instituto de Previsión Social informó las fechas para el cobro del Sueldo Anual Complementario; todo lo que tenés que saber",
-      "enlace": "https://www.lanacion.com.ar/economia/aguinaldo-del-ips-cuando-cobran-los-jubilados-estatales-y-docentes-de-la-provincia-de-buenos-aires-nid15122026/",
-      "fecha_publicacion": "2026-12-18T10:09:54-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Docentes"
-      ]
-    },
-    {
-      "id": "c6eac20ed071",
-      "titulo": "Cuándo se paga el aguinaldo para empleadas domésticas en diciembre 2026",
-      "resumen": "La segunda cuota del Sueldo Anual Complementario (SAC) tiene una fecha límite de cobro; conocé qué dice la normativa",
-      "enlace": "https://www.lanacion.com.ar/economia/cuando-se-paga-el-aguinaldo-para-empleadas-domesticas-en-diciembre-2026-nid15122026/",
-      "fecha_publicacion": "2026-12-18T10:09:03-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Normativa y Datos Oficiales",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Normativa y Datos Oficiales",
-        "Normativa"
-      ]
-    },
-    {
-      "id": "70547616881d",
-      "titulo": "La justicia precisó los alcances de una condena, ordenó una nueva investigación y repudió las agresiones de ayer",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja La justicia precisó los alcances de una condena, ordenó una nueva investigación y repudió las agresiones de ayer El Tribunal, de juicio de la Camara Tercera en lo Criminal y Correccional, explicó los alcances de la resolución y las circunstancias p",
-      "enlace": "https://mediosrioja.com.ar/la-justicia-preciso-los-alcances-de-una-condena-ordeno-una-nueva-investigacion-y-repudio-las-agresiones-de-ayer/",
-      "fecha_publicacion": "2026-12-18T09:55:45-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Investigación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "74093b80ffeb",
-      "titulo": "Ordenan a un banco readecuar la cuota de un crédito UVA para que no supere el 35% del salario",
-      "resumen": "La Justicia porteña dispuso que el banco ajuste las cuotas de un préstamo UVA para proteger los ingresos básicos de una mujer en situación vulnerable",
-      "enlace": "https://www.iprofesional.com/legales/472622-credito-prendario-uva-la-justicia-limito-las-cuotas-al-35-de-los-ingresos",
-      "fecha_publicacion": "2026-12-18T09:52:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "dff7d08440f9",
-      "titulo": "Caputo celebró la inflación mayorista del 0% y destacó un dato que solo se registró tres veces desde 2016",
-      "resumen": "El indicador registró su nivel más bajo desde mayo de 2025 y acumula un aumento del 24,7% en lo que va del año. Qué hay detrás del resultado que celebraron desde el Gobierno. Leer más",
-      "enlace": "https://www.perfil.com/economia/caputo-celebro-la-inflacion-mayorista-del-0-y-destaco-un-dato-que-solo-se-registro-tres-veces-desde-2016-abYUz3n5kHoT",
-      "fecha_publicacion": "2026-12-18T09:38:33-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno",
-        "Economía",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "f6ed3e843b13",
-      "titulo": "ATE dio a conocer el listado de vuelos afectados por las medidas de fuerza entre el 22 y el 31 de diciembre",
-      "resumen": "El gremio difundió el detalle por fecha, aeropuerto, compañía y número de vuelo. Comodoro Rivadavia y Salta concentran dos de cada tres operaciones alcanzadas por la medida. Leer más",
-      "enlace": "https://www.perfil.com/politica/ate-dio-a-conocer-el-listado-de-vuelos-afectados-por-las-medidas-de-fuerza-entre-el-22-y-el-31-de-diciembre-ajrTv6k4kIPc",
-      "fecha_publicacion": "2026-12-18T09:35:02-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "136e72446914",
-      "titulo": "La verdad sobre el Tamiflu contra la gripe y su posible mayor riesgo de muerte, según publica The Lancet",
-      "resumen": "El trabajo en la prestigiosa revista científica pone en entredicho el uso de este fármaco en pacientes internados graves. Allí se explica que es el primer estudio que pone a prueba el medicamento en esa instancia y marca el problema.",
-      "enlace": "https://www.clarin.com/sociedad/verdad-tamiflu-gripe-posible-mayor-riesgo-muerte-publica-the-lancet_0_VLsDJjGfX0.html",
-      "fecha_publicacion": "2026-12-18T09:33:15-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-sociedad",
-      "fuente_nombre": "Clarín - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Trabajo"
-      ]
-    },
-    {
-      "id": "a6fedf04c1a7",
-      "titulo": "Desactivaron un paquete con explosivos en el edificio central de YPF",
-      "resumen": "Se recibió este jueves en la Torre Madero YPF. Durante el escaneo de correspondencia de rutina se detectó que contenía explosivos, por lo que se dio intervención a las fuerzas de seguridad. Fue desactivado sin incidentes.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/18/desactivaron-un-paquete-con-explosivos-en-el-edificio-central-de-ypf/",
-      "fecha_publicacion": "2026-12-18T09:32:17-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Seguridad"
-      ]
-    },
-    {
-      "id": "89cf22c992ff",
-      "titulo": "Trágico choque entre una camioneta y un auto en Río Negro: hay dos muertos y dos heridos graves",
-      "resumen": "El violento accidente de tránsito ocurrió sobre la Ruta Provincial 1 del distrito patagónico, a la altura de una curva pronunciada. En la camioneta viajaban obreros de la construcción. En la ruta 9 un triple choque dejó un muerto.",
-      "enlace": "https://www.clarin.com/sociedad/tragico-choque-camioneta-auto-rio-negro-muertos-heridos-graves_0_teCzQpYCz5.html",
-      "fecha_publicacion": "2026-12-18T09:29:48-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-sociedad",
-      "fuente_nombre": "Clarín - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "efccd0d14797",
-      "titulo": "Cofundador de Anthropic asegura que la singularidad de la IA ya empezó",
-      "resumen": "Jack Clark sostiene que la IA ya empezó a superar a los humanos. Otros especialistas lo ponen en duda y hablan de ciencia ficción.",
-      "enlace": "https://www.iprofesional.com/tecnologia/472618-cofundador-de-anthropic-asegura-que-la-singularidad-de-la-ia-ya-empezo",
-      "fecha_publicacion": "2026-12-18T09:28:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-tecnologia",
-      "fuente_nombre": "iProfesional - Tecnología",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia"
-      ]
-    },
-    {
-      "id": "4a855d882850",
-      "titulo": "Qué se sabe de la entrevista de Milei con Pedro Rosemblat: posible fecha, hora y lugar",
-      "resumen": "El Presidente invitó al conductor de Gelatina a un mano a mano en vivo en Casa Rosada. Se haría tras su regreso de EEUU este viernes a la noche",
-      "enlace": "https://www.iprofesional.com/actualidad/472586-que-se-sabe-de-la-entrevista-de-milei-con-rosemblat-posible-fecha-hora-y-lugar",
-      "fecha_publicacion": "2026-12-18T09:26:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "26555c9ea86d",
-      "titulo": "Del manejo ganadero a la maquinaria agrícola: más de 1.600 personas se capacitaron con el INTA y el RENATRE",
-      "resumen": "Organizar el pastoreo con alambrados eléctricos, reconocer plantas tóxicas para el ganado o calibrar una pulverizadora son tareas que requieren conocimientos específicos y tienen consecuencias directas para la producción y la seguridad de quienes trabajan en el campo. A partir de su convenio de cooperación, el INTA y el Registro Nacional ",
-      "enlace": "https://www.argentina.gob.ar/noticias/del-manejo-ganadero-la-maquinaria-agricola-mas-de-1600-personas-se-capacitaron-con-el-inta",
-      "fecha_publicacion": "2026-12-18T09:24:13-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-inta-noticias",
-      "fuente_nombre": "INTA - Noticias Agropecuarias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Centro de Investigación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Centro de Investigación",
-        "Economía",
-        "Campo",
-        "Inta",
-        "Sociedad"
-      ]
-    },
-    {
-      "id": "215a6685a5e6",
-      "titulo": "La interna bajó la tensión por Malvinas tras una semana de alto voltaje: la próxima definición de choque",
-      "resumen": "La media sanción dejó una foto de unidad entre Karina Milei y el entorno de Santiago Caputo, con gestos cruzados en redes después de la semana del escándalo del PAMI de Santa Cruz. En el Senado, el oficialismo contaría con 38 votos para aprobar el proyecto, pero el título del Consejo de Asuntos Estratégicos sumaría apenas 32 y podría devo",
-      "enlace": "https://www.cronista.com/economia-politica/la-interna-bajo-la-tension-por-malvinas-tras-una-semana-de-alto-voltaje-la-proxima-definicion-de-choque/",
-      "fecha_publicacion": "2026-12-18T09:22:44-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado"
-      ]
-    },
-    {
-      "id": "aec1e6f1c3a0",
-      "titulo": "Cuánto gana un empleado de Starbucks en diciembre 2026",
-      "resumen": "Los salarios de trabajadores de cadenas de comidas rápidas llegaron este mes con una suma extraordinaria equivalento al 2,2% de sueldo.",
-      "enlace": "https://www.iprofesional.com/management/472500-cuanto-cobra-un-empleado-de-starbucks-en-diciembre-2026-montos",
-      "fecha_publicacion": "2026-12-18T09:22:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-economia",
-      "fuente_nombre": "iProfesional - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d9a538a2f2f1",
-      "titulo": "Internaron de urgencia a Carmen Barbieri por una fuerte infección urinaria",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Internaron de urgencia a Carmen Barbieri por una fuerte infección urinaria La conductora ingresó nuevamente en la Clínica Zabala con fiebre y dolores intensos, en lo que representa su cuarta internación en los últimos dos meses por cuadros vinculad",
-      "enlace": "https://mediosrioja.com.ar/internaron-de-urgencia-a-carmen-barbieri-por-una-fuerte-infeccion-urinaria/",
-      "fecha_publicacion": "2026-12-18T09:13:45-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "22a79d5f7943",
-      "titulo": "Intento de atentado en YPF: detectaron un paquete con explosivos en la sede central de la empresa",
-      "resumen": "Personal de seguridad de la petrolera interceptó el envío durante el control de la correspondencia. Lo retiraron sin incidentes y la Justicia investiga el caso.",
-      "enlace": "https://www.cronista.com/economia-politica/intento-de-atentado-en-ypf-detectaron-un-paquete-con-explosivos-en-la-sede-central-de-la-empresa/",
-      "fecha_publicacion": "2026-12-18T09:09:52-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia",
-        "Seguridad"
-      ]
-    },
-    {
-      "id": "3d9d646fae4d",
-      "titulo": "La China Suárez pidió una perimetral contra Wanda Nara y aseguran que tiene “mucho miedo”",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja La China Suárez pidió una perimetral contra Wanda Nara y aseguran que tiene “mucho miedo” La actriz solicitó una restricción de acercamiento de 300 metros y un botón antipánico luego de denunciar penalmente a la conductora por amenazas. La actriz E",
-      "enlace": "https://mediosrioja.com.ar/la-china-suarez-pidio-una-perimetral-contra-wanda-nara-y-aseguran-que-tiene-mucho-miedo/",
-      "fecha_publicacion": "2026-12-18T09:07:32-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "08c049b0f069",
-      "titulo": "El espíritu de la Navidad se hizo presente en el Parque de las Juventudes",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja El espíritu de la Navidad se hizo presente en el Parque de las Juventudes En la tarde del jueves, en el Parque de las Juventudes, se llevó a cabo la representación del Pesebre Viviente, una emotiva celebración organizada por la División Capellanía ",
-      "enlace": "https://mediosrioja.com.ar/el-espiritu-de-la-navidad-se-hizo-presente-en-el-parque-de-las-juventudes/",
-      "fecha_publicacion": "2026-12-18T09:04:30-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "a9696e2fd65c",
-      "titulo": "Milei, EN VIVO: el Presidente vuelve hoy al país para supervisar el avance por el Congreso del acuerdo comercial con EE.UU.",
-      "resumen": "Este viernes a las 23 hora argentina el mandatario emprenderá el regreso a Buenos Aires, luego de haber participado del G20 en Florida entre otras actividades. Su foco ahora está puesto en los acuerdos firmados con el país norteamericano.",
-      "enlace": "https://www.clarin.com/politica/milei-vivo-presidente-vuelve-hoy-pais-supervisar-avance-congreso-acuerdo-comercial-eeuu_0_F4oDYGpzRn.html",
-      "fecha_publicacion": "2026-12-18T09:02:17-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-politica",
-      "fuente_nombre": "Clarín - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Congreso"
-      ]
-    },
-    {
-      "id": "4ce2ce82d343",
-      "titulo": "Aguinaldo para empleadas domésticas: cómo se calcula el SAC en diciembre 2026",
-      "resumen": "La segunda cuota equivale a la mitad del mejor sueldo mensual del semestre; todo lo que hay que saber sobre el pago del aguinaldo del mes",
-      "enlace": "https://www.lanacion.com.ar/economia/aguinaldo-para-empleadas-domesticas-como-se-calcula-el-sac-en-diciembre-2026-nid16122026/",
-      "fecha_publicacion": "2026-12-18T08:58:55-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "cb8b10c31215",
-      "titulo": "Fecha de cobro de Anses: el calendario de pagos para este viernes 18 de diciembre",
-      "resumen": "El organismo previsional continúa con los pagos de jubilaciones superiores y AUE, entre otras prestaciones y asignaciones sociales",
-      "enlace": "https://www.lanacion.com.ar/economia/fecha-de-cobro-de-anses-el-calendario-de-pagos-para-este-viernes-18-de-diciembre-nid18122026/",
-      "fecha_publicacion": "2026-12-18T08:58:54-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "c22828b03773",
-      "titulo": "Fecha confirmada: cuándo se pagan los aguinaldos para los docentes y estatales de la provincia de Buenos Aires en diciembre 2026",
-      "resumen": "La Tesorería bonaerense fijó para el lunes 21 de diciembre el pago del medio aguinaldo; según el cronograma oficial, los fondos estarían depositados desde el sábado 19",
-      "enlace": "https://www.lanacion.com.ar/economia/fecha-confirmada-cuando-se-pagan-los-aguinaldos-para-los-docentes-y-estatales-de-la-provincia-de-nid16122026/",
-      "fecha_publicacion": "2026-12-18T08:58:49-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Docentes"
-      ]
-    },
-    {
-      "id": "56ae346458e6",
-      "titulo": "Fecha confirmada: cuándo me pagan el aguinaldo en diciembre 2026",
-      "resumen": "El cobro del SAC está previsto para un día exacto en el último mes de año, según la legislación; este concepto corresponde al 50% del sueldo de mayor remuneración mensual",
-      "enlace": "https://www.lanacion.com.ar/economia/fecha-confirmada-cuando-me-pagan-el-aguinaldo-en-diciembre-2026-nid06122026/",
-      "fecha_publicacion": "2026-12-18T08:57:08-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "97e59c7784ab",
-      "titulo": "La inflación desacelera, pero los salarios siguen atrás: cuándo la plata volvería a alcanzar",
-      "resumen": "Aunque los precios suben a un ritmo menor, el empleo formal sigue en retroceso y la recuperación de los ingresos avanza de manera dispar.",
-      "enlace": "https://www.cronista.com/economia-politica/la-inflacion-desacelera-pero-los-salarios-siguen-atras-el-ano-en-que-la-plata-volveria-a-alcanzar/",
-      "fecha_publicacion": "2026-12-18T08:57:01-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Inflación",
-        "Empleo"
-      ]
-    },
-    {
-      "id": "c77bcc72100c",
-      "titulo": "Cuándo se cobra el aguinaldo de diciembre 2026 en la Argentina: fecha de pago y a quiénes les corresponde",
-      "resumen": "La legislación establece una fecha límite para abonar el SAC de la segunda mitad del año; a quiénes les corresponde y cómo se calcula este concepto",
-      "enlace": "https://www.lanacion.com.ar/economia/cuando-se-cobra-el-aguinaldo-de-diciembre-2026-en-la-argentina-fecha-de-pago-y-a-quienes-les-nid02112026/",
-      "fecha_publicacion": "2026-12-18T08:56:59-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d103e5987efe",
-      "titulo": "Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula",
-      "resumen": "La segunda cuota del SAC tiene una fecha límite de pago en diciembre, que está prevista en la legislación; el monto corresponde al 50% del sueldo de mayor remuneración mensual",
-      "enlace": "https://www.lanacion.com.ar/economia/calendario-del-aguinaldo-2026-cuando-se-cobra-y-como-se-calcula-nid24112026/",
-      "fecha_publicacion": "2026-12-18T08:56:35-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "161ba2432b7d",
-      "titulo": "Milei festejó que la inflación mayorista dio 0% y deslizó que podría hacer otro recital con «La Banda Presidencial»",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Milei festejó que la inflación mayorista dio 0% y deslizó que podría hacer otro recital con «La Banda Presidencial» A través de su cuenta de X, el mandatario dio indicios de sus próximos pasos. Las sesiones extraordinarias, en carpeta. El president",
-      "enlace": "https://mediosrioja.com.ar/milei-festejo-que-la-inflacion-mayorista-dio-0-y-deslizo-que-podria-hacer-otro-recital-con-la-banda-presidencial/",
-      "fecha_publicacion": "2026-12-18T08:54:53-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Economía",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "b369b6ce6fa4",
-      "titulo": "Kicillof logró el Presupuesto 2027 y la Ley Impositiva, pero la Legislatura no aprobó nueva deuda",
-      "resumen": "Varios temas centrales para la administración de PBA pasarán a tratarse el martes 22.",
-      "enlace": "https://www.cronista.com/economia-politica/kicillof-logro-el-presupuesto-2027-y-la-ley-impositiva-pero-la-legislatura-no-aprobo-nueva-deuda/",
-      "fecha_publicacion": "2026-12-18T08:52:40-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Legislatura",
-        "Economía",
-        "Presupuesto"
-      ]
-    },
-    {
-      "id": "ffd31bc58535",
-      "titulo": "YPF: desactivaron un paquete de explosivos en el edificio de la empresa",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja YPF: desactivaron un paquete de explosivos en el edificio de la empresa Así lo pudo confirmar la NA con fuentes oficiales. Desactivaron ayer un paquete de explosivos en el edificio central de YPF, ubicado en el barrio porteño de Puerto Madero. Noti",
-      "enlace": "https://mediosrioja.com.ar/ypf-desactivaron-un-paquete-de-explosivos-en-el-edificio-de-la-empresa/",
-      "fecha_publicacion": "2026-12-18T08:49:06-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "1c7714fc5a47",
-      "titulo": "Súper RIGI: los cambios que introdujo el Senado para proteger a la industria nacional",
-      "resumen": "El Régimen de Incentivo a inversiones de más de u$s1.000 millones tendrá nuevas medidas de protección para proveedores nacionales",
-      "enlace": "https://www.iprofesional.com/impuestos/472612-super-rigi-cambios-senado-proteger-industria-nacional",
-      "fecha_publicacion": "2026-12-18T08:49:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado"
-      ]
-    },
-    {
-      "id": "b3c810030506",
-      "titulo": "El Banco de Japón subió la tasa a su nivel más alto en 31 años y se fortalece el yen",
-      "resumen": "La moneda japonesa rebotó frente al dólar tras la medida, aunque persiste la presión por el diferencial de tasas. El banco central reafirmó su estrategia restrictiva para combatir la inflación, alineándose con las políticas de otros bancos centrales.",
-      "enlace": "https://www.ambito.com/economia/el-banco-japon-subio-la-tasa-su-nivel-mas-alto-31-anos-y-se-fortalece-el-yen-n6357273",
-      "fecha_publicacion": "2026-12-18T08:47:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-ambito-economia",
-      "fuente_nombre": "Ámbito Financiero - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Dólar",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "476aa6564b7a",
-      "titulo": "La industria metalúrgica volvió a caer en noviembre y acumula un desplome del 4,7% en 2026",
-      "resumen": "El uso de la capacidad instalada alcanzó el 42,4%, el registro más bajo para ese mes desde 2016. En ese marco, siete rubros registraron retrocesos, mientras que energía y minería fueron los únicos con desempeños positivos.",
-      "enlace": "https://www.ambito.com/economia/la-industria-metalurgica-volvio-caer-noviembre-y-acumula-un-desplome-del-47-2026-n6357278",
-      "fecha_publicacion": "2026-12-18T08:46:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-ambito-economia",
-      "fuente_nombre": "Ámbito Financiero - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Minería",
-        "Energía",
-        "Normativa y Datos Oficiales"
-      ]
-    },
-    {
-      "id": "ba92b0e5e3d5",
-      "titulo": "El Senado aprobó por amplia mayoría el Presupuesto con el aumento para las universidades",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja El Senado aprobó por amplia mayoría el Presupuesto con el aumento para las universidades El proyecto de ley volverá a la Cámara de Diputados, que definirá el martes 22 de diciembre si apoya los cambios incorporados por la Cámara alta. El Senado apr",
-      "enlace": "https://mediosrioja.com.ar/el-senado-aprobo-por-amplia-mayoria-el-presupuesto-con-el-aumento-para-las-universidades/",
-      "fecha_publicacion": "2026-12-18T08:45:53-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Diputados",
-        "Economía"
-      ]
-    },
-    {
-      "id": "17e4471b1296",
-      "titulo": "Cuáles son los cambios en el Súper RIGI que protegen la industria nacional",
-      "resumen": "El Senado aprobó la medida por 42 votos a favor y 28 en contral, con cambios impulsados por el PRO y la UCR. La iniciativa volverá a Diputados. Leer más",
-      "enlace": "https://www.perfil.com/economia/cuales-son-los-cambios-en-el-super-rigi-que-protegen-la-industria-nacional-aAecq9D6QqJL",
-      "fecha_publicacion": "2026-12-18T08:42:23-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Diputados"
-      ]
-    },
-    {
-      "id": "39611dd351fe",
-      "titulo": "Cuántos sueldos se necesitan para comprar un Fiat Cronos, Toyota Hilux o Ford Territory",
-      "resumen": "Con los precios de diciembre y el último salario registrado, comprar un 0km puede demandar el doble de sueldos entre un modelo base y una pick up",
-      "enlace": "https://www.iprofesional.com/autos/472616-cuantos-sueldos-se-necesitan-para-comprar-un-cronos-hilux-o-territory",
-      "fecha_publicacion": "2026-12-18T08:42:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "002d80930aa5",
-      "titulo": "El Senado definió su agenda para el martes y el acuerdo comercial con EE.UU. será el eje del debate",
-      "resumen": "Tras negociaciones en la Cámara alta, avanza la aprobación de tratados internacionales mientras sigue en discusión la agenda de exportaciones",
-      "enlace": "https://www.iprofesional.com/politica/472609-el-senado-aprobo-cinco-tratados-internacionales-y-debatira-el-acuerdo-con-estados-unidos",
-      "fecha_publicacion": "2026-12-18T08:33:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado"
-      ]
-    },
-    {
-      "id": "14f3c3067099",
-      "titulo": "YPF denunció un atentado y el paquete estaba dirigido a su presidente Horacio Marín",
-      "resumen": "La petrolera informó que las fuerzas de seguridad interceptaron un paquete que contenía explosivos. La empresa advirtió que el ataque buscaba poner en riesgo la infraestructura crítica y estratégica del país. Leer más",
-      "enlace": "https://www.perfil.com/economia/ypf-denuncio-un-atentado-contra-la-compania-y-la-justicia-investiga-el-ataque-anEho6D7A5QO",
-      "fecha_publicacion": "2026-12-18T08:27:07-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Seguridad"
-      ]
-    },
-    {
-      "id": "d9cd4b054301",
-      "titulo": "Atentado contra YPF: hallan un paquete con explosivos en la empresa",
-      "resumen": "El personal de seguridad interceptó el envío en el área de correspondencia. Activaron el protocolo de emergencia y la Justicia investiga el hecho.",
-      "enlace": "https://www.iprofesional.com/energia/472610-atentado-contra-ypf-hallan-un-paquete-con-explosivos-en-la-empresa",
-      "fecha_publicacion": "2026-12-18T08:26:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia",
-        "Seguridad"
-      ]
-    },
-    {
-      "id": "845d7ef2efd0",
-      "titulo": "El Banco Central suspendió a un banco salteño con pasivos por 32.000 millones de pesos",
-      "resumen": "Los depósitos de la entidad, que tiene apenas dos sucursales en Salta y Jujuy, serán asumidos por el Banco Galicia.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/18/el-banco-central-suspendio-a-un-banco-salteno-con-pasivos-por-32000-millones-de-pesos/",
-      "fecha_publicacion": "2026-12-18T08:19:57-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-pagina12-economia",
-      "fuente_nombre": "Página/12 - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Banco Central"
-      ]
-    },
-    {
-      "id": "d39be7531dce",
-      "titulo": "La inflación en alimentos cedió por la caída de los precios de las carnes, las verduras y los lácteos",
-      "resumen": "Los precios de los alimentos y bebidas cayeron un 0,8% en la tercera semana de diciembre y acumulan una baja cercana al 0,5% en lo que va del mes. Las carnes, las verduras y los lácteos impulsaron la deflación semanal. Leer más",
-      "enlace": "https://www.perfil.com/economia/la-inflacion-en-alimentos-cedio-por-la-caida-de-los-precios-de-las-carnes-las-verduras-y-los-lacteos-anMP31S7YcsJ",
-      "fecha_publicacion": "2026-12-18T08:19:32-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "9fd1beab39ec",
-      "titulo": "TALAMPAYA. HALLAN AL «ABUELO» DE LOS DINOSAURIOS QUE VIVIÓ HACE 236 MILLONES DE AÑOS",
-      "resumen": "El descubrimiento excepcionalmente preservado de Lewisuchus admixtus aporta información clave para comprender el origen de dinosaurios. El paleontólogo del CRILAR, Lucas Fiorelli, explicó que el hallazgo permitió reconstruir entre 98%",
-      "enlace": "https://riojavirtual.com.ar/talampaya-hallan-al-abuelo-de-los-dinosaurios-que-vivio-hace-236-millones-de-anos/",
-      "fecha_publicacion": "2026-12-18T08:17:20-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "lr-rioja-virtual",
-      "fuente_nombre": "Rioja Virtual",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "f2baa275ddeb",
-      "titulo": "Súper RIGI: cuáles son los principales puntos del proyecto y qué beneficios ofrece",
-      "resumen": "El proyecto prevé beneficios fiscales y cambiarios para inversiones millonarias e incorpora nuevos requisitos para contratar proveedores locales",
-      "enlace": "https://www.iprofesional.com/negocios/472608-super-rigi-las-claves-del-nuevo-regimen-de-inversiones-y-los-cambios-del-senado",
-      "fecha_publicacion": "2026-12-18T08:17:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "4d24db3b8625",
-      "titulo": "Fuera de la moda, cómo es el nuevo negocio de Juliana Awada con su hermano empresario",
-      "resumen": "El dueño del grupo de indumentaria explicó por qué decidieron entrar en un nuevo segmento con Awada Market. Expectativas y planes de la marca que lleva el nombre de la familia",
-      "enlace": "https://www.cronista.com/negocios/fuera-de-la-moda-como-es-el-nuevo-negocio-de-juliana-awada-con-su-hermano-empresario/",
-      "fecha_publicacion": "2026-12-18T08:15:36-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "0eaf96579601",
-      "titulo": "Qué leyes elimina la Ley Hojarasca y qué derechos y beneficios se mantienen",
-      "resumen": "La nueva legislación elimina regulaciones históricas y modifica artículos centrales con impacto en áreas como salud, cultura y documentación oficial",
-      "enlace": "https://www.iprofesional.com/legales/472605-el-senado-aprobo-la-ley-hojarasca-que-cambia-y-que-normas-se-eliminan",
-      "fecha_publicacion": "2026-12-18T08:07:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Salud",
-        "Derechos",
-        "Normativa y Datos Oficiales"
-      ]
-    },
-    {
-      "id": "ea5de9eb1512",
-      "titulo": "Ley Hojarasca: el Senado sancionó la eliminación de leyes que traban la economía",
-      "resumen": "El Senado aprobó la Ley de Hojarasca y le dio sanción definitiva, eliminando normas que atentaban contra la libertad económica o individual",
-      "enlace": "https://www.iprofesional.com/impuestos/472604-ley-hojarasca-senado-sanciono-eliminacion-leyes-obsoletas",
-      "fecha_publicacion": "2026-12-18T08:02:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Economía",
-        "Normativa y Datos Oficiales"
-      ]
-    },
-    {
-      "id": "707eebd1405d",
-      "titulo": "Quiénes son Barroetaveña y Borinsky, los camaristas que le sacaron la tobillera a Cristina Kirchner",
-      "resumen": "Los jueces Diego Barroetaveña y Mariano Borinsky, de la Sala IV de la Casación Penal, votaron para que la expresidenta deje de usar el dispositivo de monitoreo y pueda recibir visitas sin restricciones. Ambos tienen una larga carrera, fallos de alto impacto político y un cruce reciente con la Corte Suprema por la causa de la AFA. Leer más",
-      "enlace": "https://www.perfil.com/politica/quienes-son-barroetavena-y-borinsky-los-camaristas-que-le-sacaron-la-tobillera-a-cristina-kirchner-a9z4y8G1yuFZ",
-      "fecha_publicacion": "2026-12-18T08:00:08-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "a3fa95cea40f",
-      "titulo": "A los 62 años, murió un ingeniero agrónomo que capacitó a profesionales del campo durante tres décadas.",
-      "resumen": "Leonardo Galaburri no resistió una operación programada, “a corazón abierto”. Sus colegas lo despidieron con dolor y destacaron que fue “un gran profesional y una gran persona”.",
-      "enlace": "https://www.clarin.com/rural/62-anos-murio-ingeniero-agronomo-capacito-profesionales-campo-decadas_0_BfJLL6ZN7M.html",
-      "fecha_publicacion": "2026-12-18T07:59:16-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-rural",
-      "fuente_nombre": "Clarín - Rural",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Campo"
-      ]
-    },
-    {
-      "id": "d5a624b57037",
-      "titulo": "Caso Ilda Goyochea: nueva marcha de familiares para reclamar justicia",
-      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Caso Ilda Goyochea: nueva marcha de familiares para reclamar justicia Familiares y allegados volvieron a movilizarse con carteles y fuertes reclamos para exigir respuestas y que el hecho no quede impune. Familiares y allegados de Ilda Goyochea real",
-      "enlace": "https://mediosrioja.com.ar/caso-ilda-goyonchea-nueva-marcha-de-familiares-para-reclamar-justicia/",
-      "fecha_publicacion": "2026-12-18T07:59:03-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "lr-medios-rioja",
-      "fuente_nombre": "Medios Rioja",
-      "ambito": "La Rioja",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "La Rioja",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "f577cf24178b",
-      "titulo": "Petróleo en auge e industria en retroceso, las dos caras del modelo económico de Milei",
-      "resumen": "La performane de las compañías líderes revela una fuerte brecha en las ventas, la rentabilidad y la capacidad para financiar nuevas inversiones",
-      "enlace": "https://www.iprofesional.com/negocios/472584-de-ypf-a-arcor-la-economia-de-milei-divide-a-los-grandes-grupos-empresarios",
-      "fecha_publicacion": "2026-12-18T07:57:00-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-iprofesional-home",
-      "fuente_nombre": "iProfesional - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "1912ff796660",
-      "titulo": "Súper Niño en Argentina, EN VIVO: cuáles serán las provincias más afectadas y cómo estará el tiempo este fin de semana",
-      "resumen": "El Servicio Meteorológico Nacional emitió una alerta naranja y amarilla por tormentas fuertes, granizo y ráfagas en Córdoba, el Litoral y el AMBA. Cómo sigue la situación en las zonas inundadas.",
-      "enlace": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-provincias-afectadas-tiempo-fin-semana_0_7v0FoBvm2n.html",
-      "fecha_publicacion": "2026-12-18T07:52:24-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-sociedad",
-      "fuente_nombre": "Clarín - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Normativa y Datos Oficiales",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Normativa y Datos Oficiales",
-        "Meteorológico"
-      ]
-    },
-    {
-      "id": "afcac1cd5c47",
-      "titulo": "Se aprobó el Súper RIGI: qué cambios introdujo el Senado y qué falta para que sea ley",
-      "resumen": "Con la iniciativa que cosechó 42 votos, Patricia Bullrich se anotó un triunfo en el Senado. Cómo quedó el régimen.",
-      "enlace": "https://www.cronista.com/economia-politica/se-aprobo-el-super-rigi-que-cambios-introdujo-el-senado-y-que-falta-para-que-sea-ley/",
-      "fecha_publicacion": "2026-12-18T07:50:04-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Normativa y Datos Oficiales",
-        "Ley"
-      ]
-    },
-    {
-      "id": "7f299dc6eafb",
-      "titulo": "Rodeos sanos: prevenir enfermedades mejora la productividad",
-      "resumen": "Las pérdidas reproductivas son uno de los desafíos sanitarios que condicionan la eficiencia de la ganadería argentina. Un estudio realizado en la región central del país estimó que 113.664 bovinos de carne y 12.225 de leche estaban en riesgo de aborto por agentes infecciosos como Campylobacter spp., Neospora caninum, Leptospira spp., Bruc",
-      "enlace": "https://www.argentina.gob.ar/noticias/rodeos-sanos-prevenir-enfermedades-mejora-la-productividad",
-      "fecha_publicacion": "2026-12-18T07:46:48-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-inta-noticias",
-      "fuente_nombre": "INTA - Noticias Agropecuarias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Centro de Investigación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Centro de Investigación"
-      ]
-    },
-    {
-      "id": "bfdc47d5e93b",
-      "titulo": "Euro hoy en Venezuela: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
-      "resumen": "Mirá la cotización del euro en Venezuela, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-      "enlace": "https://www.clarin.com/economia/euro-hoy-en-venezuela-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_MWdwyqqaZ3.html",
-      "fecha_publicacion": "2026-12-18T07:45:17-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-economia",
-      "fuente_nombre": "Clarín - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "e0b9a5ae3e0a",
-      "titulo": "Euro hoy en Uruguay: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
-      "resumen": "Mirá la cotización del euro en Uruguay, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-      "enlace": "https://www.clarin.com/economia/euro-hoy-en-uruguay-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_Qio6pYshHS.html",
-      "fecha_publicacion": "2026-12-18T07:45:15-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-economia",
-      "fuente_nombre": "Clarín - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "f20c7669cb4f",
-      "titulo": "Euro hoy en Paraguay: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
-      "resumen": "Mirá la cotización del euro en Paraguay, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-      "enlace": "https://www.clarin.com/economia/euro-hoy-en-paraguay-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_ByqJou3Pq5.html",
-      "fecha_publicacion": "2026-12-18T07:45:14-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-economia",
-      "fuente_nombre": "Clarín - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "4f5a9375e12c",
-      "titulo": "Euro hoy en Perú: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
-      "resumen": "Mirá la cotización del euro en Perú, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-      "enlace": "https://www.clarin.com/economia/euro-hoy-en-peru-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_DmLBWDGITR.html",
-      "fecha_publicacion": "2026-12-18T07:45:14-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-economia",
-      "fuente_nombre": "Clarín - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "e480ed4373d2",
-      "titulo": "Euro hoy en Panamá: precio y cotización de la divisa este viernes 18 de diciembre de 2026",
-      "resumen": "Mirá la cotización del euro en Panamá, su variación y los valores de referencia. Cómo es la tendencia de la moneda europea en lo que va del año.",
-      "enlace": "https://www.clarin.com/economia/euro-hoy-en-panama-precio-y-cotizacion-de-la-divisa-este-viernes-18-de-diciembre-de-2026_0_RvOYWeSYf7.html",
-      "fecha_publicacion": "2026-12-18T07:45:13-03:00",
-      "version_id": "2026-12-18-1337",
-      "fuente_id": "ar-clarin-economia",
-      "fuente_nombre": "Clarín - Economía",
       "ambito": "Nacional",
       "tipo_entidad": "Medio de Comunicación",
       "tema": "Economía, Finanzas y Producción",
