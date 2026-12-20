@@ -1,8 +1,16 @@
 {
   "version_etiqueta": "RSSv2",
-  "ultima_actualizacion": "2026-12-20T12:56:46.797520-03:00",
-  "version_actual": "20/12/2026 · 12:56 (413 nuevas)",
+  "ultima_actualizacion": "2026-12-20T16:50:37.702896-03:00",
+  "version_actual": "20/12/2026 · 16:50 (320 nuevas)",
   "versiones_disponibles": [
+    {
+      "id": "2026-12-20-1650",
+      "etiqueta": "20/12/2026 · 16:50 (320 nuevas)",
+      "timestamp": "2026-12-20T16:50:37.702896-03:00",
+      "total_items": 320,
+      "fuentes_ok": 34,
+      "fuentes_error": 21
+    },
     {
       "id": "2026-12-20-1256",
       "etiqueta": "20/12/2026 · 12:56 (413 nuevas)",
@@ -234,14 +242,6 @@
       "total_items": 479,
       "fuentes_ok": 35,
       "fuentes_error": 20
-    },
-    {
-      "id": "2026-11-30-0008",
-      "etiqueta": "30/11/2026 · 00:08 (327 nuevas)",
-      "timestamp": "2026-11-30T00:08:28.327288-03:00",
-      "total_items": 327,
-      "fuentes_ok": 35,
-      "fuentes_error": 20
     }
   ],
   "items": [
@@ -276,6 +276,1498 @@
       "ambito": "Nacional",
       "tipo_entidad": "Medio de Comunicación",
       "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "e6fb68986558",
+      "titulo": "Los candidatos libertarios, entre la disciplina partidaria y el deseo de jugar en las elecciones provinciales",
+      "resumen": "Atentos a las definiciones de la mesa política y sus acuerdos con gobernadores, distintos referentes aguardan el guiño de Karina Milei para reforzar sus campañas",
+      "enlace": "https://www.lanacion.com.ar/politica/los-candidatos-libertarios-entre-la-disciplina-partidaria-y-el-deseo-de-jugar-en-las-elecciones-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:48:01-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-politica",
+      "fuente_nombre": "La Nación - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Elecciones",
+        "Política"
+      ]
+    },
+    {
+      "id": "7434abc45580",
+      "titulo": "Giro en el juicio a Aníbal Lotocki: el tribunal ordenó un nuevo peritaje a la UBA por la muerte de un paciente",
+      "resumen": "Los jueces dispusieron la realización de otro estudio médico-legal, que delegaron en la Facultad de Medicina; la fiscalía se opuso y cuestionó la elección de la casa de estudios",
+      "enlace": "https://www.lanacion.com.ar/seguridad/giro-en-el-juicio-a-anibal-lotocki-el-tribunal-ordeno-un-nuevo-peritaje-a-la-uba-por-la-muerte-de-un-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:44:57-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Ciencia, Tecnología y Educación",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Ciencia",
+        "Uba",
+        "Sociedad",
+        "Fiscalía"
+      ]
+    },
+    {
+      "id": "62eebd2f80e4",
+      "titulo": "Arsenal 3 vs. Manchester United 2: el líder le ganó al último de la Premier League en un partidazo",
+      "resumen": "Sigue apartado de la convocatoria Lisandro Martínez en Manchester United",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/arsenal-3-vs-manchester-united-2-el-lider-le-gano-al-ultimo-de-la-premier-league-en-un-partidazo-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:44:07-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "9b8f3668df86",
+      "titulo": "Justin Timberlake reveló que fue víctima de abuso sexual cuando tenía 3 años",
+      "resumen": "El cantante confesó el trauma que sufrió de pequeño durante un episodio de su docuserie en Apple TV. Su madre también apareció y relató cómo manejó la situación y acompañó a su hijo. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/justin-timberlake-revelo-que-fue-victima-de-abuso-sexual-cuando-tenia-3-anos-a50-a2N8q9Z8dm7Y",
+      "fecha_publicacion": "2026-12-20T16:43:43-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "b512ed2ae9a7",
+      "titulo": "Incendio en Recoleta: humo y un amplio operativo en un edificio de avenida Callao y Juncal",
+      "resumen": "El incidente tuvo lugar en el inmueble situado sobre avenida Callao al 1356, entre Juncal y Pacheco de Melo; al menos cinco unidades del SAME trabajaron en el lugar",
+      "enlace": "https://www.lanacion.com.ar/sociedad/incendio-en-recoleta-humo-y-un-amplio-operativo-en-un-edificio-de-avenida-callao-y-juncal-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:43:05-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "5048666ea979",
+      "titulo": "Lula designó al diplomático Audo Faleiro como nuevo canciller en reemplazo de Mauro Vieira",
+      "resumen": "El diplomático de carrera que estuvo relegado durante el gobierno de Jair Bolsonaro reemplazará a Mauro Vieira al frente de la cancillería brasileña desde el 1° de enero. Leer más",
+      "enlace": "https://www.perfil.com/internacional/lula-designa-nuevo-canciller-alxS28S4UUCY",
+      "fecha_publicacion": "2026-12-20T16:42:51-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "dae16e5eebba",
+      "titulo": "Romina del Plá cuestionó la reforma electoral y acusó al peronismo de facilitar los proyectos de Milei",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Romina del Plá cuestionó la reforma electoral y acusó al peronismo de facilitar los proyectos de Milei La diputada del Frente de Izquierda criticó la eliminación de las PASO y advirtió sobre el impacto del financiamiento privado en las campañas. La",
+      "enlace": "https://mediosrioja.com.ar/romina-del-pla-cuestiono-la-reforma-electoral-y-acuso-al-peronismo-de-facilitar-los-proyectos-de-milei/",
+      "fecha_publicacion": "2026-12-20T16:42:01-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3b8161b8e940",
+      "titulo": "En qué canal pasan la despedida de Tevez en la Bombonera hoy",
+      "resumen": "El evento se realiza este domingo 20 de diciembre en la Bombonera; el partido con las grandes figuras está programado a las 19",
+      "enlace": "https://www.lanacion.com.ar/deportes/canchallena/en-que-canal-pasan-la-despedida-de-tevez-en-la-bombonera-hoy-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:40:22-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "b22dac639781",
+      "titulo": "Revelan que EE.UU. prepara redadas del ICE cerca de Navidad en Texas para detener inmigrantes en Houston",
+      "resumen": "Revelan planes de redadas del ICE en Houston durante las fiestas navideñas, en medio de una disputa legal entre Texas y la ciudad. Esto es lo que se sabe",
+      "enlace": "https://www.lanacion.com.ar/estados-unidos/texas/revelan-que-eeuu-prepara-redadas-del-ice-cerca-de-navidad-en-texas-para-detener-inmigrantes-en-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:40:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ba1b0fe5a634",
+      "titulo": "Ritondo advirtió que si el PRO acuerda con La Libertad Avanza, Lacunza no podrá ser candidato por el partido",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Ritondo advirtió que si el PRO acuerda con La Libertad Avanza, Lacunza no podrá ser candidato por el partido El jefe del bloque en Diputados aseguró que el ex ministro de Economía no cuenta con el respaldo de la conducción partidaria. El presidente",
+      "enlace": "https://mediosrioja.com.ar/ritondo-advirtio-que-si-el-pro-acuerda-con-la-libertad-avanza-lacunza-no-podra-ser-candidato-por-el-partido/",
+      "fecha_publicacion": "2026-12-20T16:39:52-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Ministro",
+        "Diputados",
+        "Economía"
+      ]
+    },
+    {
+      "id": "1cec79bbe6db",
+      "titulo": "Mahiques pronosticó que Milei será reelecto en 2027: “Gana caminando”",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Mahiques pronosticó que Milei será reelecto en 2027: “Gana caminando” El ministro de Justicia aseguró que el Presidente conseguirá un segundo mandato en primera vuelta y afirmó que la gestión libertaria impulsa un “cambio cultural” que requiere cua",
+      "enlace": "https://mediosrioja.com.ar/mahiques-pronostico-que-milei-sera-reelecto-en-2027-gana-caminando/",
+      "fecha_publicacion": "2026-12-20T16:35:04-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Ministro",
+        "Gestión",
+        "Sociedad"
+      ]
+    },
+    {
+      "id": "c4052e50cc51",
+      "titulo": "\"Prefiero a tu hermana\": la frase que Materazzi le habría dicho a Zidane en la final del Mundial 2006",
+      "resumen": "A más de 20 años de la final entre Italia y Francia, una herramienta de lectura labial ofreció una nueva interpretación del diálogo que antecedió a la expulsión del futbolista francés. El resultado coincide con la versión que había brindado el defensor italiano.",
+      "enlace": "https://www.ambito.com/deportes/prefiero-tu-hermana-la-frase-que-materazzi-le-habria-dicho-zidane-la-final-del-mundial-2006-n6357905",
+      "fecha_publicacion": "2026-12-20T16:26:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "4cee19deafed",
+      "titulo": "Mauro Icardi se reencontró con su mamá, Analía Rivero, tras años distanciados: la foto que publicó La China Suárez",
+      "resumen": "La actriz celebró que el futbolista y su madre hayan retomado el contacto. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/mauro-icardi-se-reencontro-con-su-mama-analia-rivero-tras-anos-distanciados-la-foto-que-publico-la-china-suarez-aaalG8m8NQWu",
+      "fecha_publicacion": "2026-12-20T16:23:29-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "d7534e896f3e",
+      "titulo": "Crece en las calles el desafío de Hezbollah al gobierno libanés y temen el estallido de la violencia sectaria",
+      "resumen": "Al menos dos personas murieron y varias más resultaron heridas en un tiroteo de origen desconocido en Beirut; el grupo se resiste a entregar las armas",
+      "enlace": "https://www.lanacion.com.ar/el-mundo/crece-en-las-calles-el-desafio-de-hezbollah-al-gobierno-libanes-y-temen-el-estallido-de-la-violencia-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:23:09-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "cd7f5ad1255c",
+      "titulo": "Eisenkot condenó la incitación a las protestas por parte de Netanyahu",
+      "resumen": "El primer ministro condenó la violencia en una marcha convocada por su predecesor para exigir la caída del nuevo gobierno",
+      "enlace": "https://www.lanacion.com.ar/el-mundo/eisenkot-condeno-la-incitacion-a-las-protestas-por-parte-de-netanyahu-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:22:25-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno",
+        "Ministro"
+      ]
+    },
+    {
+      "id": "e252dfc6fccc",
+      "titulo": "Cinco presidentes en 11 días: a 25 años de 2001, qué piensan y dónde están Puerta, Duhalde, Rodríguez Saá y Camaño",
+      "resumen": "Ramón Puerta dialogó con PERFIL y advierte por la fragmentación de los partidos y por la política exterior de Javier Milei. Eduardo Duhalde plantea reconstruir una alianza entre el PJ y la UCR y Adolfo Rodríguez Saá apunta a volver a gobernar San Luis. Leer más",
+      "enlace": "https://www.perfil.com/politica/cinco-presidentes-en-11-dias-a-25-anos-de-2001-que-piensan-y-donde-estan-puerta-duhalde-rodriguez-saa-y-camano-aCeWi8y7ASWm",
+      "fecha_publicacion": "2026-12-20T16:17:25-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Política"
+      ]
+    },
+    {
+      "id": "819c042beabc",
+      "titulo": "Cuándo es el sorteo de Gordo de Navidad 2026: día, horario y cómo seguir online",
+      "resumen": "El concurso navideño tendrá lugar el próximo miércoles; cuánto cuesta el ticket y cómo seguirlo en vivo",
+      "enlace": "https://www.lanacion.com.ar/loterias/cuando-es-el-sorteo-de-gordo-de-navidad-2026-dia-horario-y-como-seguir-online-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:06:51-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "1c0814cc02c8",
+      "titulo": "Cómo activar el “modo pan dulce” de WhatsApp",
+      "resumen": "El logo de la popular aplicación puede cambiarse por una imagen alusiva a esta típica comida navideña; se trata de una modificación estética que se hace a través de un programa específico",
+      "enlace": "https://www.lanacion.com.ar/tecnologia/como-activar-el-modo-pan-dulce-de-whatsapp-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:05:21-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "e3cd8c418f66",
+      "titulo": "La provincia de Buenos Aires redujo ingresos brutos para cinco sectores industriales: a quiénes aplica",
+      "resumen": "La Legislatura bonaerense aprobó una exención temporal para la producción textil, de indumentaria, cuero y calzado, además de una reducción de la carga tributaria para la fabricación de cerveza, papel y cartón. Las cámaras empresarias reclaman una reforma impositiva más amplia.",
+      "enlace": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
+      "fecha_publicacion": "2026-12-20T16:01:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Legislatura"
+      ]
+    },
+    {
+      "id": "9e3236d13437",
+      "titulo": "Colombia: la \"ofensiva frontal\" de De la Espriella desata una de las oleadas más violentas en años",
+      "resumen": "Coches bomba, drones con explosivos y masacres en departamentos como Cauca marcaron un grave recrudecimiento del conflicto interno. En las últimas semanas se contabilizaron al menos 32 muertos y 164 heridos en 19 ataques perpetrados en distintos puntos del país.",
+      "enlace": "https://www.clarin.com/mundo/colombia-ofensiva-frontal-espriella-desata-oleadas-violentas-anos_0_xuLjzyWr2D.html",
+      "fecha_publicacion": "2026-12-20T16:00:15-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "d811d95c2215",
+      "titulo": "Horacio Marín contó por qué le molestó que Macri lo propusiera como jefe de Gabinete: “Me complicó”",
+      "resumen": "El presidente de YPF aseguró que el exmandatario no lo consultó antes de sugerir su nombre a Javier Milei como candidato al puesto",
+      "enlace": "https://www.lanacion.com.ar/politica/horacio-marin-conto-por-que-le-molesto-que-macri-lo-propusiera-como-jefe-de-gabinete-me-complico-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:00:01-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gabinete"
+      ]
+    },
+    {
+      "id": "0345457564fe",
+      "titulo": "Mareos y desmayos: cuándo pueden ser señal de un problema de salud",
+      "resumen": "Jorge Tartaglione, médico cardiólogo, explicó en LN+ cómo distinguir las distintas sensaciones y qué circunstancias requieren especial atención; además, detalló cómo asistir a una persona que pierde el conocimiento",
+      "enlace": "https://www.lanacion.com.ar/sociedad/mareos-y-desmayos-cuando-pueden-ser-senal-de-un-problema-de-salud-nid20122026/",
+      "fecha_publicacion": "2026-12-20T16:00:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Salud"
+      ]
+    },
+    {
+      "id": "9f7e4afe14e8",
+      "titulo": "Bajó la carne en noviembre: cuánto cuesta hacer vitel toné para las Fiestas",
+      "resumen": "Con el mismo kilo de peceto, dos versiones del clásico navideño tienen precios distintos, la diferencia está en los ingredientes.",
+      "enlace": "https://www.ambito.com/economia/bajo-la-carne-noviembre-cuanto-cuesta-hacer-vitel-tone-las-fiestas-n6357468",
+      "fecha_publicacion": "2026-12-20T16:00:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "7fc2891555b5",
+      "titulo": "Ritondo advirtió que Lacunza no podrá ser candidato del PRO si hay acuerdo con La Libertad Avanza",
+      "resumen": "El jefe del bloque de diputados del partido sostuvo que la mayoría de la conducción no acompaña la candidatura presidencial del exministro de Economía. Además, respaldó a Diego Santilli en la Provincia y la reelección de Jorge Macri en la Ciudad. Leer más",
+      "enlace": "https://www.perfil.com/politica/ritondo-advirtio-que-lacunza-no-podra-ser-candidato-del-pro-si-hay-acuerdo-con-la-libertad-avanza-amPK56v3QwOU",
+      "fecha_publicacion": "2026-12-20T15:58:46-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Diputados",
+        "Economía"
+      ]
+    },
+    {
+      "id": "0d43e625ffa2",
+      "titulo": "Alertan que un impuesto achica los márgenes de un sector a la mitad: el reclamo a las provincias",
+      "resumen": "La carga tributaria aumentó un 49,6% desde 2010, según datos del IARAF. Los empresarios advierten sobre su impacto en los precios.",
+      "enlace": "https://www.cronista.com/economia-politica/alertan-que-un-impuesto-achica-los-margenes-de-un-sector-a-la-mitad-el-reclamo-a-las-provincias/",
+      "fecha_publicacion": "2026-12-20T15:57:43-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-cronista-general",
+      "fuente_nombre": "El Cronista",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "85afc05d2584",
+      "titulo": "Lula da Silva elige como próximo canciller de Brasil a Audo Faleiro: cómo seguirá la relación bilateral con la Argentina",
+      "resumen": "El diplomático asumirá el 5 de enero y reemplazará a Mauro Vieira. Es cercano a Celso Amorim y ganó protagonismo en las negociaciones internacionales de Brasil.",
+      "enlace": "https://www.ambito.com/mundo/lula-da-silva-designa-como-proximo-canciller-brasil-audo-faleiro-como-seguira-la-relacion-bilateral-la-argentina-n6357894",
+      "fecha_publicacion": "2026-12-20T15:55:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "79333d283075",
+      "titulo": "Por dónde pasan el partido despedida de Tevez y qué canal lo transmite en vivo",
+      "resumen": "El evento se realiza este domingo en la Bombonera, donde el encuentro está previsto a las 19; Lionel Messi juega para Los Apaches",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/por-donde-pasan-el-partido-despedida-de-tevez-y-que-canal-lo-transmite-en-vivo-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:52:12-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "0980675449e7",
+      "titulo": "El insólito final del Cadillac que usaron Tini Stoessel y Rodrigo De Paul en su casamiento",
+      "resumen": "El vehículo habría sufrido un desperfecto mecánico tras recorrer la estancia Dok Haras. Una periodista registró cómo lo retiraban del predio.",
+      "enlace": "https://www.ambito.com/espectaculos/el-insolito-final-del-cadillac-que-usaron-tini-stoessel-y-rodrigo-paul-su-casamiento-n6357886",
+      "fecha_publicacion": "2026-12-20T15:52:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "8f5eb0e166cd",
+      "titulo": "La noche especial de Nicole Neumann y Manu Urcera: del look de la pareja al acompañante especial",
+      "resumen": "Entre brillos, encajes y afectos sinceros, la familia vivió una velada inolvidable donde la moda convivió con la ternura. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/la-noche-especial-de-nicole-neumann-y-manu-urcera-del-look-de-la-pareja-al-acompanante-especial-ai3YL0j5EUTh",
+      "fecha_publicacion": "2026-12-20T15:47:56-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "6031af5222e8",
+      "titulo": "Un adolescente de 13 años activó un tótem de seguridad tras un robo en Villa Soldati: detuvieron al sospechoso",
+      "resumen": "Tras montarse un operativo, el ladrón de 44 años, con varios antecedentes penales, fue detenido",
+      "enlace": "https://www.lanacion.com.ar/seguridad/un-adolescente-de-13-anos-activo-un-totem-de-seguridad-tras-un-robo-en-villa-soldati-detuvieron-al-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:47:48-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Seguridad"
+      ]
+    },
+    {
+      "id": "cabd650c5a0f",
+      "titulo": "Al norte del norte, la comedia para maratonear que llena de colores el paisaje del Ártico canadiense y aborda con profundidad los vínculos familiares",
+      "resumen": "La historia sigue a la joven Siaja, un personaje entrañable que busca volver a empezar sin perder de vista sus raíces. Ambientada en una pequeña comunidad inuit, la serie de Netflix (dos temporadas disponibles) combina humor, tradiciones ancestrales y una mirada luminosa sobre la vida cotidiana.",
+      "enlace": "https://www.clarin.com/espectaculos/norte-norte-comedia-maratonear-llena-colores-paisaje-artico-canadiense-aborda-profundidad-vinculos-familiares_0_X63oummAdR.html",
+      "fecha_publicacion": "2026-12-20T15:46:40-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "941f5b0d40d3",
+      "titulo": "Oriana Sabatini deslumbró con un vestido total red y cantó en la boda de sus amigos: los detalles que la hicieron brillar",
+      "resumen": "La artista homenajeó a los recién casados con una dulce puesta en escena. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/oriana-sabatini-deslumbro-con-un-vestido-total-red-y-canto-en-la-boda-de-sus-amigos-los-detalles-que-la-hicieron-brillar-ajiFs7G98kYY",
+      "fecha_publicacion": "2026-12-20T15:44:46-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a76a57c97f4a",
+      "titulo": "Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu signo y tu ascendente",
+      "resumen": "El Sol es la fuente vital del Zodíaco y ahora se encuentra transitando por Capricornio; conocé qué trae esta temporada, según tu signo y tu ascendente",
+      "enlace": "https://www.lanacion.com.ar/horoscopo/temporada-de-capricornio-como-aprovechar-la-energia-del-mes-zodiacal-segun-tu-signo-y-tu-ascendente-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:44:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Energía"
+      ]
+    },
+    {
+      "id": "8b7569d93602",
+      "titulo": "Navidad y Año Nuevo con mascotas: cómo proteger a los perros de la pirotecnia y evitar que sufran",
+      "resumen": "Las fiestas pueden provocar miedo y estrés en perros y gatos por los estruendos de la pirotecnia. Cómo preparar un refugio seguro, evitar fugas y protegerlos sin recurrir a tranquilizantes por cuenta propia.",
+      "enlace": "https://www.ambito.com/informacion-general/navidad-y-ano-nuevo-mascotas-como-proteger-los-perros-la-pirotecnia-y-evitar-que-sufran-n6357891",
+      "fecha_publicacion": "2026-12-20T15:42:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "797aeab81762",
+      "titulo": "¿Argentina, un Estado libre asociado de Estados Unidos?: la advertencia de dos especialistas por el acuerdo con Trump",
+      "resumen": "En un ensayo publicado en Anfibia, Juan Gabriel Tokatlian y Bernabé Malacalza hablaron de un “tratado de sujeción” y advirtieron que podría condicionar decisiones económicas, regulatorias y de política exterior. Leer más",
+      "enlace": "https://www.perfil.com/politica/argentina-un-estado-libre-asociado-de-estados-unidos-la-advertencia-de-dos-especialistas-por-el-acuerdo-con-trump-aDrPz8J1bBNH",
+      "fecha_publicacion": "2026-12-20T15:41:59-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Política"
+      ]
+    },
+    {
+      "id": "70696d2a7ebf",
+      "titulo": "La ley que busca abolir el uso de guantes con descargas eléctricas del ICE en operativos contra inmigrantes",
+      "resumen": "Dos proyectos de ley buscan prohibir los guantes con descargas eléctricas del ICE. Qué dicen, cuánto costó el contrato y qué pasa con la ley de California.",
+      "enlace": "https://www.lanacion.com.ar/estados-unidos/migraciones/la-ley-que-busca-abolir-el-uso-de-guantes-con-descargas-electricas-del-ice-en-operativos-contra-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:38:45-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Normativa y Datos Oficiales",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Normativa y Datos Oficiales",
+        "Ley"
+      ]
+    },
+    {
+      "id": "d4b5a93db189",
+      "titulo": "Stan Wawrinka y su último revés: una despedida feliz, acompañado por Federer, Murray y Monfils",
+      "resumen": "Tras casi 25 años de carrera, el tres veces campeón de Grand Slam tuvo un emotivo adiós en Ginebra",
+      "enlace": "https://www.lanacion.com.ar/deportes/tenis/stan-wawrinka-y-su-ultimo-reves-una-despedida-feliz-acompanado-por-federer-murray-y-monfils-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:34:09-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "08b6272a2c85",
+      "titulo": "Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primera a la Patagonia",
+      "resumen": "Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-el-nuevo-integrante-de-la-liga-profesional-que-llevara-el-futbol-de-primera-a-la-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:32:49-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Política",
+        "Cultura y Deportes",
+        "Fútbol"
+      ]
+    },
+    {
+      "id": "8a82d9d7639d",
+      "titulo": "Un nene de 9 años murió tras ser electrocutado en una feria navideña en José C. Paz",
+      "resumen": "Según testigos, el menor se desvaneció tras tocar la valla de seguridad ubicada frente al escenario. Ocurrió este sábado en un evento organizado por el Municipio, con música, juegos y show de luces.",
+      "enlace": "https://www.clarin.com/sociedad/nene-9-anos-murio-electrocutado-feria-navidena-jose-c-paz_0_u1MVF5shj3.html",
+      "fecha_publicacion": "2026-12-20T15:25:59-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Municipio",
+        "Sociedad",
+        "Seguridad"
+      ]
+    },
+    {
+      "id": "76a8c6680208",
+      "titulo": "Talleres le ganó la pulseada a Racing y confirmó el regreso de Cristian Pavón",
+      "resumen": "A 12 años y medio de su partida, el delantero de 30 años vuelve al club que lo formó tras quedar libre de Gremio. Firmó por tres temporadas y se convirtió en el primer refuerzo de la T para el 2027, luego de haber estado también en el radar de Racing. Leer más",
+      "enlace": "https://www.perfil.com/deportes/talleres-le-gano-la-pulseada-a-racing-y-confirmo-el-regreso-de-cristian-pavon-aaWe67S3ci5G",
+      "fecha_publicacion": "2026-12-20T15:24:35-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "5af6b0176dd8",
+      "titulo": "Fue verdugo de River con Belgrano y ahora hizo una dura crítica a Zielinski: \"Se equivocó bastante\"",
+      "resumen": "Una figura del Pirata cuestionó las decisiones del entrenador tras la caída por 4-0 en la final del Trofeo de Campeones. Apuntó a errores que condicionaron el desarrollo del partido.",
+      "enlace": "https://www.ambito.com/deportes/fue-verdugo-river-belgrano-y-ahora-hizo-una-dura-critica-zielinski-se-equivoco-bastante-n6357887",
+      "fecha_publicacion": "2026-12-20T15:23:38-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "ce11c5076d7e",
+      "titulo": "Las predicciones de Jimena La Torre: conocé tu horóscopo para la semana del 20 al 26 de diciembre",
+      "resumen": "La especialista en artes esotéricos brindó el escenario astrológico para cada signo del Zodíaco; descubrí el detalle de cada uno de ellos",
+      "enlace": "https://www.lanacion.com.ar/horoscopo/las-predicciones-de-jimena-la-torre-conoce-tu-horoscopo-para-la-semana-del-20-al-26-de-diciembre-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:23:37-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "93bb6570c670",
+      "titulo": "Antes de comprar un celular de regalo: cuánto dura la garantía en la Argentina y qué hacer si viene fallado",
+      "resumen": "Los teléfonos nuevos tienen una garantía legal de seis meses en el país; todo lo que hay que saber al respecto, a continuación",
+      "enlace": "https://www.lanacion.com.ar/tecnologia/antes-de-comprar-un-celular-de-regalo-cuanto-dura-la-garantia-en-la-argentina-y-que-hacer-si-viene-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:22:50-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "b5eade95d625",
+      "titulo": "Los Milei, entre el triunfalismo y el humo",
+      "resumen": "El Gobierno termina el año a toda orquesta de acuerdo a sus parámetros. La contracara son los cientos de miles de nuevos desempleados que se acumulan en los centros urbanos.",
+      "enlace": "https://www.pagina12.com.ar/2026/12/20/los-milei-entre-el-triunfalismo-y-el-humo/",
+      "fecha_publicacion": "2026-12-20T15:20:46-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-pagina12-pais",
+      "fuente_nombre": "Página/12 - El País",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
+      "id": "f1371edda63b",
+      "titulo": "Las fotos de Nancy Pazos en bikini luciendo su rostro tras la cirugía estética que se hizo: \"De a poco la carita va queriendo\"",
+      "resumen": "La periodista mostró el resultado del procedimiento de rejuvenecimiento facial al que se sometió. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/las-fotos-de-nancy-pazos-en-bikini-luciendo-su-rostro-tras-la-cirugia-estetica-que-se-hizo-de-a-poco-la-carita-va-queriendo-ajMIJ3d2KzHi",
+      "fecha_publicacion": "2026-12-20T15:20:09-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a7a4066b5c9c",
+      "titulo": "Los cuatro Superclásicos entre River y Boca en 2027: por qué y cuando jugarían",
+      "resumen": "Los dos clubes más importantes de la Argentina tienen varios partidos entre sí confirmados y la cifra puede crecer hasta 10",
+      "enlace": "https://www.lanacion.com.ar/deportes/futbol/los-cuatro-superclasicos-entre-river-y-boca-en-2027-por-que-y-cuando-jugarian-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:17:09-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "28348dbf2d3b",
+      "titulo": "Ante las críticas internas y de otros sindicatos, un líder de la CGT bancó el cese de tareas: \"Fue debatido y aprobado por amplia mayoría”",
+      "resumen": "Cristian Jerónimo, que integra la cúpula que lidera la Confederación General del Trabajo, avaló la medida de fuerza de cuatro horas que se hará mañana. Criticó a los que se han \"desentendido\" de la protesta después de votarla.",
+      "enlace": "https://www.clarin.com/politica/criticas-internas-sindicatos-lider-cgt-banco-paro-lunes-debatido-aprobado-amplia-mayoria_0_c1jEPKjbEC.html",
+      "fecha_publicacion": "2026-12-20T15:16:07-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Trabajo"
+      ]
+    },
+    {
+      "id": "49335c52d08b",
+      "titulo": "Huevos rellenos: así es la receta de la abuela para hacer en Navidad",
+      "resumen": "Prestá atención a la siguiente guía para replicar en tu casa uno de los platos más tradicionales de la mesa navideña argentina; ¡poné manos a la obra!",
+      "enlace": "https://www.lanacion.com.ar/recetas/huevos-rellenos-asi-es-la-receta-de-la-abuela-para-hacer-en-navidad-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:10:39-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "67936ef52204",
+      "titulo": "El campeón del mundo que faltó al casamiento de Rodrigo De Paul y Tini Stoessel y el motivo detrás",
+      "resumen": "Enzo Fernández no concurrió a la boda celebrada en Exaltación de la Cruz; la alta competencia de la Premier League impidió su traslado a la Argentina",
+      "enlace": "https://www.lanacion.com.ar/deportes/el-campeon-del-mundo-que-falto-al-casamiento-de-rodrigo-de-paul-y-tini-stoessel-y-el-motivo-detras-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:08:45-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "5d764fde42ca",
+      "titulo": "El crédito bancario también a dos velocidades: repuntan los préstamos a empresas, pero retroceden los de las familias",
+      "resumen": "El último informe del Banco Central reflejó un desempeño dispar de la actividad financiera en octubre. Mientras aumentaron los préstamos corporativos, se contrajo el financiamiento al consumo y crecieron los depósitos en dólares.",
+      "enlace": "https://www.ambito.com/finanzas/el-credito-bancario-tambien-dos-velocidades-repuntan-los-prestamos-empresas-pero-retroceden-los-las-familias-n6357885",
+      "fecha_publicacion": "2026-12-20T15:07:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Banco Central"
+      ]
+    },
+    {
+      "id": "7a12d255b63f",
+      "titulo": "El alivio de la inflación de noviembre no alcanza y más del 62% sigue sin llegar al día 20, según Zentrix",
+      "resumen": "Aunque los indicadores mejoraron frente a octubre, el Monitor de Opinión Pública de Zentrix advierte que el escenario está lejos de principios de año. El repunte se recorta en los sectores medios, persiste el endeudamiento para cubrir gastos básicos y la incertidumbre económica lidera las preocupaciones. Leer más",
+      "enlace": "https://www.perfil.com/economia/encuestas-el-alivio-de-noviembre-no-alcanza-y-mas-del-62-sigue-sin-llegar-al-dia-20-segun-zentrix-a19lP4M38iwS",
+      "fecha_publicacion": "2026-12-20T15:06:07-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Inflación"
+      ]
+    },
+    {
+      "id": "2d49d145b98a",
+      "titulo": "La Fórmula 1 destacó una espectacular maniobra de Franco Colapinto en el GP de Australia",
+      "resumen": "“Momentos de control del monoplaza en 2026, pero cada vez más locos... ¿Acertamos con el ranking?”, publicó la cuenta oficial en sus redes al mostrar un compilado donde se ven distintas acciones de varios de los pilotos",
+      "enlace": "https://www.lanacion.com.ar/deportes/automovilismo/la-formula-1-destaco-una-espectacular-maniobra-de-franco-colapinto-en-el-gp-de-australia-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:04:26-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "4165f30e74e1",
+      "titulo": "Conmoción en el fútbol: un jugador del Mamelodi, subcampeón de la Copa Intercontinental, está grave tras un golpe en la cabeza",
+      "resumen": "Se trata de Arthur Sales, delantero brasileño de 24 años y que hace cuatro días enfrentó al PSG en Qatar. El comunicado del club sudafricano confirmó que tuvo que ser operado inmediatamente.",
+      "enlace": "https://www.clarin.com/deportes/conmocion-futbol-jugador-mamelodi-subcampeon-copa-intercontinental-grave-golpe-cabeza_0_C7NK1sDQmD.html",
+      "fecha_publicacion": "2026-12-20T15:03:32-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Fútbol"
+      ]
+    },
+    {
+      "id": "f63124dcb905",
+      "titulo": "Reemplazar el azúcar por edulcorantes: qué beneficios y riesgos tiene",
+      "resumen": "Jorge Tartaglione analizó en LN+ el impacto real de los endulzantes artificiales en el metabolismo, desmintió mitos sobre su toxicidad y explicó por qué no resultan efectivos para adelgazar",
+      "enlace": "https://www.lanacion.com.ar/sociedad/reemplazar-el-azucar-por-edulcorantes-que-beneficios-y-riesgos-tiene-nid20122026/",
+      "fecha_publicacion": "2026-12-20T15:00:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-general",
+      "fuente_nombre": "La Nación - Portada",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "fe11504dcf25",
+      "titulo": "Cuál es la fortuna de Sarah Paulson en 2026 y cuánto ganó con sus series",
+      "resumen": "La actriz construyó un sólido respaldo financiero tras décadas entre televisión de prestigio, películas de alto perfil y un consagratorio paso por Broadway.",
+      "enlace": "https://www.ambito.com/negocios/cual-es-la-fortuna-sarah-paulson-2026-y-cuanto-gano-sus-series-n6357317",
+      "fecha_publicacion": "2026-12-20T15:00:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "edf033f3b71b",
+      "titulo": "Pirotecnia, viajes y calor: las claves para evitar el estrés de las mascotas en verano",
+      "resumen": "A los ruidos de las fiestas se suman los viajes, las visitas y el calor de la temporada estival. Especialistas detallan las señales de ansiedad en perros y gatos y recomiendan anticiparse con entornos previsibles y el uso de feromonas sintéticas. Leer más",
+      "enlace": "https://www.perfil.com/sociedad/pirotecnia-viajes-y-calor-las-claves-para-evitar-el-estres-de-las-mascotas-en-verano-aiRNH7j5SejU",
+      "fecha_publicacion": "2026-12-20T15:00:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "d2bd970c0599",
+      "titulo": "El presente de Vanesa Mansilla, la esposa de Carlos Tevez: bajo perfil, viajes por el mundo y el amor por su familia",
+      "resumen": "Lejos del ruido de las tribunas y de las cámaras que siguen cada paso del ídolo, la mujer que sostiene el hogar eligió preservar su intimidad en el día del adiós en La Boca. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/el-presente-de-vanesa-mansilla-la-esposa-de-carlos-tevez-bajo-perfil-viajes-por-el-mundo-y-el-amor-por-su-familia-a0bm97V4yqCP",
+      "fecha_publicacion": "2026-12-20T14:54:42-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "a142f0318f91",
+      "titulo": "Crearon un mini SUV eléctrico que se transforma en pick-up, buggy o vehículo urbano",
+      "resumen": "Se trata de un vehículo modular de menos de tres metros que puede cambiar su carrocería y alcanzar los 90 km/h. Su producción comenzaría en 2027 y costaría menos de 15.000 euros.",
+      "enlace": "https://www.ambito.com/autos/crearon-un-mini-suv-electrico-que-se-transforma-pick-up-buggy-o-vehiculo-urbano-n6357884",
+      "fecha_publicacion": "2026-12-20T14:54:04-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "674d10795d88",
+      "titulo": "Las autoridades de Irán detienen a 26 personas antes de aniversario de ola de protestas",
+      "resumen": "Veintiséis sospechosos de integrar una célula insurgente fueron arrestados en Hamedán, evitando posibles ataques violentos. La acción conjunta de seguridad iraní se produce en la antesala del aniversario de las protestas masivas del año pasado.",
+      "enlace": "https://www.clarin.com/estados-unidos/las-autoridades-de-iran-detienen-a-26-personas-antes-de-aniversario-de-ola-de-protestas_0_TNo8MzCH2V.html",
+      "fecha_publicacion": "2026-12-20T14:50:07-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Seguridad"
+      ]
+    },
+    {
+      "id": "efc4c958cd5a",
+      "titulo": "La mamá de Tini Stoessel rompió el silencio en medio de la interna familiar por el casamiento con Rodrigo De Paul: qué dijo",
+      "resumen": "Mariana Muzlera intercambió mensajes con Cora Debarbieri mientras se celebraba el casamiento en Exaltación de la Cruz, sin la presencia de sus padres ni de su hermano.",
+      "enlace": "https://www.ambito.com/espectaculos/la-mama-tini-stoessel-rompio-el-silencio-medio-la-interna-familiar-el-casamiento-rodrigo-paul-que-dijo-n6357878",
+      "fecha_publicacion": "2026-12-20T14:49:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "b1c242cccd6c",
+      "titulo": "Maru Botana reveló su receta express de 3 pasos para crear dip de atún: \"Ideal para compartir en la picadita mientras esperamos el brindis\"",
+      "resumen": "La cocinera compartió el paso a paso de una preparación rica y simple para disfrutar de la mesa navideña. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/maru-botana-revelo-su-receta-express-de-3-pasos-para-crear-dip-de-atun-ideal-para-compartir-en-la-picadita-mientras-esperamos-el-brindis-aXbLc8H4WaPi",
+      "fecha_publicacion": "2026-12-20T14:40:51-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "338b9beb9344",
+      "titulo": "Así fue el almuerzo de Carlos Tevez para sus invitados: platos populares, versiones gourmet y vinos argentinos",
+      "resumen": "El futbolista reunió a familiares, amigos y excompañeros en Estancia Vigil, en la previa del partido homenaje que se jugará mañana en la Bombonera. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/asi-fue-el-almuerzo-de-carlos-tevez-para-sus-invitados-platos-populares-versiones-gourmet-y-vinos-argentinos-axqEi8i9m6Uf",
+      "fecha_publicacion": "2026-12-20T14:39:12-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "9d1408520752",
+      "titulo": "Los grandes ausentes de la despedida de Tevez: de Cristiano Ronaldo a un histórico amigo",
+      "resumen": "Esta noche, desde las 19, la Bombonera reunirá a una multitud de figuras para homenajear al Apache en un duelo entre leyendas xeneizes y sus amigos. Sin embargo, habrá bajas de peso que no podrán decir presente. Leer más",
+      "enlace": "https://www.perfil.com/deportes/los-grandes-ausentes-de-la-despedida-de-tevez-de-cristiano-ronaldo-a-un-historico-amigo-aAAVc6w9XofT",
+      "fecha_publicacion": "2026-12-20T14:35:08-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "92e18bc5581d",
+      "titulo": "Un conductor alcoholizado chocó contra ocho motos y dos bicicletas en Villa Urquiza",
+      "resumen": "El automovilista tenía 1,23 gramos de alcohol en sangre, perdió el control y terminó sobre la vereda. Leer más",
+      "enlace": "https://www.perfil.com/sociedad/un-conductor-alcoholizado-choco-contra-ocho-motos-y-dos-bicicletas-en-villa-urquiza-aRAA16b39bhr",
+      "fecha_publicacion": "2026-12-20T14:34:57-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "e5693bdf5989",
+      "titulo": "Se filtraron los primeros detalles de la boda de Tini Stoessel y Rodrigo De Paul: shows, cambios de look y souvenirs",
+      "resumen": "Yanina Latorre compartió información sobre lo que sucedió puertas adentro durante la celebración. Además, se conocieron los regalos que recibieron los invitados como recuerdo de la noche.",
+      "enlace": "https://www.clarin.com/fama/filtraron-primeros-detalles-boda-tini-stoessel-rodrigo-paul-shows-cambios-look-souvenirs_0_1N6gP5kOdu.html",
+      "fecha_publicacion": "2026-12-20T14:30:15-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "692a31ce6be1",
+      "titulo": "Las inundaciones por desborde de ríos se extienden en Paraguay y ya dejan 25 muertos",
+      "resumen": "El desborde de los ríos Paraguay y Paraná generó una grave emergencia hídrica que afecta tanto al norte como a la capital y al sur del territorio. En Asunción, cerca de 56.000 personas permanecen alojadas en 152 albergues temporales debido al avance del agua sobre los barrios ribereños.",
+      "enlace": "https://www.clarin.com/mundo/inundaciones-desborde-rios-extienden-paraguay-dejan-25-muertos_0_ig7jWmRLm0.html",
+      "fecha_publicacion": "2026-12-20T14:21:03-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "68bbd9624972",
+      "titulo": "El lado B del casamiento de Tini Stoessel y Rodrigo De Paul: el cruce de Fede Flowers y Naza Di Serio por el trato a la prensa",
+      "resumen": "Varios periodistas expresaron su malestar por las condiciones en las que trabajaron durante el evento y el reclamo se viralizó en las redes sociales. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/el-lado-b-del-casamiento-de-tini-stoessel-y-rodrigo-de-paul-el-cruce-de-fede-flowers-y-naza-di-serio-por-el-trato-a-la-prensa-aqv4U3f5qZ5x",
+      "fecha_publicacion": "2026-12-20T14:19:29-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "72d32d24f730",
+      "titulo": "Sanagasta: una camioneta de Ambiente impactó contra un poste de alumbrado en la Ruta 75",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Sanagasta: una camioneta de Ambiente impactó contra un poste de alumbrado en la Ruta 75 El siniestro vial se registró en inmediaciones del Puente de la Virgen India. El conductor, de 38 años, sufrió lesiones leves y fue derivado al hospital local. ",
+      "enlace": "https://mediosrioja.com.ar/sanagasta-una-camioneta-de-ambiente-impacto-contra-un-poste-de-alumbrado-en-la-ruta-75/",
+      "fecha_publicacion": "2026-12-20T14:15:53-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Hospital"
+      ]
+    },
+    {
+      "id": "8720ca2bb384",
+      "titulo": "El Registro Civil modificará sus horarios de atención durante el verano",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja El Registro Civil modificará sus horarios de atención durante el verano El nuevo esquema comenzará a regir este 21 de diciembre y se extenderá hasta el 31 de enero. La medida alcanzará a Casa Central y a las distintas delegaciones de la provincia. ",
+      "enlace": "https://mediosrioja.com.ar/el-registro-civil-modificara-sus-horarios-de-atencion-durante-el-verano/",
+      "fecha_publicacion": "2026-12-20T14:11:17-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Normativa y Datos Oficiales",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación",
+        "Normativa y Datos Oficiales",
+        "Registro"
+      ]
+    },
+    {
+      "id": "82e4e1db5c8d",
+      "titulo": "Vialidad Provincial desplegó durante la última semana un amplio operativo de mantenimiento y recuperación de caminos",
+      "resumen": "Medios Rioja Medios Rioja - Noticias de La Rioja. Encontrá las últimas noticias de La Rioja Vialidad Provincial desplegó durante la última semana un amplio operativo de mantenimiento y recuperación de caminos Entre el 14 y el 18 de diciembre de 2026, los trabajos comprendieron reparación de calzadas, bacheo, enripiado, perfilado, recupera",
+      "enlace": "https://mediosrioja.com.ar/vialidad-provincial-desplego-durante-la-ultima-semana-un-amplio-operativo-de-mantenimiento-y-recuperacion-de-caminos/",
+      "fecha_publicacion": "2026-12-20T14:07:28-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "lr-medios-rioja",
+      "fuente_nombre": "Medios Rioja",
+      "ambito": "La Rioja",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "La Rioja",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "481e0c3448cc",
+      "titulo": "El Congreso se prepara para un “supermartes” con sesiones en ambas Cámaras: qué proyectos debatirán",
+      "resumen": "El oficialismo buscará avanzar con una agenda cargada de proyectos antes de fin de año, con el Presupuesto 2027 y el acuerdo comercial con Estados Unidos como principales objetivos. Leer más",
+      "enlace": "https://www.perfil.com/politica/los-proyectos-que-debatiran-diputados-y-el-senado-en-el-supermartes-legislativo-ajbJj8u0HLVK",
+      "fecha_publicacion": "2026-12-20T14:04:25-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Congreso",
+        "Economía",
+        "Presupuesto"
+      ]
+    },
+    {
+      "id": "c095160bd1f7",
+      "titulo": "Es hijo de inmigrantes, completó 12 cursos avanzados y consiguió una beca completa para estudiar en Wharton",
+      "resumen": "Había decidido que ese momento no lo encontraría solo. Lo que sucedió frente a sus compañeros quedó registrado en una escena que emocionó a millones de personas.",
+      "enlace": "https://www.clarin.com/estados-unidos/hijo-inmigrantes-completo-12-cursos-avanzados-consiguio-beca-completa-estudiar-wharton_0_ND35UKtdzo.html",
+      "fecha_publicacion": "2026-12-20T14:00:14-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "aaf4afe3399e",
+      "titulo": "Júlia Farré, nutricionista, sobre cenar yogur y fruta: \"Si lo convertimos en nuestra cena habitual, podemos estar comprometiendo la ingesta de energía, proteínas y otros nutrientes esenciales\"",
+      "resumen": "La especialista ofrece alternativas sencillas para preparar cenas saludables. Además, nos advierte de los riesgos de comer demasiado poco por la noche.",
+      "enlace": "https://www.clarin.com/internacional/julia-farre-nutricionista-cenar-yogur-fruta-convertimos-cena-habitual-podemos-comprometiendo-ingesta-energia-proteinas-nutrientes-esenciales_0_DPIS0OfBJv.html",
+      "fecha_publicacion": "2026-12-20T13:57:10-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-ultimo",
+      "fuente_nombre": "Clarín - Último Momento",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Energía"
+      ]
+    },
+    {
+      "id": "c8828ca3d530",
+      "titulo": "Caputo recibe a la UIA en medio de los reclamos por la caída industrial y la presión de las importaciones",
+      "resumen": "La conducción fabril buscará respuestas frente a la caída de la producción y el empleo industrial, el peso de los impuestos y el avance de las importaciones. Leer más",
+      "enlace": "https://www.perfil.com/economia/caputo-recibe-a-la-uia-en-medio-de-los-reclamos-por-la-caida-industrial-y-la-presion-de-las-importaciones-an1dd4A4H54o",
+      "fecha_publicacion": "2026-12-20T13:53:33-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Impuestos",
+        "Empleo"
+      ]
+    },
+    {
+      "id": "49fdc969d422",
+      "titulo": "Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la Argentina afuera de ese mercado",
+      "resumen": "En ese bloque se puso a consideración un borrador con fuertes exigencias que impedirían, según los exportadores, la comercialización de cultivos con destino a la aviación sostenible; también incluye obligaciones para el biodiésel de soja",
+      "enlace": "https://www.lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026/",
+      "fecha_publicacion": "2026-12-20T13:52:41-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-economia",
+      "fuente_nombre": "La Nación - Economía",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "3c85f1c065e5",
+      "titulo": "‘Uvita’ Fernández le tiró con todo a Zielinski tras la goleada de River: “Esta vez se equivocó bastante”",
+      "resumen": "El delantero del Pirata apuntó contra el planteo del entrenador luego de la derrota por 4-0 en la final del Trofeo de Campeones, disputada en el Kempes. También expresó su malestar por haber comenzado el partido en el banco de suplentes. Leer más",
+      "enlace": "https://www.perfil.com/cordoba/uvita-fernandez-le-tiro-con-todo-a-zielinski-tras-la-goleada-de-river-esta-vez-se-equivoco-bastante-aiEyu1W04fQx",
+      "fecha_publicacion": "2026-12-20T13:52:11-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "dba1b757eeac",
+      "titulo": "Economías regionales: pese a la mejora en 2026, cae el consumo y los productores pierden participación en el precio final",
+      "resumen": "Un informe reveló que varios sectores registran una caída del consumo respecto de 2023. El avance de las importaciones y la menor participación de los productores en el valor de venta condicionan la recuperación de la actividad.",
+      "enlace": "https://www.ambito.com/economia/s-regionales-pese-la-mejora-2026-cae-el-consumo-y-los-productores-pierden-participacion-el-precio-final-n6357862",
+      "fecha_publicacion": "2026-12-20T13:46:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-economia",
+      "fuente_nombre": "Ámbito Financiero - Economía",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "cae762afc158",
+      "titulo": "Horacio Marín dijo que Mauricio Macri le complicó la vida cuando lo sugirió como jefe de Gabinete: “No habló conmigo y no es lo que quiero hacer”",
+      "resumen": "El CEO de YPF ratificó que su lugar está en la empresa \"hasta 2031\". También se refirió a los insultos de Milei contra Paolo Rocca: \"Es preciso y correcto\".",
+      "enlace": "https://www.clarin.com/politica/horacio-marin-dijo-mauricio-macri-complico-vida-sugirio-jefe-gabinete-hablo-conmigo-quiero-hacer_0_B6obAUIbaB.html",
+      "fecha_publicacion": "2026-12-20T13:41:09-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-politica",
+      "fuente_nombre": "Clarín - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gabinete"
+      ]
+    },
+    {
+      "id": "8263c230e53a",
+      "titulo": "Reclamo por la libertad de los detenidos por el caso Bertulazzi",
+      "resumen": "La convocatoria fue realizada por organismos de derechos humanos. Advirtieron que las detenciones nos recuerdan “a la Doctrina de la Seguridad Nacional utilizada en los tiempos nefastos de la dictadura”.",
+      "enlace": "https://www.pagina12.com.ar/2026/12/20/arbitrarias-y-sin-fundamento-reclamo-por-la-libertad-de-los-detenidos-por-el-caso-bertulazzi/",
+      "fecha_publicacion": "2026-12-20T13:34:01-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-pagina12-pais",
+      "fuente_nombre": "Página/12 - El País",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Sociedad, Salud y Justicia",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Sociedad",
+        "Seguridad",
+        "Derechos"
+      ]
+    },
+    {
+      "id": "3905ad8b345f",
+      "titulo": "Lucas Martínez Quarta confesó que pensó en el retiro tras el Superclásico: \"No hay más bajo que eso\"",
+      "resumen": "El zaguero atravesó uno de los golpes más duros de su carrera luego de una expulsión temprana en la Bombonera que le costó la titularidad y el reproche de la gente. Sin embargo, logró dar vuelta la página y cerrar el año con dos vueltas olímpicas en River. Leer más",
+      "enlace": "https://www.perfil.com/deportes/lucas-martinez-quarta-confeso-que-penso-en-el-retiro-tras-el-superclasico-no-hay-mas-bajo-que-eso-aCRzy2o9eNP3",
+      "fecha_publicacion": "2026-12-20T13:28:14-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "c78e98df59cb",
+      "titulo": "La intimidad de la fiesta de casamiento de Tini Stoessel y Rodrigo De Paul: el look de los novios, mucho baile e invitados famosos",
+      "resumen": "Pese a que no se podía usar el celular para sacar fotos, Yanina Latorre encontró la manera de contar cómo se vivió la celebración. Leer más",
+      "enlace": "https://www.perfil.com/entretenimiento/la-intimidad-de-la-fiesta-de-casamiento-de-tini-stoessel-y-rodrigo-de-paul-el-look-de-los-novios-mucho-baile-e-invitados-famosos-aajMi6c4eotd",
+      "fecha_publicacion": "2026-12-20T13:16:45-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "145aba7b509f",
+      "titulo": "Argentina acelera en la carrera del litio y apunta a desplazar a Chile como líder regional",
+      "resumen": "Impulsada por las concesiones provinciales, el RIGI y las nuevas tecnologías de extracción directa, la producción local acelera y apunta a superar a la chilena hacia 2029. Del otro lado de la Cordillera, la oferta sigue atada al salar de Atacama y Bolivia aún debate cómo abrir su monopolio estatal. El análisis de Felipe de Mussy, ejecutiv",
+      "enlace": "https://www.perfil.com/economia/argentina-acelera-en-la-carrera-del-litio-y-apunta-a-desplazar-a-chile-como-lider-regional-avymW7n6OZh3",
+      "fecha_publicacion": "2026-12-20T13:01:41-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Economía",
+        "Litio"
+      ]
+    },
+    {
+      "id": "f1d4310183a5",
+      "titulo": "El líder narco de Los Menores quedó bajo el régimen de alto riesgo del Servicio Penitenciario Federal tras su detención",
+      "resumen": "Matías Gazzani fue alojado en el penal de Ezeiza, donde permanecerá aislado, bajo máxima vigilancia y con restricciones en sus comunicaciones. Leer más",
+      "enlace": "https://www.perfil.com/sociedad/el-lider-narco-de-los-menores-quedo-bajo-el-regimen-de-alto-riesgo-del-servicio-penitenciario-federal-tras-su-detencion-aJlKq5o3jq6x",
+      "fecha_publicacion": "2026-12-20T12:55:27-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-perfil-general",
+      "fuente_nombre": "Perfil - General",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
       "etiquetas": [
         "Nacional",
         "Medio de Comunicación"
@@ -402,6 +1894,25 @@
       "etiquetas": [
         "Nacional",
         "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "5170e479a926",
+      "titulo": "Cristian Ritondo le bajó el pulgar a la candidatura de Hernán Lacunza: \"No hay lugar para una aventura personal con la etiqueta del PRO\"",
+      "resumen": "El jefe del bloque en Diputados sostuvo que ni él ni los principales referentes del PRO acompañan la postulación del economista. \"El partido funciona como una estructura orgánica, donde las candidaturas tienen una validación\", sostuvo. Además volvió a apoyar una candidatura de Diego Santilli en Provincia y la reelección de Jorge Macri en ",
+      "enlace": "https://www.clarin.com/politica/cristian-ritondo-pulgar-candidatura-hernan-lacunza-lugar-aventura-personal-etiqueta-pro_0_lSYFcbQn7E.html",
+      "fecha_publicacion": "2026-12-20T12:33:06-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-politica",
+      "fuente_nombre": "Clarín - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Diputados"
       ]
     },
     {
@@ -671,6 +2182,25 @@
       ]
     },
     {
+      "id": "9a133ef1a87b",
+      "titulo": "Paro de la CGT: internas y prueba de fuego de cara a la reunión con el gobierno",
+      "resumen": "Detalles de la puja entre los diferentes espacios. Críticas a la UTA y ferroviarios. Diferencias en Camioneros. Qué reclamos le llevarán a Pettovello",
+      "enlace": "https://www.iprofesional.com/politica/472770-paro-de-la-cgt-internas-y-prueba-de-fuego-de-cara-a-la-reunion-con-el-gobierno",
+      "fecha_publicacion": "2026-12-20T11:50:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-iprofesional-home",
+      "fuente_nombre": "iProfesional - Últimas Noticias",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
       "id": "02bb6ab774e1",
       "titulo": "Àlex Ferré, médico especialista en sueño: \"Hay que acostarse y levantarse a la misma hora, incluso durante los fines de semana, y dormir las horas que cada uno necesita, ya sean seis, siete, ocho o nueve\"",
       "resumen": "El neurofisiólogo clínico explica por qué algunas personas se levantan cansadas pese a dormir ocho horas y qué señales pueden indicar que su descanso no es reparador.",
@@ -776,6 +2306,23 @@
         "Medio de Comunicación",
         "Economía",
         "Inflación"
+      ]
+    },
+    {
+      "id": "2dc91db73506",
+      "titulo": "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, con el aumento oficial",
+      "resumen": "En el primer mes del año la prestación aumenta un 1,52%, cuáles son los nuevos valores, según el caso",
+      "enlace": "https://www.lanacion.com.ar/economia/monto-de-la-asignacion-universal-por-hijo-de-cuanto-es-la-auh-en-enero-2027-con-el-aumento-oficial-nid17122026/",
+      "fecha_publicacion": "2026-12-20T11:35:41-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-economia",
+      "fuente_nombre": "La Nación - Economía",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
       ]
     },
     {
@@ -1291,6 +2838,25 @@
         "Medio de Comunicación",
         "Cultura y Deportes",
         "Fútbol"
+      ]
+    },
+    {
+      "id": "e7d372bc8cdf",
+      "titulo": "Una multitud en la Noche de las Librerías: más de 280 mil personas recorrieron la calle Corrientes",
+      "resumen": "Con el Obelisco como escenario, la avenida Corrientes se convirtió en el centro de una celebración dedicada a los libros y la lectura. Claudia Piñeiro, Felipe Pigna, Martín Kohan y Leila Guerriero participaron de más de 70 actividades. Hubo conversaciones, música, poesía y talleres.",
+      "enlace": "https://www.clarin.com/cultura/multitud-noche-librerias-300-mil-personas-recorrieron-calle-corrientes_0_tv3iaadPKu.html",
+      "fecha_publicacion": "2026-12-20T10:36:33-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-clarin-cultura",
+      "fuente_nombre": "Clarín - Cultura",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Cultura y Deportes",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Cultura y Deportes",
+        "Música"
       ]
     },
     {
@@ -1939,6 +3505,23 @@
       "version_id": "2026-12-20-1256",
       "fuente_id": "ar-cronista-general",
       "fuente_nombre": "El Cronista",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Economía, Finanzas y Producción",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación"
+      ]
+    },
+    {
+      "id": "1106a20a93b0",
+      "titulo": "Alerta por tormentas en el AMBA y nueve provincias: cómo estará el clima esta semana y en Nochebuena",
+      "resumen": "El domingo estará marcado por la inestabilidad en Buenos Aires y otras regiones del país. Qué se espera para el lunes y cuáles son las recomendaciones.",
+      "enlace": "https://www.ambito.com/informacion-general/alerta-tormentas-el-amba-y-nueve-provincias-como-estara-el-clima-esta-semana-y-nochebuena-n6357802",
+      "fecha_publicacion": "2026-12-20T08:40:00-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-ambito-ultimas",
+      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
       "ambito": "Nacional",
       "tipo_entidad": "Medio de Comunicación",
       "tema": "Economía, Finanzas y Producción",
@@ -8456,6 +10039,25 @@
       ]
     },
     {
+      "id": "cae4cc0b6a31",
+      "titulo": "Cuáles son los 100 vuelos afectados por la medida de fuerza de ATE, que fue convocada por el Gobierno",
+      "resumen": "El gremio de estatales aseguró que asistirá este lunes a la audiencia con las autoridades; advirtió que mantendrá su reclamo, que afecta a tres aerolíneas y nueve aeropuertos",
+      "enlace": "https://www.lanacion.com.ar/politica/el-gobierno-convoco-a-ate-a-una-audiencia-el-lunes-para-garantizar-servicios-minimos-en-los-nid18122026/",
+      "fecha_publicacion": "2026-12-19T08:57:15-03:00",
+      "version_id": "2026-12-20-1650",
+      "fuente_id": "ar-lanacion-politica",
+      "fuente_nombre": "La Nación - Política",
+      "ambito": "Nacional",
+      "tipo_entidad": "Medio de Comunicación",
+      "tema": "Política y Gestión",
+      "etiquetas": [
+        "Nacional",
+        "Medio de Comunicación",
+        "Política y Gestión",
+        "Gobierno"
+      ]
+    },
+    {
       "id": "6b46e5b551d0",
       "titulo": "Qué comen los argentinos en el trabajo: el ranking de los platos más elegidos y el reinado del pollo",
       "resumen": "Un relevamiento sobre 350.000 comidas corporativas puso bajo la lupa los hábitos alimentarios de los trabajadores argentinos. El protagonismo de las proteínas, la vigencia de la milanesa y el día de la semana en el que más se consume.",
@@ -9446,1627 +11048,6 @@
       "etiquetas": [
         "Nacional",
         "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "ba9b38fb021c",
-      "titulo": "\"Dumb phones\", celulares básicos con menos distracciones y más autonomía para adultos mayores: cuáles se consiguen en Argentina",
-      "resumen": "Son teléfonos con botones físicos, menús sencillos y baterías de larga duración. Qué características tener en cuenta antes de comprar uno. Cuánto cuestan y en qué casos conviene elegirlos en lugar de un smartphone.",
-      "enlace": "https://www.clarin.com/tecnologia/dumb-phones-celulares-basicos-distracciones-autonomia-adultos-mayores-consiguen-argentina_0_jNSc6iUvN3.html",
-      "fecha_publicacion": "2026-12-19T05:45:52-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-clarin-tecnologia",
-      "fuente_nombre": "Clarín - Tecnología",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "e1d509a470f0",
-      "titulo": "Del RIMI al salto productivo: Valley apuesta por el desarrollo del riego",
-      "resumen": "Carlos Gilio, Gerente General de Valmont Industries de Argentina (Valley) destaca que existe una oportunidad para generar hasta US$7.000 millones adicionales de producción apostando al riego.",
-      "enlace": "https://www.clarin.com/rural/rimi-salto-productivo-valley-apuesta-desarrollo-riego_0_AhPoaaNgbx.html",
-      "fecha_publicacion": "2026-12-19T05:35:52-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-clarin-rural",
-      "fuente_nombre": "Clarín - Rural",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "5e3768ebab5f",
-      "titulo": "El Tequila, la crisis asiática, el efecto Vodka y Caipirinha: las crisis internacionales que precedieron a la de 2001 y que impactaron en el país",
-      "resumen": "En la década del noventa, las crisis financieras de México, los países de Asia, Rusia y Brasil, generaron un efecto contagio y fueron impactando en la convertibilidad hasta el estallido de 2001 en Argentina. Leer más",
-      "enlace": "https://www.perfil.com/economia/el-tequila-la-crisis-asiatica-el-efecto-vodka-y-caipirinha-las-crisis-internacionales-que-precedieron-a-la-de-2001-y-que-impactaron-en-el-pais-aDeR08k1zv3N",
-      "fecha_publicacion": "2026-12-19T05:30:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "4eb90ea10ff8",
-      "titulo": "Del uno a uno al trueque: cuando la Argentina se quedó sin pesos y tuvo que inventar su propio dinero",
-      "resumen": "La crisis de 2001 dejó al descubierto las contradicciones de la convertibilidad. Mientras las provincias emitían bonos para pagar salarios y proveedores, millones de argentinos recurrieron a redes de intercambio para subsistir. La escasez de dinero dio lugar a una economía paralela. Leer más",
-      "enlace": "https://www.perfil.com/economia/del-uno-a-uno-al-trueque-cuando-la-argentina-se-quedo-sin-pesos-y-tuvo-que-inventar-su-propio-dinero-a5S1F1b8bc7e",
-      "fecha_publicacion": "2026-12-19T05:30:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía"
-      ]
-    },
-    {
-      "id": "e36221a3b08d",
-      "titulo": "Del recorte del 13% al fin de las AFJP: cómo se hundieron y recuperaron las jubilaciones después de la crisis de 2001",
-      "resumen": "Tras una década sin movilidad y bajo la privatización previsional, el gobierno de la Alianza aplicó en 2001 el golpe final sobre los haberes con un ajuste inédito. El recorrido desde el colapso de la Convertibilidad hasta la estatización y la recuperación durante el kirchnerismo. Leer más",
-      "enlace": "https://www.perfil.com/economia/del-recorte-del-13-al-fin-de-las-afjp-como-se-hundieron-y-recuperaron-las-jubilaciones-despues-de-la-crisis-de-2001-aGh3G6r4akyE",
-      "fecha_publicacion": "2026-12-19T05:30:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno"
-      ]
-    },
-    {
-      "id": "5776b63a4011",
-      "titulo": "De “contratos basura” a cuentapropistas: precarización laboral después de las crisis",
-      "resumen": "En 1995 y 2002 la desocupación experimentó dos picos del 18,4% y el 21,5%, respectivamente. Después de esas grandes crisis, los puestos que se crearon fueron –en su mayoría– informales o precarios. Cómo estamos hoy. Leer más",
-      "enlace": "https://www.perfil.com/economia/de-contratos-basura-a-cuentapropistas-precarizacion-laboral-despues-de-las-crisis-abNbg2o4Re67",
-      "fecha_publicacion": "2026-12-19T05:30:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "7a8c25881d8e",
-      "titulo": "Ley de Biocombustibles: avance federal con beneficios ambientales y económicos",
-      "resumen": "Diputados la aprobó con una amplia mayoría (145 votos) similar al Senado. Varias provincias productoras podrán agregar valor en origen.",
-      "enlace": "https://www.clarin.com/rural/ley-biocombustibles-avance-federal-beneficios-ambientales-economicos_0_QcBvu36XtB.html",
-      "fecha_publicacion": "2026-12-19T05:29:52-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-clarin-rural",
-      "fuente_nombre": "Clarín - Rural",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Diputados",
-        "Normativa y Datos Oficiales"
-      ]
-    },
-    {
-      "id": "70964adbb593",
-      "titulo": "Del caballo al empedrado: Julián Centeya y el eco de un gaucho animado",
-      "resumen": "El criollismo rural y el arrabal tanguero se unieron en figuras como las del popular poeta del lunfardo",
-      "enlace": "https://www.lanacion.com.ar/economia/campo/del-caballo-al-empedrado-julian-centeya-y-el-eco-de-un-gaucho-animado-nid19122026/",
-      "fecha_publicacion": "2026-12-19T05:18:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "0eb12a4b8f68",
-      "titulo": "Mercado pesado para el maíz de la campaña 2026/27",
-      "resumen": "Entre la cosecha récord de los EE.UU. y la firmeza del dólar, las cotizaciones del cereal tuvieron un fuerte descenso",
-      "enlace": "https://www.lanacion.com.ar/economia/campo/mercado-pesado-para-el-maiz-de-la-campana-202627-nid19122026/",
-      "fecha_publicacion": "2026-12-19T05:05:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Dólar"
-      ]
-    },
-    {
-      "id": "88d7cb6e5711",
-      "titulo": "Reinke, 30 años en la Argentina y el caso de un campo cordobés que transformó su producción con el riego",
-      "resumen": "La compañía apuesta a la recuperación del financiamiento y a la demanda de tecnología. El caso del establecimiento cordobés El Espinillo, que sumó 18 equipos de riego que le permitieron diversificar sus cultivos y reducir la incertidumbre productiva.",
-      "enlace": "https://www.clarin.com/rural/campo-cordobes-transformo-produccion-riego_0_FsaZjsftq3.html",
-      "fecha_publicacion": "2026-12-19T05:01:51-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-clarin-rural",
-      "fuente_nombre": "Clarín - Rural",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Campo",
-        "Ciencia",
-        "Tecnología"
-      ]
-    },
-    {
-      "id": "73022de449bc",
-      "titulo": "2001 y el FMI: internas en Washington, un viaje desesperado post-corralito y la salida ordenada que no fue",
-      "resumen": "A 25 años del estallido, Claudio Loser y Daniel Marx reconstruyen el detrás de escena del vínculo con el organismo. Internas en Washington, mensajes que no llegaban a la Rosada y un último intento contrarreloj antes del colapso. Leer más",
-      "enlace": "https://www.perfil.com/economia/2001-y-el-fmi-internas-en-washington-un-viaje-desesperado-post-corralito-y-la-salida-ordenada-que-no-fue-asSB97e6bSCN",
-      "fecha_publicacion": "2026-12-19T04:59:53-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d2123c2c426d",
-      "titulo": "Recorría Sudamérica y su sueño era llegar hasta Ushuaia en moto, pero se la robaron en La Plata: varado, pide ayuda por las redes",
-      "resumen": "David Saavedra tiene 34 años, es colombiano y ya había atravesado Ecuador, Perú, Bolivia y Paraguay. Salió desde Bogotá hace tres meses y el miércoles se la robaron en la capital de la Provincia. Ahora ofrece recompensa para poder recuperar su Honda XRE 300 y así, cumplir con su sueño.",
-      "enlace": "https://www.clarin.com/sociedad/recorria-sudamerica-sueno-llegar-ushuaia-moto-robaron-plata-varado-pide-ayuda-redes_0_2d8Q9gqqG8.html",
-      "fecha_publicacion": "2026-12-19T03:24:13-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-clarin-sociedad",
-      "fuente_nombre": "Clarín - Sociedad",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "97154704ec66",
-      "titulo": "Exportaciones mineras podrían quintuplicarse en una década",
-      "resumen": "Leer más",
-      "enlace": "https://www.perfil.com/politica/exportaciones-mineras-podrian-quintuplicarse-en-una-decada-azCfN7s6B8wj",
-      "fecha_publicacion": "2026-12-19T03:17:10-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "56abd8b17645",
-      "titulo": "Presupuesto 2027: fuerte cruce en el Senado por los fondos de Discapacidad y la Ley 27.829",
-      "resumen": "Leer más",
-      "enlace": "https://www.perfil.com/politica/presupuesto-2027-fuerte-cruce-en-el-senado-por-los-fondos-de-discapacidad-y-la-ley-27.829-aTxJs6y8spZs",
-      "fecha_publicacion": "2026-12-19T03:15:27-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Senado",
-        "Economía",
-        "Presupuesto"
-      ]
-    },
-    {
-      "id": "4451a9c00d42",
-      "titulo": "Provincia de Buenos Aires: Diputados aprobó pensión vitalicia para personas travestis y trans víctimas de violencia institucional",
-      "resumen": "Alejandro Rabinovich, líder del bloque del PRO, criticó el proyecto, remarcando que el monto de este nuevo beneficio es muy superior a la pensión que cobran actualmente los veteranos de Malvinas. Leer más",
-      "enlace": "https://www.perfil.com/politica/provincia-de-buenos-aires-diputados-aprobo-pension-vitalicia-para-personas-travestis-y-trans-victimas-de-violencia-institucional-aq2iW5A9F1OV",
-      "fecha_publicacion": "2026-12-19T02:32:12-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Diputados"
-      ]
-    },
-    {
-      "id": "07a57e961974",
-      "titulo": "Nuevos “Ni-Ni-Ni” argentinos",
-      "resumen": "Leer más",
-      "enlace": "https://www.perfil.com/politica/nuevos-ni-ni-ni-argentinos-aXGqo6j7poFj",
-      "fecha_publicacion": "2026-12-19T01:33:14-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "c703daa56c62",
-      "titulo": "Llegó a la sede de YPF un paquete explosivo destinado a Horacio Marín",
-      "resumen": "La petrolera denunció un atentado tras detectar un envío sospechoso en su torre corporativa de Puerto Madero. El Escuadrón Antibombas de la Policía de la Ciudad confirmó que contenía un artefacto con capacidad de detonación y lo retiró sin incidentes. La compañía calificó el hecho como un ataque contra la infraestructura crítica y estraté",
-      "enlace": "https://www.perfil.com/politica/llego-a-la-sede-de-ypf-un-paquete-explosivo-destinado-a-horacio-marin-akfAB9f0yHae",
-      "fecha_publicacion": "2026-12-19T01:23:45-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Policía"
-      ]
-    },
-    {
-      "id": "3fcf27918255",
-      "titulo": "Macri impuso la suspensión de las PASO y dejó heridas abiertas en el PRO",
-      "resumen": "El expresidente, con el respaldo de los gobernadores Ignacio Torres y Rogelio Frigerio y del jefe de bloque Cristian Ritondo, logró imponer su posición pese a las resistencias internas. María Eugenia Vidal, Hernán Lacunza y un grupo de dirigentes habían defendido la continuidad de las primarias. Las diferencias que atraviesan al partido d",
-      "enlace": "https://www.perfil.com/politica/macri-impuso-la-suspension-de-las-paso-y-dejo-heridas-abiertas-en-el-pro-agsPx0e6ngUM",
-      "fecha_publicacion": "2026-12-19T01:20:11-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "b2e2650147bf",
-      "titulo": "Marcela Garavano: \"Las mujeres tienen una potencia productiva enorme, pero el Estado tiene que ayudar a emparejar la cancha\"",
-      "resumen": "La jefa de Gabinete del CFI repasa el origen del Programa para el Desarrollo Productivo y Financiero de Mujeres, el peso de las redes federales y las brechas de crédito que aún condicionan a las empresarias. Leer más",
-      "enlace": "https://www.perfil.com/economia/marcela-garavano-las-mujeres-tienen-una-potencia-productiva-enorme-pero-el-estado-tiene-que-ayudar-a-emparejar-la-cancha-axhqr0Y7mF9a",
-      "fecha_publicacion": "2026-12-19T01:08:18-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gabinete"
-      ]
-    },
-    {
-      "id": "a95cabbe6372",
-      "titulo": "Nacieron con el “que se vayan todos” y 25 años después reivindican la política",
-      "resumen": "Seis militantes jóvenes, del libertarismo a la izquierda, nacieron en plena crisis. Hablaron del impacto del estallido en sus familias, cómo lo leen hoy y por qué eligen militar en vez de alejarse de la política. Un recorrido en primera persona desde el comienzo del siglo hasta el presente en la voz de los nuevos protagonistas que reividi",
-      "enlace": "https://www.perfil.com/politica/nacieron-con-el-que-se-vayan-todos-y-25-anos-despues-reivindican-la-politica-aTTLk6h3ShHH",
-      "fecha_publicacion": "2026-12-19T00:54:22-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Política"
-      ]
-    },
-    {
-      "id": "b8f0d1302f34",
-      "titulo": "PASO: La rosca de todas las tribus del peronismo y el desafío que se viene para un año clave",
-      "resumen": "Cristina, Kicillof y Massa buscaron evitar que sus propios aliados aportaran los votos a la suspensión de las primarias. Jaldo, Barrionuevo y Melella cambiaron de posición en el final. Máximo, Germán Martínez, Ziliotto y Zamora también trabajaron para sostener una estrategia común. La negociación no alcanzó, pero dejó una novedad: todos t",
-      "enlace": "https://www.perfil.com/politica/paso-la-rosca-de-todas-las-tribus-del-peronismo-y-el-desafio-que-se-viene-para-un-ano-clave-a6jOb7o28Y1t",
-      "fecha_publicacion": "2026-12-19T00:50:57-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "2d8339e0ab41",
-      "titulo": "El fallo de la Cámara no cambia nada: Kicillof no tiene apuro en visitar a CFK",
-      "resumen": "Leer más",
-      "enlace": "https://www.perfil.com/politica/el-fallo-de-la-camara-no-cambia-nada-kicillof-no-tiene-apuro-en-visitar-a-cfk-akSbO5D6EcsU",
-      "fecha_publicacion": "2026-12-19T00:34:15-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "a6fedf04c1a7",
-      "titulo": "Desactivaron un paquete con explosivos en el edificio central de YPF",
-      "resumen": "Se recibió este jueves en la Torre Madero YPF. Durante el escaneo de correspondencia de rutina se detectó que contenía explosivos, por lo que se dio intervención a las fuerzas de seguridad. Fue desactivado sin incidentes.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/18/desactivaron-un-paquete-con-explosivos-en-el-edificio-central-de-ypf/",
-      "fecha_publicacion": "2026-12-19T00:01:00-03:00",
-      "version_id": "2026-12-19-2129",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Seguridad"
-      ]
-    },
-    {
-      "id": "650f47660d6c",
-      "titulo": "Lucía González: “Los algoritmos te destrozan si dependés exclusivamente de ellos para conseguir audiencia”",
-      "resumen": "La directora del HuffPost en español, medio digital del Grupo Prisa, apuesta por construir comunidades fieles, diversificar los ingresos y recuperar una identidad editorial propia",
-      "enlace": "https://www.lanacion.com.ar/economia/negocios/lucia-gonzalez-los-algoritmos-te-destrozan-si-dependes-exclusivamente-de-ellos-para-conseguir-nid19122026/",
-      "fecha_publicacion": "2026-12-19T00:01:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "fbc35068cff7",
-      "titulo": "La ley de los espías",
-      "resumen": "La falsa ley Malvinas, y un entramado que va desde el Escudo de las Américas hasta una reestructuración de la SIDE.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/la-ley-de-los-espias/",
-      "fecha_publicacion": "2026-12-19T00:01:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Normativa y Datos Oficiales",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Normativa y Datos Oficiales",
-        "Ley"
-      ]
-    },
-    {
-      "id": "30ebc1980ffe",
-      "titulo": "La Costa Atlántica sale a competir con Brasil: cuánto cuesta veranear en los principales balnearios",
-      "resumen": "Las reservas avanzan a distinto ritmo según el destino, con buenas expectativas para enero. Las inmobiliarias advierten cambios en los hábitos de contratación y mayores posibilidades de negociar en febrero.",
-      "enlace": "https://www.ambito.com/real-estate/la-costa-atlantica-sale-competir-brasil-cuanto-cuesta-veranear-los-principales-balnearios-n6357465",
-      "fecha_publicacion": "2026-12-19T00:00:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "ead1418b1051",
-      "titulo": "Cuál es el colchón de pesos que le queda a Luis Caputo para afrontar diciembre sin incumplir la meta fiscal",
-      "resumen": "El Gobierno debe cerrar el año con un superávit primario de $16,256 billones y en los primeros once meses acumuló $17,08 billones. Sin embargo, diciembre suele ser deficitario por el aumento estacional del gasto, asociado principalmente al pago de aguinaldos.",
-      "enlace": "https://www.ambito.com/economia/cual-es-el-colchon-pesos-que-le-queda-luis-caputo-afrontar-diciembre-incumplir-la-meta-fiscal-n6357532",
-      "fecha_publicacion": "2026-12-19T00:00:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno"
-      ]
-    },
-    {
-      "id": "f0617d7de081",
-      "titulo": "Anfitriones ofrecen alojamiento en Córdoba a cambio de que los voluntarios colaboren en tareas de albañilería",
-      "resumen": "La oportunidad está publicada en la plataforma Workaway y pide ayuda en distintas tareas.",
-      "enlace": "https://www.cronista.com/clase/break/anfitriones-ofrecen-alojamiento-en-cordoba-a-cambio-de-que-los-voluntarios-colaboren-en-tareas-de-albanileria/",
-      "fecha_publicacion": "2026-12-19T00:00:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-cronista-general",
-      "fuente_nombre": "El Cronista",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "00c00da7a4fc",
-      "titulo": "RDE: el desafío de Pedro Rosemblat frente a Javier Milei y las claves de una entrevista poco habitual",
-      "resumen": "En Ronda de Editores (RDE) analizaron la decisión de Javier Milei de concederle una entrevista en vivo a Pedro Rosemblat en la Casa Rosada y debatieron sobre los desafíos que enfrentará el conductor. Leer más",
-      "enlace": "https://www.perfil.com/mas-perfil/rde-el-desafio-de-pedro-rosemblat-frente-a-javier-milei-y-las-claves-de-una-entrevista-poco-habitual-a0r2W9E5sDcz",
-      "fecha_publicacion": "2026-12-18T23:40:19-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-politica",
-      "fuente_nombre": "Perfil - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "2f4c01241747",
-      "titulo": "RDEco: las dificultades que enfrentan las pymes argentinas para competir con los productos importados",
-      "resumen": "En Ronda de Economistas (RDEco), José Luis Lopetegui cuestionó el peso de Ingresos Brutos, la falta de crédito y las condiciones que enfrentan las empresas argentinas para competir con productos importados. Leer más",
-      "enlace": "https://www.perfil.com/mas-perfil/rdeco-las-dificultades-que-enfrentan-las-pymes-argentinas-para-competir-con-los-productos-importados-anu6U8V1cXsY",
-      "fecha_publicacion": "2026-12-18T23:37:20-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-perfil-economia",
-      "fuente_nombre": "Perfil - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Pymes"
-      ]
-    },
-    {
-      "id": "923a71216987",
-      "titulo": "Javier Milei hablará en cadena nacional el próximo martes 22 de diciembre a las 20.30",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "enlace": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
-      "fecha_publicacion": "2026-12-18T23:08:44-03:00",
-      "version_id": "2026-12-20-1256",
-      "fuente_id": "ar-lanacion-politica",
-      "fuente_nombre": "La Nación - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "276c750b546e",
-      "titulo": "El precio que paga Milei por su fin de año feliz",
-      "resumen": "Su política interna y externa quedó condicionada por la fragilidad de la economía; las alertas de Bullrich sobre la reelección, el papel del embajador Lamelas y el riesgo de subestimar al peronismo",
-      "enlace": "https://www.lanacion.com.ar/ideas/el-precio-que-paga-milei-por-su-fin-de-ano-feliz-nid18122026/",
-      "fecha_publicacion": "2026-12-18T22:55:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-lanacion-politica",
-      "fuente_nombre": "La Nación - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Política",
-        "Economía"
-      ]
-    },
-    {
-      "id": "edc67f065d1e",
-      "titulo": "Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kirchner”",
-      "resumen": "La fundadora de la Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”",
-      "enlace": "https://www.lanacion.com.ar/politica/elisa-carrio-exdiputada-nacional-me-parece-bien-que-le-saquen-la-tobillera-a-cristina-kirchner-nid18122026/",
-      "fecha_publicacion": "2026-12-18T22:53:03-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-lanacion-politica",
-      "fuente_nombre": "La Nación - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "266dd3422c12",
-      "titulo": "Roberto Fernández arrasó en las urnas y seguirá al frente de la UTA, el sindicato de colectiveros",
-      "resumen": "Seguirá al frente por cuatro años más, llegando a los 22 de forma consecutiva. Las elecciones eran seguidas de cerca por el Gobierno y la CGT, ambos con una relación tirante.",
-      "enlace": "https://www.ambito.com/politica/roberto-fernandez-arraso-las-urnas-y-seguira-al-frente-la-uta-el-sindicato-colectiveros-n6357629",
-      "fecha_publicacion": "2026-12-18T22:40:00-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno",
-        "Elecciones",
-        "Sociedad"
-      ]
-    },
-    {
-      "id": "57bb0f614965",
-      "titulo": "Ahora Manuel Adorni será solo investigado por evasión",
-      "resumen": "Lo resolvió el juez Lijo y remitió las actuaciones a la Justicia Nacional en lo Penal Económico.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/ahora-manuel-adorni-sera-solo-investigado-por-evasion/",
-      "fecha_publicacion": "2026-12-18T22:31:02-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "dabafb2f7682",
-      "titulo": "El juez Lijo envió la causa contra Manuel Adorni a Penal Económico y ya no lo investigan por corrupción",
-      "resumen": "El magistrado federal aceptó el dictamen de Gerardo Pollicita tras descartar que el incremento patrimonial del exfuncionario se originara durante su paso por la gestión pública. El expediente continuará bajo la hipótesis de presunta evasión tributaria, una figura que podría resolverse mediante el pago de la deuda impositiva.",
-      "enlace": "https://www.clarin.com/politica/juez-lijo-envio-causa-manuel-adorni-penal-economico-investigan-corrupcion_0_dNJimH4ztJ.html",
-      "fecha_publicacion": "2026-12-18T22:07:18-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-clarin-politica",
-      "fuente_nombre": "Clarín - Política",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gestión"
-      ]
-    },
-    {
-      "id": "f12cf31ee1dd",
-      "titulo": "Avanza la investigación por las amenazas contra los jueces que decidieron quitarle la tobillera a Cristina Kirchner",
-      "resumen": "Ariel Lijo tiene a su cargo la pesquisa sobre los aprietes contra los camaristas Mariano Borinsky y Diego Barroetaveña, que, tras un año y medio de detención, reconocieron que la expresidenta tenía más restricciones que cualquier otro detenido.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/avanza-la-investigacion-por-las-amenazas-contra-los-jueces-que-decidieron-quitarle-la-tobillera-a-cristina-kirchner/",
-      "fecha_publicacion": "2026-12-18T22:03:37-03:00",
-      "version_id": "2026-12-19-1240",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Investigación"
-      ]
-    },
-    {
-      "id": "4da7b3628f2f",
-      "titulo": "Tres medidas para frenar todo intento de reapertura de la causa $LIBRA",
-      "resumen": "Las resoluciones de la Cámara Federal impiden una revisión de los sobreseimientos al presidente, a su hermana y los criptoamigos. La PIA y los querellantes quedaron separados.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/tres-medidas-para-frenar-todo-intento-de-reapertura-de-la-causa-libra/",
-      "fecha_publicacion": "2026-12-18T21:56:37-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "2d12175dead7",
-      "titulo": "El fondo REIT compró una casona centenaria en Belgrano alquilada a la Embajada de Georgia: ¿qué renta genera?",
-      "resumen": "La operación se cerró con un descuento del 17,4% sobre el precio de publicación. El inmueble genera una renta anual de u$s156.000, con un contrato hasta 2036 y ajustes por inflación de Estados Unidos.",
-      "enlace": "https://www.ambito.com/negocios/el-fondo-reit-compro-una-casona-centenaria-belgrano-alquilada-la-embajada-georgia-que-renta-genera-n6357632",
-      "fecha_publicacion": "2026-12-18T21:56:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "37a28bb1b1f4",
-      "titulo": "Un lujo de Camilo Ugo Carabelli para cerrar el año: el arte del contraataque con un tiro de ensueño para aplaudir de pie",
-      "resumen": "El argentino concretó un punto brillante en su victoria sobre Luciano Darderi",
-      "enlace": "https://www.lanacion.com.ar/deportes/tenis/un-lujo-de-camilo-ugo-carabelli-para-cerrar-el-ano-el-arte-del-contraataque-con-un-tiro-de-ensueno-nid18122026/",
-      "fecha_publicacion": "2026-12-18T21:52:48-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "f1f1743f78b3",
-      "titulo": "Gastan ahorros o toman deuda para sobrevivir",
-      "resumen": "La mitad de los hogares urbanos tuvo que descapitalizarse o recurrir a ayuda externa para cubrir sus gastos cotidianos durante el segundo trimestre de 2026. Así lo advirtió un informe de la Fundación Encuentro, elaborado a partir de los datos de la Encuesta Permanente de Hogares (EPH) del INDEC. Según el relevamiento, el 50,1 por ciento d",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/gastan-ahorros-o-toman-deuda-para-sobrevivir/",
-      "fecha_publicacion": "2026-12-18T21:51:43-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-pagina12-economia",
-      "fuente_nombre": "Página/12 - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Normativa y Datos Oficiales",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Normativa y Datos Oficiales",
-        "Indec"
-      ]
-    },
-    {
-      "id": "2fecdccc5c52",
-      "titulo": "Horacio Marín agradeció el respaldo de Javier Milei tras el hallazgo del explosivo en YPF: \"No tengo miedo\"",
-      "resumen": "El presidente de la compañía publicó un mensaje en el que reconoció el acompañamiento del Gobierno nacional y de las fuerzas de seguridad. Aseguró que el episodio no modificará el rumbo de la empresa y ratificó la meta de exportar más de u$s30.000 millones en energía para 2031.",
-      "enlace": "https://www.ambito.com/politica/horacio-marin-agradecio-el-respaldo-javier-milei-el-hallazgo-del-explosivo-ypf-no-tengo-miedo-n6357631",
-      "fecha_publicacion": "2026-12-18T21:51:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno",
-        "Economía",
-        "Energía"
-      ]
-    },
-    {
-      "id": "1449873e2ef8",
-      "titulo": "Carrera contrarreloj por Salva: faltan unos 490.000 euros para su tratamiento en Barcelona",
-      "resumen": "Salvador Di Marzio, de 8 años, comenzó una serie de estudios para una terapia contra la leucemia aún no aprobada en el país. Su familia tiene cerca de un mes para cubrir los pagos semanales. Leer más",
-      "enlace": "https://www.perfil.com/sociedad/carrera-contrarreloj-por-salva-faltan-unos-490.000-euros-para-su-tratamiento-en-barcelona-auNBg9k97Pzt",
-      "fecha_publicacion": "2026-12-18T21:49:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d20ec1c19bf8",
-      "titulo": "Recuperar el sentido de la palabra libertad: acto en defensa de la libertad de prensa y pensamiento",
-      "resumen": "Intelectuales, periodistas, artistas, académicos y sindicalistas presentaron la “Declaración de El Picadero”.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/recuperar-el-sentido-de-la-palabra-libertad-acto-en-defensa-de-la-libertad-de-prensa-y-pensamiento/",
-      "fecha_publicacion": "2026-12-18T21:45:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "23088fffe2d8",
-      "titulo": "El Pentágono evalúa escenarios militares en Cuba y La Habana advierte que responderá ante cualquier ataque",
-      "resumen": "Las Fuerzas Armadas cubanas actualizaron sus planes de contingencia y reforzaron sus preparativos defensivos ante el aumento de la presión de Washington. Leer más",
-      "enlace": "https://www.perfil.com/internacional/el-pentagono-analiza-una-posible-operacion-militar-en-cuba-y-el-regimen-de-diaz-canel-advirtio-que-respondera-ante-cualquier-ataque-a0umV0W4M9XX",
-      "fecha_publicacion": "2026-12-18T21:44:52-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "72e60640f71c",
-      "titulo": "La fiscalía analiza recurrir a la Corte Suprema para que Cristina Kirchner vuelva a usar la tobillera electrónica",
-      "resumen": "El fiscal ante la Cámara Federal de Casación Penal, Mario Villar, evalúa un recurso extraordinario contra el fallo que le retiró el dispositivo a la expresidenta. Tiene plazo hasta el 3 de febrero para definir si lleva el planteo a la Corte. Leer más",
-      "enlace": "https://www.perfil.com/politica/la-fiscalia-analiza-recurrir-a-la-corte-suprema-para-que-cristina-kirchner-vuelva-a-usar-la-tobillera-electronica-aUaNo9j8Xn3M",
-      "fecha_publicacion": "2026-12-18T21:43:43-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Fiscalía"
-      ]
-    },
-    {
-      "id": "7514cd4b35b3",
-      "titulo": "Caso Loan: la querella pide recurrir a la IA para encontrar al niño y reclama pericias pendientes",
-      "resumen": "Los abogados de la familia buscan ampliar los estudios en las lagunas y sobre los vehículos de los acusados. El audio que complicó a los falsos Dupuy. Leer más",
-      "enlace": "https://www.perfil.com/sociedad/caso-loan-la-querella-pide-recurrir-a-la-ia-para-encontrar-al-nino-y-reclama-pericias-pendientes-aAeMd0k3VATg",
-      "fecha_publicacion": "2026-12-18T21:41:26-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "dfe0d08545dc",
-      "titulo": "El riesgo país cerró la semana cercano a los 800 puntos y las reservas del BCRA llegaron al nivel más alto desde 2019",
-      "resumen": "El indicador de JP Morgan terminó la semana en 805 unidades, con una caída de 135 puntos respecto del viernes pasado. En paralelo, el Banco Central superó el objetivo máximo anual de acumulación de divisas y las reservas internacionales alcanzaron su nivel más alto desde septiembre de 2019. Leer más",
-      "enlace": "https://www.perfil.com/economia/el-riesgo-pais-cierra-la-semana-cercano-a-los-800-puntos-y-las-reservas-del-bcra-llegaron-al-nivel-mas-alto-desde-2019-aSNJl5S46rtd",
-      "fecha_publicacion": "2026-12-18T21:35:19-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Bcra",
-        "Banco Central"
-      ]
-    },
-    {
-      "id": "b2b5b7a3c715",
-      "titulo": "Alerta Cedears: el dividendo de Nike ya vale más que sus ganancias proyectadas, ¿de dónde saldrá el dinero?",
-      "resumen": "Nike estima un beneficio ajustado de entre u$s1,15 y u$s1,35 por acción (12 Cedears), mientras que el desembolso anual por dividendos asciende a u$s1,64.",
-      "enlace": "https://www.ambito.com/finanzas/alerta-cedears-el-dividendo-nike-ya-vale-mas-que-sus-ganancias-proyectadas-de-donde-saldra-el-dinero-n6357504",
-      "fecha_publicacion": "2026-12-18T21:29:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "b8602f4b9e54",
-      "titulo": "Matanza de Cascallares: el crimen de Estado contra peones rurales en huelga que la historia casi olvidó",
-      "resumen": "Un crimen de Estado casi desconocido: el 18 de diciembre de 1919, la Policía bonaerense reprimió a tiros a más de 300 peones en huelga en Tres Arroyos. Guillermo Torremare, presidente de la APDH, lo reconstruyó en un libro. Leer más",
-      "enlace": "https://www.perfil.com/arte-cultura/matanza-de-cascallares-crimen-de-estado-aVGUj4T2aTVP",
-      "fecha_publicacion": "2026-12-18T21:26:01-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Policía",
-        "Cultura y Deportes",
-        "Libro"
-      ]
-    },
-    {
-      "id": "6b471a257f27",
-      "titulo": "Los 40 de Wanda Nara: las sorpresas de la noche, los grandes ausentes y el look de los invitados",
-      "resumen": "La conductora celebra el cambio de década con una megafiesta en el Palacio Sans Souci",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/personajes/los-40-de-wanda-nara-las-sorpresas-de-la-noche-los-grandes-ausentes-y-el-look-de-los-invitados-nid18122026/",
-      "fecha_publicacion": "2026-12-18T21:25:36-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "3deece6325cd",
-      "titulo": "El juez Lijo remitió a la Justicia Penal Económica la causa de Manuel Adorni y solo lo investigará por presunta evasión fiscal",
-      "resumen": "El juez federal hizo lugar al pedido del fiscal Gerardo Pollicita y envió el expediente a la Cámara en lo Penal Económico para que sortee el tribunal. La causa por los vuelos privados sigue en su juzgado. Leer más",
-      "enlace": "https://www.perfil.com/politica/el-juez-lijo-remitio-a-la-justicia-penal-economica-la-causa-de-manuel-adorni-y-solo-lo-investigara-por-presunta-evasion-fiscal-agAZW7y3F1BZ",
-      "fecha_publicacion": "2026-12-18T21:23:54-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia",
-        "Juzgado"
-      ]
-    },
-    {
-      "id": "a3a1b5539ac1",
-      "titulo": "Así está hoy Santino, el hijo de Milagros Brito y Roberto García Moritán, que cumple 22 años",
-      "resumen": "En una fecha especial para la familia, sus padres le dedicaron sentidas palabras al joven deportista. Leer más",
-      "enlace": "https://www.perfil.com/entretenimiento/asi-esta-hoy-santino-el-hijo-de-milagros-brito-y-roberto-garcia-moritan-que-cumple-22-anos-aa4vf1N1jtUt",
-      "fecha_publicacion": "2026-12-18T21:21:48-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "870445b6abc7",
-      "titulo": "Ganancias y Monotributo: cómo quedarían las escalas en 2027 si la inflación de diciembre fuera del 1,5%",
-      "resumen": "Según una proyección del tributarista Sebastián Domínguez, si la inflación de diciembre repitiera el 1,5% de noviembre, un trabajador soltero y sin hijos comenzaría a tributar desde un sueldo neto de $3.241.380. También se actualizarían las cuotas mensuales del Monotributo.",
-      "enlace": "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
-      "fecha_publicacion": "2026-12-18T21:21:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Economía",
-        "Inflación"
-      ]
-    },
-    {
-      "id": "15033cdaac58",
-      "titulo": "Cuando los gobiernos redefinen las reglas del éxito comercial",
-      "resumen": "Los gobiernos están determinando qué actividades económicas son relevantes para la seguridad nacional. Ser consideradas estratégicas puede abrir la puerta a subsidios y protección frente a competidores extranjeros, pero también imponer límites a las empresas.",
-      "enlace": "https://www.ambito.com/negocios/cuando-los-gobiernos-redefinen-las-reglas-del-exito-comercial-n6357626",
-      "fecha_publicacion": "2026-12-18T21:18:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Seguridad"
-      ]
-    },
-    {
-      "id": "babe598dd975",
-      "titulo": "El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al fuero Penal Económico",
-      "resumen": "El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal",
-      "enlace": "https://www.lanacion.com.ar/politica/el-juez-lijo-resolvio-que-adorni-deje-de-ser-investigado-por-corrupcion-y-envio-su-casa-al-fuero-nid18122026/",
-      "fecha_publicacion": "2026-12-18T21:13:32-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "372568bbdcdd",
-      "titulo": "Murió Geneviève Bujold, actriz nominada al Oscar por \"Ana de los mil días\", a los 84 años",
-      "resumen": "El fallecimiento de la actriz, conocida también por películas como \"Coma\" y \"Dead Ringers\", fue informado por su hijo Emmanuel en un comunicado. Leer más",
-      "enlace": "https://www.perfil.com/entretenimiento/murio-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos-ah5Is7T1C5OO",
-      "fecha_publicacion": "2026-12-18T21:13:23-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "c569dd142da8",
-      "titulo": "Rosatti consideró que los juicios por la violencia de los años 70 debieron alcanzar también a las organizaciones guerrilleras",
-      "resumen": "Durante la defensa de su tesis doctoral en Filosofía, el presidente de la Corte advirtió que el proceso de judicialización está llegando a su fin por “cuestiones biológicas” sin que se haya alcanzado una “reconciliación amplia”",
-      "enlace": "https://www.lanacion.com.ar/politica/rosatti-considero-que-los-juicios-por-la-violencia-de-los-anos-70-debieron-alcanzar-tambien-a-las-nid18122026/",
-      "fecha_publicacion": "2026-12-18T21:07:35-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "8122419ab174",
-      "titulo": "Misiones también desdobla las elecciones",
-      "resumen": "El gobernador de la provincia norteña firmó el decreto para convocar a las urnas el domingo 4 de abril de 2027.",
-      "enlace": "https://www.pagina12.com.ar/2026/12/19/misiones-tambien-desdobla-las-elecciones/",
-      "fecha_publicacion": "2026-12-18T21:05:52-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobernador",
-        "Elecciones",
-        "Normativa y Datos Oficiales"
-      ]
-    },
-    {
-      "id": "689276ba2ee7",
-      "titulo": "La noticia que puso fin a la euforia de Milei",
-      "resumen": "Cuando parecía que el Gobierno recuperaba protagonismo en medio de victorias parlamentarias y de una baja del riesgo país, la suba del desempleo se coló en la agenda",
-      "enlace": "https://www.lanacion.com.ar/opinion/la-noticia-que-puso-fin-a-la-euforia-de-milei-nid18122026/",
-      "fecha_publicacion": "2026-12-18T21:04:21-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno"
-      ]
-    },
-    {
-      "id": "d475af61a417",
-      "titulo": "Flavia Palmiero reveló el secreto mejor guardado sobre su noviazgo con Luis Scalella: \"14 años juntos\"",
-      "resumen": "En su paso por la pantalla de El Trece, la conductora explicó cuál es el verdadero motor de su felicidad y desató las risas del estudio con una confesión inesperada. Leer más",
-      "enlace": "https://www.perfil.com/entretenimiento/flavia-palmiero-revelo-el-secreto-mejor-guardado-sobre-su-noviazgo-con-luis-scalella-14-anos-juntos-ajRGw1J8W7s5",
-      "fecha_publicacion": "2026-12-18T21:04:10-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-perfil-general",
-      "fuente_nombre": "Perfil - General",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "44c95f5a7fe6",
-      "titulo": "La historia de Harbour Energy: cómo salió del petróleo en Malvinas",
-      "resumen": "La compañía heredó la participación en Sea Lion tras adquirir Premier Oil en 2021, pero decidió retirarse del proyecto en menos de tres meses y la vendió por u$s1. Según documentos internos, no fue una continuidad empresarial ni hubo una apuesta por las Islas. Hoy tiene activos en Tierra del Fuego, Vaca Muerta y los proyectos de GNL de Rí",
-      "enlace": "https://www.ambito.com/energia/la-historia-harbour-energy-como-salio-del-petroleo-malvinas-n6357288",
-      "fecha_publicacion": "2026-12-18T21:02:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "9d5bdb9c4f90",
-      "titulo": "A cancha llena, se realiza el IV Párense de Manos: todos los ganadores de las peleas y las cifras millonarios del evento",
-      "resumen": "En cancha de Platense, habrán diez peleas entre deportivas, artistas e influencers. Terminará a la madrugada luego de tres shows musicales.",
-      "enlace": "https://www.ambito.com/espectaculos/a-cancha-llena-se-realiza-el-iv-parense-manos-todos-los-resultados-las-peleas-y-que-hay-detras-su-exito-n6357571",
-      "fecha_publicacion": "2026-12-18T21:02:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Economía, Finanzas y Producción",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "e02e80432043",
-      "titulo": "Polémica en Provincia: Diputados aprobó una pensión vitalicia para travestis y trans víctima de violencia que es más alta que la que cobran Veteranos de Malvinas",
-      "resumen": "El beneficio contempla a mayores de 40 años que hayan sufrido detenciones o multas por su identidad de género. Será de más de un millón de pesos. El PRO votó en contra y cuestionó que el monto supere al que perciben los excombatientes de Malvinas.",
-      "enlace": "https://www.clarin.com/politica/polemica-provincia-diputados-aprobo-pension-vitalicia-travestis-trans-victima-violencia-alta-cobran-veteranos-malvinas_0_1P4hf7ZqTP.html",
-      "fecha_publicacion": "2026-12-18T21:00:44-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-clarin-ultimo",
-      "fuente_nombre": "Clarín - Último Momento",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Diputados"
-      ]
-    },
-    {
-      "id": "5059118218b4",
-      "titulo": "Jueza de EEUU determina que el gobierno no puede detener a migrantes en Guantánamo",
-      "resumen": "Una jueza federal dictaminó que el gobierno de EE. UU. no puede detener migrantes en Guantánamo, cuestionando la interpretación de la Ley de Inmigración. El plan de albergar a miles de migrantes en la base cubana es criticado por violaciones de derechos humanos, según informes y organizaciones internacionales.",
-      "enlace": "https://www.clarin.com/estados-unidos/jueza-de-eeuu-determina-que-el-gobierno-no-puede-detener-a-migrantes-en-guantanamo_0_BbBBlQXl1I.html",
-      "fecha_publicacion": "2026-12-18T21:00:13-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-clarin-ultimo",
-      "fuente_nombre": "Clarín - Último Momento",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno",
-        "Sociedad",
-        "Derechos"
-      ]
-    },
-    {
-      "id": "b3ca06ff9759",
-      "titulo": "Mario Alonso Puig analiza el impacto de reprimir las emociones sobre el bienestar: “Aguantarse, enferma”",
-      "resumen": "El cirujano y conferencista español reflexionó, en diálogo con LA NACION, sobre el amor y la importancia de aceptar las propias heridas; “Aguantarse, enferma; reír y llorar es lo que más cura”, advierte",
-      "enlace": "https://www.lanacion.com.ar/sociedad/mario-alonso-puig-analiza-el-impacto-de-reprimir-las-emociones-sobre-el-bienestar-aguantarse-enferma-nid18122026/",
-      "fecha_publicacion": "2026-12-18T21:00:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d8a5cac466cf",
-      "titulo": "La emotiva foto que compartió Antonela Roccuzzo por el cuarto aniversario del Mundial de Qatar",
-      "resumen": "Como todos los años, este 18 de diciembre la rosarina se pronunció en sus redes sociales para rememorar una fecha especial e inolvidable",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/la-emotiva-foto-que-compartio-antonela-roccuzzo-por-el-cuarto-aniversario-del-mundial-de-qatar-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:59:47-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "2e5f32c2dc66",
-      "titulo": "Quién es Bruno Solari, el hijo de bajo perfil del Indio que hereda sus marcas y sus obras",
-      "resumen": "Tiene 26 años y es fruto de la relación del músico con Virginia Mones Ruiz; qué se sabe sobre su vida personal y su recorrido profesional",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/quien-es-bruno-solari-el-hijo-de-bajo-perfil-del-indio-que-hereda-sus-marcas-y-sus-obras-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:59:42-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "d731f5a303b5",
-      "titulo": "De qué murió Michael Durrell, el actor de Beverly Hills 90210",
-      "resumen": "El intérprete, conocido por su personaje del Dr. John Martin en la icónica serie de los noventa, falleció el 16 de diciembre en Los Ángeles",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/de-que-murio-michael-durrell-el-actor-de-beverly-hills-90210-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:59:39-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "fc55861f2cb9",
-      "titulo": "Qué jugadores van a estar en la despedida de Carlos Tévez: la lista completa de los invitados",
-      "resumen": "El gran evento que tendrá lugar el 20 de diciembre en la Bombonera reunirá a varias figuras; todos los detalles en la nota",
-      "enlace": "https://www.lanacion.com.ar/deportes/que-jugadores-van-a-estar-en-la-despedida-de-carlos-tevez-la-lista-completa-de-los-invitados-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:59:35-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "a57706d41b9d",
-      "titulo": "El cambio de look de Rodrigo De Paul antes de su casamiento con Tini Stoessel: “Nueva etapa”",
-      "resumen": "El futbolista depositó su confianza en Dany Ale, el peluquero de la selección argentina, para que le deje el pelo y la barba impecables para la boda",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/el-cambio-de-look-de-rodrigo-de-paul-antes-de-su-casamiento-con-tini-nueva-etapa-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:59:22-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Cultura y Deportes",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Cultura y Deportes",
-        "Selección"
-      ]
-    },
-    {
-      "id": "f3f043dd8892",
-      "titulo": "Quiénes son los hijos de La China Suárez y cuántos años tienen",
-      "resumen": "La actriz y Mauro Icardi confirmaron que están en la dulce espera a través de un posteo de Instagram",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/quienes-son-los-hijos-de-la-china-suarez-y-cuantos-anos-tienen-nid16122026/",
-      "fecha_publicacion": "2026-12-18T20:59:06-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "8ec0a10bb15d",
-      "titulo": "El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeone, sus hijas y su círculo íntimo",
-      "resumen": "La modelo compartió en sus redes sociales las mejores postales de su celebración y dejó una profunda reflexión sobre este cambio de década",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/el-super-festejo-de-carla-pereyra-por-sus-40-anos-en-madrid-junto-al-cholo-simeone-sus-hijas-y-su-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:59:02-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "91bd01ca4f18",
-      "titulo": "La causa contra Manuel Adorni cambia de fuero: la Justicia descartó el enriquecimiento ilícito y remitió la investigación por una posible evasión fiscal",
-      "resumen": "Tras no encontrar elementos suficientes, la causa continuará bajo investigación la posible ocultación de ingresos y bienes ante el fisco.",
-      "enlace": "https://www.ambito.com/politica/la-causa-contra-manuel-adorni-cambia-fuero-la-justicia-descarto-el-enriquecimiento-ilicito-y-remitio-la-investigacion-una-posible-evasion-fiscal-n6357620",
-      "fecha_publicacion": "2026-12-18T20:59:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-ambito-ultimas",
-      "fuente_nombre": "Ámbito Financiero - Últimas Noticias",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Investigación",
-        "Sociedad",
-        "Justicia"
-      ]
-    },
-    {
-      "id": "47b44da37f37",
-      "titulo": "Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne",
-      "resumen": "La elección del color en los envases responde a estrategias de marketing; no existen reglas universales que garanticen la calidad del producto por su tonalidad; descubrí los detalles",
-      "enlace": "https://www.lanacion.com.ar/lifestyle/bandejas-amarillas-que-significa-ese-color-a-la-hora-de-elegir-la-mejor-carne-nid15122026/",
-      "fecha_publicacion": "2026-12-18T20:58:47-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "26bc3db0e2e4",
-      "titulo": "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi",
-      "resumen": "El actor chileno reaccionó a la noticia sobre el embarazo de la madre de sus dos hijos menores; se suma a la ola de famosos que hablaron al respecto",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/benjamin-vicuna-rompio-el-silencio-y-hablo-del-embarazo-de-la-china-suarez-con-mauro-icardi-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:58:43-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "da218ba3893f",
-      "titulo": "Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto al exjugador",
-      "resumen": "La mujer finalizó una especialización en gestión deportiva y compartió en sus redes sociales las postales de su graduación que se coronó con una cena con su pareja; descubrí los detalles",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/sofia-bonelli-novia-de-claudio-paul-caniggia-se-recibio-en-un-programa-de-gestion-deportiva-y-lo-nid16122026/",
-      "fecha_publicacion": "2026-12-18T20:58:39-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gestión"
-      ]
-    },
-    {
-      "id": "a270ab6a6d3c",
-      "titulo": "Jimena Barón se bautizó por decisión propia y compartió los motivos",
-      "resumen": "Tras años de preguntas y dudas, la artista contó que eligió bautizarse este 17 de diciembre y publicó imágenes junto a su familia",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/jimena-baron-se-bautizo-por-decision-propia-y-compartio-los-motivos-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:58:35-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "6a5ba7f926a7",
-      "titulo": "Vive en la Patagonia, está en peligro de extinción y no es una especie muy conocida: buscan protegerla con una ley",
-      "resumen": "El chinchillón anaranjado enfrenta una crisis poblacional en Santa Cruz; legisladores impulsan una ley para declararlo monumento natural provincial",
-      "enlace": "https://www.lanacion.com.ar/lifestyle/vive-en-la-patagonia-esta-en-peligro-de-extincion-y-no-es-una-especie-muy-conocida-buscan-protegerla-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:58:29-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Normativa y Datos Oficiales",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Normativa y Datos Oficiales",
-        "Ley"
-      ]
-    },
-    {
-      "id": "ceb66588dc13",
-      "titulo": "El Pentágono desclasificó nuevos archivos que revelan un supuesto encuentro cara a cara con extraterrestres",
-      "resumen": "El Departamento de Guerra difundió nuevos registros sobre fenómenos anómalos; los documentos contienen un relato sobre la supuesta recuperación de restos biológicos en la década de 1960",
-      "enlace": "https://www.lanacion.com.ar/el-mundo/el-pentagono-desclasifico-nuevos-archivos-que-revelan-un-supuesto-encuentro-cara-a-cara-con-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:58:23-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "078854b72cf9",
-      "titulo": "21.000 trabajadores y cinco años de trabajo: la colosal obra de ingeniería que creó el embalse artificial más grande de Estados Unidos",
-      "resumen": "La presa Hoover simbolizó la capacidad industrial del país frente a la Gran Depresión; su construcción controló el río Colorado y modificó el paisaje del oeste estadounidense",
-      "enlace": "https://www.lanacion.com.ar/estados-unidos/21000-trabajadores-y-cinco-anos-de-trabajo-la-colosal-obra-de-ingenieria-que-creo-el-embalse-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:58:19-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Sociedad, Salud y Justicia",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Sociedad",
-        "Trabajo"
-      ]
-    },
-    {
-      "id": "fffc4f02c9b0",
-      "titulo": "La insólita estatua que Maxi López le habría mandado a Wanda Nara para su festejo de cumpleaños y la reacción de ella al verla",
-      "resumen": "En la previa de su gran celebración, la mediática fue sorprendida con una escultura que trajo al presente su matrimonio con el exfutbolista y padre de sus tres hijos mayores",
-      "enlace": "https://www.lanacion.com.ar/espectaculos/la-insolita-estatua-que-maxi-lopez-le-habria-mandado-a-wanda-nara-para-su-festejo-de-cumpleanos-y-la-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:57:24-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "a913459729f4",
-      "titulo": "Milei definió el episodio en YPF como un “intento de atentado” y reveló que hubo otro envío a un funcionario",
-      "resumen": "“Son infinitos los intereses enquistados de gente muy peligrosa que se cree con el derecho de seguir robándole a los argentinos”, manifestó el mandatario",
-      "enlace": "https://www.lanacion.com.ar/politica/milei-definio-el-episodio-en-ypf-como-un-intento-de-atentado-y-revelo-que-hubo-otro-envio-a-un-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:54:51-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "e5129b646741",
-      "titulo": "Vacaciones en Miami de rodillas ante Trump",
-      "resumen": "Tras su participación en el G20, donde no tuvo ninguna reunión bilateral y fue a ratificar la relación carnal que el gobierno argentino tiene con Estados Unidos, el presidente Javier Milei siguió de gira en Miami con una agenda que estuvo alejada del interés nacional. El miércoles, el mandatario se quedó en Miami para recibir un premio qu",
-      "enlace": "https://www.pagina12.com.ar/2026/12/17/vacaciones-en-miami-de-rodillas-ante-trump/",
-      "fecha_publicacion": "2026-12-18T20:54:00-03:00",
-      "version_id": "2026-12-17-2212",
-      "fuente_id": "ar-pagina12-pais",
-      "fuente_nombre": "Página/12 - El País",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Gobierno"
-      ]
-    },
-    {
-      "id": "bf7acaff306c",
-      "titulo": "Wall Street extendió su rally y el Nasdaq ganó más del 5% en la semana, pese al traspié de Micron",
-      "resumen": "Las acciones de software y ciberseguridad lideraron las subas, mientras que los fabricantes de chips quedaron bajo presión. Bank of America detectó una señal de compra en los mercados globales, aunque advirtió sobre los riesgos de una recuperación sostenida.",
-      "enlace": "https://www.ambito.com/finanzas/las-bolsas-europa-y-asia-operan-al-alza-mientras-wall-street-anticipa-una-rueda-negativa-n6357269",
-      "fecha_publicacion": "2026-12-18T20:53:00-03:00",
-      "version_id": "2026-12-20-1256",
-      "fuente_id": "ar-ambito-finanzas",
-      "fuente_nombre": "Ámbito Financiero - Finanzas",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Ciencia, Tecnología y Educación",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Ciencia",
-        "Software"
-      ]
-    },
-    {
-      "id": "c67fc3820ee6",
-      "titulo": "River desató una fiesta en Córdoba antes de la final con Belgrano: bengalas, ilusión y un pedido de los hinchas por más campeones del mundo",
-      "resumen": "Una multitud recibió al equipo de Leonardo Ponzio, que viajó con 28 futbolistas, incluido Gonzalo Montiel, para disputar el Trofeo de Campeones. Los fanáticos aprobaron la posible llegada de Nicolás Tagliafico y soñaron con otros refuerzos de Selección para 2027.",
-      "enlace": "https://www.clarin.com/deportes/river-desato-fiesta-cordoba-final-belgrano-bengalas-ilusion-pedido-hinchas-campeones-mundo_0_jggZcHoeCr.html",
-      "fecha_publicacion": "2026-12-18T20:51:29-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-clarin-ultimo",
-      "fuente_nombre": "Clarín - Último Momento",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Cultura y Deportes",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Cultura y Deportes",
-        "Selección"
-      ]
-    },
-    {
-      "id": "78f5bb8cef0c",
-      "titulo": "Daniel López Rosetti y el balance de fin de año: “La vida es la administración del saldo, lo que tenemos por delante”",
-      "resumen": "El médico explicó en LN+ por qué reconocer lo que sentimos es fundamental para construir bienestar; destacó el autoconocimiento, la importancia de bajar el ritmo cotidiano y la necesidad de reservar tiempo para uno mismo",
-      "enlace": "https://www.lanacion.com.ar/sociedad/daniel-lopez-rosetti-y-el-balance-de-fin-de-ano-la-vida-es-la-administracion-del-saldo-lo-que-nid17122026/",
-      "fecha_publicacion": "2026-12-18T20:51:00-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-general",
-      "fuente_nombre": "La Nación - Portada",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "f995ddef89be",
-      "titulo": "Declaran culpable a soldado de EEUU por apostar a que Maduro caería en Venezuela",
-      "resumen": "Un militar de EE.UU., parte del equipo que capturó a un exmandatario venezolano, fue hallado culpable de fraude por apuestas ilegales. El jurado absolvió al soldado de otros cargos, pero su juicio reveló el uso de información privilegiada para lucrar en mercados de predicción.",
-      "enlace": "https://www.clarin.com/estados-unidos/declaran-culpable-a-soldado-de-eeuu-por-apostar-a-que-maduro-caeria-en-venezuela_0_OjVcRVuO0C.html",
-      "fecha_publicacion": "2026-12-18T20:50:08-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-clarin-ultimo",
-      "fuente_nombre": "Clarín - Último Momento",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación"
-      ]
-    },
-    {
-      "id": "6e83926ce02d",
-      "titulo": "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural a cielo abierto que recibe 150 toneladas de residuos por día",
-      "resumen": "En Río Gallegos, una jueza condenó al municipio y a la empresa a instalar pantallas contra el viento y a limpiar de basura 5400 hectáreas de la estancia Punta Loyola",
-      "enlace": "https://www.lanacion.com.ar/economia/campo/fallo-historico-la-justicia-ordeno-limpiar-una-estancia-afectada-por-un-basural-a-cielo-abierto-que-nid18122026/",
-      "fecha_publicacion": "2026-12-18T20:47:18-03:00",
-      "version_id": "2026-12-18-2200",
-      "fuente_id": "ar-lanacion-economia",
-      "fuente_nombre": "La Nación - Economía",
-      "ambito": "Nacional",
-      "tipo_entidad": "Medio de Comunicación",
-      "tema": "Política y Gestión",
-      "etiquetas": [
-        "Nacional",
-        "Medio de Comunicación",
-        "Política y Gestión",
-        "Municipio",
-        "Sociedad",
-        "Justicia"
       ]
     }
   ]
